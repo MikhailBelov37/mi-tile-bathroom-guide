@@ -1,7 +1,7 @@
 """Check the publication boundary, content lineage and regenerated views."""
 from copy import deepcopy
 import unittest
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 from experience import BASE, TOOLS, PAGES, catalog, generate, merge, validate
 from planner import ROOT
@@ -45,6 +45,21 @@ class FieldTests(unittest.TestCase):
                         self.assertIn('id="'+u.fragment+'"', (ROOT/target).read_text(encoding='utf-8'))
         self.assertCountEqual(docs[PAGES[0]].values('article','id'),[n['id'] for n in self.data['notes']])
         self.assertCountEqual(docs[PAGES[2]].values('article','id'),[s['id'] for s in self.data['sources']])
+
+    def test_attribution(self):
+        for name,page in self.pages.items():
+            destinations = [urlsplit(href) for href in Document(page).values('a','href')
+                            if urlsplit(href).hostname == 'micatile.info']
+            self.assertGreaterEqual(len(destinations),2)
+            for dest in destinations:
+                params = parse_qs(dest.query)
+                self.assertEqual(set(params),{'utm_source','utm_medium','utm_campaign','utm_content'},name)
+                self.assertEqual(params['utm_source'],['github'])
+                self.assertEqual(params['utm_medium'],['referral'])
+                self.assertEqual(params['utm_campaign'],['mi_bathroom_guide'])
+                self.assertEqual(len(params['utm_content']),1)
+            self.assertTrue(any(parse_qs(d.query)['utm_content'] == [name.removesuffix('.html')+'_intro']
+                                for d in destinations))
 
     def test_boundary(self):
         for k,v in [('url','https://example.com/'),('url',self.data['sources'][0]['url']+'?token=123'),

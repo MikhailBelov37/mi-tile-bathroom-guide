@@ -113,9 +113,9 @@ def page(name, title, desc, body, script, reviewed):
 <div class="wrap"><nav aria-label="Guide">
 {nav("index.html","Budget guide")}{nav(PAGES[0],"Field notes")}{nav(PAGES[1],"Calculators")}{nav(PAGES[2],"Source index")}</nav>
 <main><div class="intro"><div class="tag">Greater Sacramento &nbsp; / &nbsp; California</div>
-<h1>{attr(title)}</h1><p>{attr(desc)}</p><p><a class="go" href="{attr(referral)}">{caption} at micatile.info ↗</a></p></div>
+<h1>{attr(title)}</h1><p>{attr(desc)}</p><p><a class="go" href="{referral}">{caption} at micatile.info ↗</a></p></div>
 {body}</main>
-<footer><a href="{attr(home)}">See more work at micatile.info ↗</a><span>Mi Tile Installation Experts · Reviewed {reviewed}</span></footer></div>
+<footer><a href="{home}">See more work at micatile.info ↗</a><span>Mi Tile Installation Experts · Reviewed {reviewed}</span></footer></div>
 <script>
 "use strict";
 document.getElementById("print").onclick = () => window.print();
@@ -162,7 +162,7 @@ def listing(rows, groups, label):
 def reference(source):
     url = source['url']
     if source['id'][0] in 'AP':
-        url = link_to(url, 'field_' + source['id'].lower())
+        return link_to(url, 'field_' + source['id'].lower())
     return attr(url)
 
 
@@ -213,7 +213,7 @@ def generate():
 <noscript>Turn on JavaScript for local calculations. Field notes and source links also work without it.</noscript>
 <section id="active"></section>
 <p class="hint">Time estimates use working days. Cost examples use US dollars and Mi Tile work ranges reviewed {DATA['reviewed']}. Each example covers only the listed work. Confirm conditions, delivery, tax, permits and product selections separately. No quote is submitted. Values stay on this page.</p>
-<p><a href="index.html#work">View the work catalog</a> · <a href="{attr(link_to(DATA["calculator"],"calculators"))}">Open the full bathroom planner on micatile.info ↗</a></p>'''
+<p><a href="index.html#work">View the work catalog</a> · <a href="{link_to(DATA["calculator"],"calculators")}">Open the full bathroom planner on micatile.info ↗</a></p>'''
     prices = {k: [v['work'], v['usd']['low'], v['usd']['high']] for k,v in WORK.items()
               if v['usd'] and v['usd']['high'] is not None}
     js = (ROOT / 'calculators.template.txt').read_text(encoding='utf-8')
