@@ -105,3 +105,34 @@ input,select{color:black;min-height:24px;padding:3px}
 }
 
 .output{scroll-margin-top:15px} @media(min-width:901px){#showresult{display:none}}
+
+/* Reading paths, provenance, and printable walk-through questions */
+.chapter{border-top:4px solid #71988a;gap:3px}
+.chapter:nth-child(even){border-top-color:#bd774d}
+.chapter.end{background:var(--soft)}
+.chapter .go{padding-top:1.5rem}
+.block{margin:38px 0 24px;scroll-margin-top:20px}
+.related{display:grid;gap:9px;border-top:1px solid var(--edge);padding-top:14px;margin:16px 0 5px;font-size:15px}
+.related a:first-child{font-weight:600}
+.channels,.social{display:flex;flex-wrap:wrap;list-style:none;gap:8px 12px;margin:20px 0 0;padding:0}
+.channels li+li{margin-top:0}
+.channels a,.social a{display:inline-block;padding:9px 12px;background:var(--soft);border-radius:4px;font-weight:600;font-size:14px;text-decoration:none}
+.channels a:hover,.social a:hover{background:var(--ink);color:white}
+.question .tag{margin:0}
+.mark{display:flex;gap:9px;align-items:center;cursor:pointer;padding:7px 0}
+.mark input{width:20px;min-height:20px;height:20px;accent-color:var(--ink);padding:0;margin:0}
+.question .row{margin-bottom:14px;gap:6px 12px}
+.question:has(input:checked){background:#f2f7f2;border-color:#7c9c8c}
+.question h2{margin-bottom:0}
+.credit{font-size:14px;line-height:1.7;color:#36574d}
+.question .credit{margin:9px 0 3px}
+.question .related{padding-top:15px}
+.review{margin-top:15px;border-top:1px solid #bdcfc6;padding-top:14px;gap:6px}
+.columns{columns:2;column-gap:42px}
+.columns li{break-inside:avoid;padding:3px}
+#matches{margin:0 0 24px;list-style:none;padding:0}
+#matches li{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px;border-bottom:1px solid var(--edge)}
+.jump{color:var(--rust);font-weight:600}
+@media(max-width:850px){nav{gap:0 18px}}
+@media(max-width:680px){.columns{columns:1}.credit{line-height:1.75}nav a{font-size:14px}.review{font-size:14px}}
+@media print{.review button{display:none}.question .row{margin:0}.mark{color:black}.related{margin:8px 0;padding-top:5px}.columns{columns:1}article:target{outline:0}}

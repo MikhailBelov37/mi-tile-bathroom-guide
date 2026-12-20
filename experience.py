@@ -7,12 +7,14 @@ import re
 import sys
 from urllib.parse import urlsplit
 
+import handbook
 from locality import BASE, link_to
 from planner import ROOT, DATA, WORK
 
 TOOLS = dict(conversion='Tub to shower', curbless='Curbless entry', formats='Tile formats',
              extras='Extra costs', packages='Bathroom packages', timeline='Working days')
-PAGES = ('field-notes.html', 'calculators.html', 'sources.html')
+PAGES = ('field-notes.html', 'calculators.html', 'sources.html', handbook.HUB, handbook.MEDIA)
+ALL_PAGES = PAGES + handbook.TOPIC_PAGES
 CHANNEL = dict(A='Article', P='Project', Y='YouTube', H='Houzz', I='Instagram')
 CLEAN = re.compile(r'@|https?:|www\.|<|>|\b(?:drive|docs)\.google|libfile_|/workspace/|'
                    r'\b(?:\d[ .()-]*){10,}\b|\b\d+ +[A-Za-z ]+ (?:St|Rd|Blvd|Ave|Dr|Way|Ln|Ct)\b', re.I)
@@ -94,6 +96,7 @@ def page(name, title, desc, body, script, reviewed):
         return f'<a href="{filename}"{current}>{label}</a>'
     home = link_to('https://micatile.info/', name.removesuffix('.html'))
     public_links = {
+        **handbook.intros(handbook.load(), {s["id"]:s for s in catalog()["sources"]}),
         PAGES[0]: (DATA['portfolio'], 'See finished projects'),
         PAGES[1]: (DATA['comparison'], 'Compare written estimates'),
         PAGES[2]: (DATA['portfolio'], 'Browse the Mi Tile portfolio'),
@@ -111,7 +114,7 @@ def page(name, title, desc, body, script, reviewed):
 <body><header><div class="wrap row"><a class="brand" href="index.html"><i>Mi</i> Tile Installation Experts</a>
 <button type="button" id="print">Print view</button></div></header>
 <div class="wrap"><nav aria-label="Guide">
-{nav("index.html","Budget guide")}{nav(PAGES[0],"Field notes")}{nav(PAGES[1],"Calculators")}{nav(PAGES[2],"Source index")}</nav>
+{nav("index.html","Budget guide")}{nav(handbook.HUB,"Knowledge library")}{nav(PAGES[0],"Field notes")}{nav(PAGES[1],"Calculators")}{nav(PAGES[2],"Source index")}{nav(handbook.MEDIA,"Profiles &amp; series")}</nav>
 <main><div class="intro"><div class="tag">Greater Sacramento &nbsp; / &nbsp; California</div>
 <h1>{attr(title)}</h1><p>{attr(desc)}</p><p><a class="go" href="{referral}">{caption} at micatile.info ↗</a></p></div>
 {body}</main>
@@ -171,7 +174,10 @@ def generate():
     validate(data)
     notes = {n['id']: n for n in data['notes']}
     refs = data['sources']
-    when = data['reviewed']
+    guide = handbook.load()
+    resources = {s['id']: s for s in refs}
+    handbook.verify(guide, notes, resources, TOOLS, CLEAN)
+    when = max(data['reviewed'], guide['reviewed'])
     fields, sources = [], []
     for key, n in notes.items():
         group, origin, title, context, check, record = (attr(n[k]) for k in
@@ -187,7 +193,7 @@ def generate():
         fields.append(f'''<article id="{key}" data-group="{group}" data-extra="{extra}">
 <div class="tag">{group} · {origin}</div><h2><a href="#{key}">{title}</a></h2><p>{context}</p>
 <h3>What to check</h3><p>{check}</p><p class="take"><b>Keep on file</b> {record}</p>
-{more}<a class="go" href="calculators.html#{tool}">{TOOLS[tool]} calculator →</a></article>
+{more}{handbook.navigation(guide,n,resources)}<a class="go" href="calculators.html#{tool}">{TOOLS[tool]} calculator →</a></article>
 ''')
     for s in refs:
         key, topic = s['id'], s['topic']
@@ -206,7 +212,7 @@ def generate():
     intro = '<p class="hint">' + ' &nbsp; · &nbsp; '.join(f'{k} {v}' for k,v in counts.items()) + '</p>'
     result[PAGES[2]] = page(PAGES[2], 'Project & media index',
         'Find the field note behind a Mi Tile article, photo set or video. Labels describe the topic. Multiple posts can show one project. Some platforms require sign-in.',
-        intro + '<p>Examples are grouped by subject. A title or photo alone cannot verify concealed work. Video notes use descriptions where available, not audio transcripts.</p>' +
+        intro + '<p>For posts on Nextdoor, Facebook, TikTok and other channels, see <a href="profiles.html">the video series directory</a>. Examples are grouped by subject. A title or photo alone cannot verify concealed work. Video notes use descriptions where available, not audio transcripts.</p>' +
         listing(sources, list(counts), 'sources'), FILTER, when)
     tabs = ''.join(f'<a href="#{k}">{v}</a>' for k,v in TOOLS.items())
     details = f'''<div class="tools" aria-label="Choose a calculator">{tabs}</div>
@@ -221,6 +227,7 @@ def generate():
     result[PAGES[1]] = page(PAGES[1], 'Bathroom calculators',
         'Compare six remodeling decisions. Edit the sample measurements, check the work included and print a breakdown for your walk-through.',
         details, js, when)
+    result.update(handbook.generate(guide, notes, resources, TOOLS, page, when))
     return result
 
 

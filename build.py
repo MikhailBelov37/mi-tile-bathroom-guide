@@ -124,7 +124,7 @@ def generate():
     app=(ROOT/'workbook.template.txt').read_text(encoding='utf-8')
     data=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     files.update(experience.generate())
-    files.update(locality.pages(projects, answers, label, experience.PAGES))
+    files.update(locality.pages(projects, answers, label, experience.ALL_PAGES))
     files['index.html']=(app.replace('@@GUIDE@@',data)
                          .replace('@@CITY_LINKS@@',locality.directory())
                          .replace('@@BASE@@',locality.BASE)

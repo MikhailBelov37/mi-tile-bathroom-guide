@@ -3,6 +3,7 @@ from copy import deepcopy
 import unittest
 from urllib.parse import parse_qs, urlsplit
 
+import handbook
 from experience import BASE, TOOLS, PAGES, catalog, generate, merge, validate
 from planner import ROOT
 from test_worksheets import Document
@@ -34,7 +35,7 @@ class FieldTests(unittest.TestCase):
                 u=urlsplit(link)
                 if u.netloc:
                     self.assertEqual(u.scheme,'https')
-                    self.assertIn(u.hostname, {'micatile.info','www.youtube.com','www.instagram.com','www.houzz.com'})
+                    self.assertIn(u.hostname, {'micatile.info'} | handbook.GUIDANCE | handbook.SOCIAL)
                     continue
                 target=u.path or name
                 self.assertTrue((ROOT / target).is_file())
@@ -88,3 +89,56 @@ class FieldTests(unittest.TestCase):
         for page in self.pages.values():
             self.assertNotRegex(page, r'<(?:script|img|iframe)\s+src=|fetch\(|XMLHttpRequest|localStorage|sendBeacon|@@[A-Z]+@@')
         self.assertTrue((ROOT/'experience.css').is_file())
+
+
+class HandbookTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        records = catalog()
+        cls.notes = {x['id']: x for x in records['notes']}
+        cls.resources = {x['id']: x for x in records['sources']}
+        cls.guide = handbook.load()
+        cls.pages = generate()
+
+    def test_all_notes_have_two_way_topic_links(self):
+        for key, note in self.notes.items():
+            slug, source = handbook.route(self.guide, note)
+            field = self.pages['field-notes.html'].split('id="'+key+'"', 1)[1].split('</article>', 1)[0]
+            self.assertIn('href="'+slug+'.html', field)
+            self.assertIn('href="https://micatile.info/', field)
+            self.assertIn('field-notes.html#'+key+'"', self.pages[slug+'.html'])
+            self.assertIn(source, self.resources)
+
+    def test_every_guided_question_is_sourced(self):
+        self.assertEqual(set(self.pages), set(PAGES) | set(handbook.TOPIC_PAGES))
+        for topic, chapter in self.guide['chapters'].items():
+            page = self.pages[topic+'.html']
+            self.assertIn(topic+'.html',self.pages['library.html'])
+            self.assertEqual(len(chapter['cards']), page.count('type="checkbox"'))
+            for card in chapter['cards']:
+                part = page.split('<article id="'+card['note']+'"', 1)[1].split('</article>', 1)[0]
+                for ref in card['refs']:
+                    self.assertIn(self.guide['references'][ref][1], part)
+                self.assertIn(self.resources[card['source']]['url'], part)
+                self.assertIn('Published guidance',part)
+                self.assertIn('Mi Tile checklist',part)
+
+    def test_public_website_index(self):
+        for key,source in self.resources.items():
+            if key.startswith('A'):
+                self.assertIn(source['url'],self.pages['library.html'])
+        for url in self.guide['profiles'].values():
+            self.assertIn(url,self.pages['profiles.html'])
+
+    def test_reject_unknown_and_private_links(self):
+        from experience import CLEAN
+        for url in ['http://www.epa.gov/mold', 'https://www.epa.gov.invalid/',
+                    'https://www.epa.gov/mold?token=secret', 'https://www.epa.gov@localhost/',
+                    'https://www.epa.gov/admin/', 'https://www.instagram.com/']:
+            with self.assertRaises(ValueError):
+                handbook.valid_link(url,handbook.GUIDANCE)
+        for bad in ['https://nextdoor.com/messages/', 'https://nextdoor.com/news_feed/']:
+            guide = deepcopy(self.guide)
+            guide['series'][0]['links']['Nextdoor'] = bad
+            with self.assertRaises(ValueError):
+                handbook.verify(guide,self.notes,self.resources,TOOLS,CLEAN)

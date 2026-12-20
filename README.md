@@ -6,6 +6,14 @@ Two contractors can quote different prices for the same drawing. First check who
 
 [Bathroom cost breakdowns](COSTS.md) · [Work and unit costs](CATALOG.md) · [Project photos and field notes](PROJECTS.md) · [Shower systems](FIELD-GUIDE.md) · [50 questions](FAQ.md) · [Walkthrough checklist](CHECKLIST.md)
 
+## Homeowner knowledge library
+
+[Choose a topic](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/library.html) · [Read the articles](https://micatile.info/posts/) · [Browse Mi Tile profiles and video series](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/profiles.html)
+
+Use the checklists for contractor interviews, waterproofing, shower design, leaks, tile layout, estimates and occupied homes. Check off the questions you have discussed and print a copy. Each question links to published US guidance, a Mi Tile field note and a relevant article or project. Manufacturer instructions apply to the named products. Check local requirements for your address.
+
+The [reference catalog](library.json) stores the published sources, topic links and profiles. The [generator](handbook.py) checks associations and destinations before creating the reading pages. For updates, assign every new field-note group a topic route. Cite the current technical source for each new guidance question. Use verified business links, remove identifying project details and keep private conversations out of this repository.
+
 ## Field notes and six project calculators
 
 [Read field notes](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/field-notes.html) · [Open the calculators](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/calculators.html) · [Browse articles, projects and social posts](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/sources.html)
