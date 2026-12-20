@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Explore Greater Sacramento bathroom budgets, compare written bids, calculate tile quantities and see Mi Tile projects by city.">
+<title>Greater Sacramento bathroom remodel costs and calculators | Mi Tile</title>
+<link rel="canonical" href="@@BASE@@">
+<style>
+:root{--ink:#163b34;--green:#164b40;--accent:#9b421f;--soft:#e2e9e5;--paper:#faf9f4;--line:#cdd6d0;--dim:#4c625c;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--ink);color:#fffdf7}
+.wrap{width:min(1110px,90%);margin:0 auto}
+.top,.brand,nav,.tools,.between,.row,footer{display:flex;align-items:center;gap:15px}
+.top,.between,.row,footer{justify-content:space-between}
+.top{padding:18px 0}
+.brand{gap:11px;font-size:14px;line-height:1.12}
+.mark{font:italic 36px/1 var(--serif);letter-spacing:-.08em;border-right:1px solid #ffffff60;padding-right:16px}
+.brand strong{font-weight:560;letter-spacing:.01em}
+.region{margin-left:auto;font-size:14px;color:#c9dad3}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,64px);letter-spacing:-.048em;margin:0 0 12px}
+h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.035em}
+h3{font-size:24px;letter-spacing:-.02em}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}
+nav{gap:clamp(16px,3.6vw,48px);border-bottom:1px solid var(--line)}
+nav a{display:flex;align-items:center;min-height:59px;border-bottom:3px solid transparent;text-decoration:none;font-size:15px;font-weight:550;color:var(--dim);padding-top:3px}
+nav a[aria-current]{border-color:var(--accent);color:var(--accent)}
+button,input,select{font:inherit;color:inherit;min-width:0}
+input,select{width:100%;padding:10px 12px;border:1px solid #90a7a0;background:#fff;border-radius:6px;min-height:46px}
+input:focus-visible,select:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #cf763d;outline-offset:3px}
+input[aria-invalid=true]{border-color:#b13b12}
+button{cursor:pointer;border:1px solid var(--green);background:none;line-height:1.25;min-height:44px;padding:10px 18px;font-size:15px;font-weight:550;border-radius:6px;transition:transform 140ms cubic-bezier(.23,1,.32,1),background-color 140ms ease}
+button:active{transform:scale(.98)}
+header button{border-color:#91aba2;padding:7px 16px;font-size:14px;min-height:40px}
+main{min-height:70vh}section{padding:clamp(26px,4vw,54px) 0 38px}
+.lead{max-width:690px;color:var(--dim);font-size:18px;margin-bottom:30px;text-wrap:pretty}
+.sub{font-size:14px;color:var(--dim);max-width:760px}
+label{display:block;font-size:14px;font-weight:550}label input,label select{display:block;font-size:16px;font-weight:400;margin-top:6px}
+label span{font-weight:400;color:var(--dim)}
+.options{display:inline-flex;border:1px solid var(--green);border-radius:7px;overflow:hidden;gap:0;max-width:100%}
+.options button{border:0;border-radius:0}
+.options button+button{border-left:1px solid var(--green)}
+button[aria-pressed=true],.action{background:var(--green);color:white}
+.sheet{display:grid;grid-template-columns:1fr 1.03fr;gap:clamp(24px,5vw,76px);margin:24px 0 26px;align-items:start}
+.panel{background:var(--ink);color:#fffef6;border-radius:10px;padding:clamp(22px,3.1vw,40px)}
+.panel .sub,.panel .eyebrow{color:#c4dbd3}
+.panel a{color:#fff}
+.big{font:clamp(34px,4.1vw,54px)/1.12 var(--serif);letter-spacing:-.04em;margin:7px 0 14px;overflow-wrap:anywhere}
+.eyebrow{font-size:14px;font-weight:540;color:var(--accent);letter-spacing:.01em}
+#summary{line-height:1.55;margin:10px 0 19px}
+.bar{display:flex;width:100%;height:13px;border-radius:3px;overflow:hidden;margin:22px 0 12px;gap:2px}
+.dot{display:inline-block;width:10px;height:10px;margin-right:8px;border-radius:2px}
+.row{border-bottom:1px solid var(--line);padding:13px 0;font-size:15px;align-items:baseline}
+.row strong{font-weight:600;text-align:right}
+.panel .row{border-color:#ffffff37}
+.panel .row strong{white-space:normal;text-wrap:balance;overflow-wrap:anywhere}
+.panel .bar+.sub{margin:0 0 12px}
+.note{margin-top:18px}
+details{border-top:1px solid var(--line);padding:0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 0;font-weight:550}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font-size:24px;line-height:1;font-weight:400;color:var(--accent)}
+details[open]>summary:after{content:'−'}
+details p{max-width:750px;padding:0 0 16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#compare .grid{grid-template-columns:minmax(92px,1fr) repeat(2,minmax(0,1fr));gap:12px;align-items:center}
+.thead{font-weight:600}
+#compare .grid label,.field{font-size:14px}
+#compare .grid label input{margin:0}
+.tools{margin-top:22px;flex-wrap:wrap}
+.tools a{font-weight:550}
+.results{margin-top:21px}
+.results strong{display:block;font:32px/1.2 var(--serif);letter-spacing:-.025em;margin:5px 0}
+.section-title{border-top:1px solid var(--line);margin:40px 0 22px;padding-top:28px}
+.filter{display:grid;grid-template-columns:3fr 2fr;gap:16px;margin:20px 0}
+.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,auto);width:100%;gap:16px;align-items:center}
+.item small{display:block;font-size:13px;color:var(--dim);font-weight:400;margin-top:3px}
+.item .cost{text-align:right;color:var(--green)}
+#matches,#qCount{margin:20px 0 12px}
+#town{max-width:340px}
+#townText p{margin-top:16px}
+#townText .panel p{margin:14px 0 0}
+#projectList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+article{border-top:1px solid var(--line);padding:18px 0 2px}
+article p{margin:12px 0}
+article h3{margin-top:6px}
+article .ask{color:var(--green);font-weight:550}
+article a{font-size:15px}
+footer{border-top:1px solid var(--line);padding:24px 0 32px;flex-wrap:wrap;font-size:14px;color:var(--dim)}
+footer a{font-weight:550}
+summary+div,.tip{padding-bottom:14px}
+.linkrow{margin-top:26px}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:not([aria-pressed=true]):hover{background:#dfeae5}header button:hover{color:var(--ink)}a:hover,summary:hover{color:var(--accent)}.panel a:hover{color:#ffdaaf}}
+@media(prefers-reduced-motion:reduce){button{transition:none}button:active{transform:none}}
+@media(max-width:840px){.sheet{grid-template-columns:1fr;gap:22px}.sheet>div{min-width:0}.region{display:none}nav{justify-content:space-between;gap:12px;flex-wrap:wrap}nav a{min-height:50px;font-size:14px}.panel .big{font-size:40px}}
+@media(max-width:620px){.wrap{width:91%}.top{padding:12px 0}.brand{font-size:12px}.mark{font-size:32px}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0 6px}nav a{min-height:43px;justify-content:center;font-size:14px}.lead{font-size:16px;margin-bottom:20px}.options{width:100%}.options button{padding:10px 8px;font-size:14px;flex:1}.filter,#projectList{grid-template-columns:1fr}#projectList{gap:13px}.row{font-size:14px;gap:10px}.panel .big{font-size:clamp(27px,8.4vw,40px)}.grid{gap:12px}.grid label{display:flex;flex-direction:column;justify-content:space-between}#compare .grid{gap:10px;grid-template-columns:1.05fr 1fr 1fr}.field{font-size:13px;line-height:1.25}input,select{padding:10px 8px}#compare input{padding:8px 4px;text-align:center}.item{gap:8px;grid-template-columns:1fr}.item .cost{text-align:left;font-size:15px}.item .cost small{display:inline;margin-left:6px}.section-title{margin:22px 0 18px;padding-top:20px}.tools{gap:14px}.panel{padding:20px}#town{max-width:none}summary{padding:14px 0}footer{display:block}footer a{display:inline-block;margin-top:10px}}
+@media print{body,header,.panel{color:black!important;background:white!important}.region,.panel .sub,.panel .eyebrow{color:#333}button,nav,.options,.bar,.dot,.tools,footer,.filter{display:none!important}section{padding:10px 0}.wrap{width:100%}h1{font-size:34px}.panel{border:1px solid #333;padding:12px}article,.row,details{break-inside:avoid}.sheet{display:block}.panel{margin:15px 0}a,.panel a{color:#222}.panel .row{border-color:#ccc}details:not([open]){display:none}.big{font-size:30px}}
+.local-guides{margin:6px 0 30px;border-top:1px solid var(--line);padding:23px 0 0}
+.local-guides h2{font-size:26px;margin-bottom:10px}
+.places{display:flex;flex-wrap:wrap;gap:4px 25px}
+.places a{display:inline-flex;min-height:42px;align-items:center}
+@media print{.local-guides{display:none}}
+</style></head>
+<body>
+<header><div class="wrap top"><div class="brand"><span class="mark" aria-hidden="true">Mi</span><strong>Mi Tile<br>Installation Experts</strong></div><div class="region">Bathroom planner &nbsp; / &nbsp; Greater Sacramento, CA</div><button id="print">Print view</button></div></header>
+<div class="wrap">
+<nav aria-label="Bathroom planner">
+<a href="#budget">Budgets</a><a href="#compare">Compare bids</a><a href="#tools">Calculators</a>
+<a href="#work">Work &amp; costs</a><a href="#cities">By city</a><a href="#questions">Questions</a>
+</nav>
+<noscript>This offline workbook needs JavaScript. The repository also includes the full guide in Markdown and CSV.</noscript>
+<main>
+<section id="budget">
+<h1>Bathroom remodel costs</h1>
+<p class="lead">Explore two sample budgets from Mi Tile in Greater Sacramento. See how the shower, glass and finish selections change the total.</p>
+<div class="options" aria-label="Sample bathroom" role="group"><button data-s="0" aria-pressed="true">Small bathroom</button><button data-s="1" aria-pressed="false">Primary bathroom</button></div>
+<div class="sheet">
+<div class="panel" aria-live="polite" id="budgetTotal"></div>
+<div><h2 id="room"></h2><p id="summary"></p><div id="breakdown"></div>
+<p class="sub note">Open a line to see quantities and prices. The permit allowance is excluded from both samples.</p></div>
+</div>
+<div class="tools"><a id="full">Build your own bathroom estimate ↗</a><a href="#compare">Compare two bids</a></div>
+</section>
+<section id="compare" hidden>
+<h1>Which bid costs less?</h1>
+<p class="lead">Compare the same finished room. Start with an example where only one bid includes installed glass, or enter your own amounts in US dollars.</p>
+<div class="sheet">
+<div><div class="grid" id="bids">
+<span></span><span class="thead">Bid A</span><span class="thead">Bid B</span>
+<span class="field">Quoted total</span><input aria-label="Quoted total A" inputmode="decimal" id="baseA"><input aria-label="Quoted total B" inputmode="decimal" id="baseB">
+<span class="field">Required extras</span><input aria-label="Required extras A" inputmode="decimal" id="extraA"><input aria-label="Required extras B" inputmode="decimal" id="extraB">
+<span class="field">Allowance in bid</span><input aria-label="Allowance in bid A" inputmode="decimal" id="allowA"><input aria-label="Allowance in bid B" inputmode="decimal" id="allowB">
+<span class="field">Actual selection</span><input aria-label="Actual selection A" inputmode="decimal" id="actualA"><input aria-label="Actual selection B" inputmode="decimal" id="actualB">
+</div>
+<p class="sub note">Enter 0 for a confirmed zero. Leave unknown amounts blank. For bids with no allowance, use 0 in both allowance rows. Include a selection only if the contract allows a dollar-for-dollar adjustment.</p>
+<div class="tools"><button id="clear">Clear amounts</button><button id="sample">Load glass example</button></div></div>
+<div class="panel" id="bidOutput" aria-live="polite"></div>
+</div><details><summary>How to compare the same scope</summary><p>List demolition, prep, waterproofing, the base, tile, fixtures, glass and finishing for both bidders. Use only priced exclusions in “Required extras”. Do not count the same product there and under an allowance. For each bid, the total is the quote plus extras plus the selection cost minus the original allowance.</p><p>These entries stay on your device. The separate Mi Tile service opens a new form where you can choose to share documents.</p></details>
+<div class="tools"><a id="review">Request an estimate comparison ↗</a></div>
+</section>
+<section id="tools" hidden>
+<h1>Tile and detail calculators</h1>
+<p class="lead">Plan one tile order or check selected labor for a single bathroom.</p>
+<h2>How many cartons?</h2>
+<div class="sheet">
+<div><div class="grid">
+<label>Installed sq ft<input id="area" value="100" inputmode="decimal"></label><label>Sq ft per carton<input id="carton" value="12" inputmode="decimal"></label></div>
+<label class="note">Cutting and spare allowance<select id="waste"></select></label><p class="sub note">Calculate each product separately. Confirm the layout and coverage on the carton before ordering. Use installed area for labor.</p></div><div class="panel" id="tileResult" aria-live="polite"></div>
+</div>
+<h2 class="section-title">What do the details add?</h2>
+<div class="sheet"><div><div class="grid">
+<label>New niches<input inputmode="numeric" value="1" id="niche"></label>
+<label>Mitered edge (ft)<input inputmode="decimal" value="10" id="edge"></label>
+<label>Heated sq ft<input inputmode="decimal" value="50" id="heat"></label>
+<label>Pan tile (sq ft)<input inputmode="decimal" value="0" id="pan"></label>
+</div><p class="sub note">Use 0 to omit a detail. Include only work missing from the original bid. Check all materials, wiring, base construction and special cuts separately.</p></div>
+<div class="panel" aria-live="polite" id="detailResult"></div></div>
+</section>
+<section id="work" hidden><h1>Work and unit costs</h1><p class="lead">Check a proposal one item at a time. Options can overlap. An unpriced item needs a scope review.</p>
+<div class="filter"><label>Find work<input id="search" type="search" placeholder="Try glass, niche or W053"></label><label>Stage<select id="group"></select></label></div>
+<p id="matches" class="sub" role="status"></p><div id="records"></div></section>
+<section id="cities" hidden><h1>Bathrooms by city</h1><p class="lead">Start with a local question and see how a real project was approached. Each photo link names the city where the work took place.</p>
+<label>Planning location<select id="town"></select></label>
+<div class="sheet" id="townText"></div><h2 class="section-title" id="projectTitle"></h2><div id="projectList"></div>
+</section>
+<section id="questions" hidden><h1>Questions for your contractor</h1><p class="lead">Find a detail to clarify before you sign, order materials or cover a wall.</p>
+<div class="filter"><label>Search questions and answers<input type="search" id="find" placeholder="Try permits or shower glass"></label><label>Topic<select id="topic"></select></label></div>
+<p id="qCount" role="status" class="sub"></p><div id="answers"></div></section>
+</main>
+<div class="local-guides"><h2>Printable bathroom worksheets by city</h2>
+<p class="sub">Check the work in each bid and see local project examples. Penryn uses nearby examples from Loomis and Rocklin.</p>
+@@CITY_LINKS@@</div>
+<footer><div>Mi Tile Installation Experts · Greater Sacramento<br><span id="date"></span> · Planning examples in USD</div><a href="@@REPO@@" id="repo" hidden>Guide and source data</a><a id="home">Explore Mi Tile projects ↗</a></footer>
+</div>
+<script type="application/json" id="data">@@GUIDE@@</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+if(location.protocol==='https:') el('repo').hidden=false;
+const data=JSON.parse(el('data').textContent);
+const work=new Map(data.work_items.map(x=>[x.id,x]));
+const text=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const usd=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2});
+const num=n=>n.toLocaleString('en-US',{maximumFractionDigits:4});
+const range=(l,h)=>h===null?'From '+usd(l):l===h?usd(l):usd(l)+' – '+usd(h);
+const unit=w=>w.usd?range(w.usd.low,w.usd.high):'Confirm scope';
+const row=(name,value)=>'<div class="row"><span>'+name+'</span><strong>'+value+'</strong></div>';
+const reveal=(heading,body)=>'<details><summary>'+heading+'</summary>'+body+'</details>';
+const show=(id,s)=>{el(id).innerHTML=s};
+function link(url,label,group){
+  const target = new URL(url);
+  if(target.hostname==='micatile.info'){
+    const id = group || 'reference';
+    target.search=new URLSearchParams({utm_source:location.protocol==='file:'?'offline_planner':'github',utm_medium:'referral',utm_campaign:'mi_bathroom_guide',utm_content:'workbook_'+id});
+  }
+  return '<a target="_blank" rel="noopener noreferrer" href="'+text(target.href)+'">'+text(label)+' ↗</a>';
+}
+function follow(id,base){
+  const target=new URL(base);
+  target.search=new URLSearchParams({utm_source:location.protocol==='file:'?'offline_planner':'github',utm_medium:'referral',utm_campaign:'mi_bathroom_guide',utm_content:'workbook_'+id});
+  Object.assign(el(id),{href:target.href,target:'_blank',rel:'noopener noreferrer'});
+}
+follow('full',data.calculator);follow('review',data.comparison);follow('home',data.portfolio);
+el('date').textContent='Reviewed '+new Date(data.reviewed+'T12:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+el('print').onclick=()=>window.print();
+function route(){
+  const tabs=Array.from(document.querySelectorAll('main>section'));
+  const active=tabs.find(t=>'#'+t.id===location.hash)||tabs[0];
+  for(const s of tabs) s.hidden=s!==active;
+  for(const a of document.querySelectorAll('nav a')){
+    if(a.hash==='#'+active.id) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  }
+  document.title=active.querySelector('h1').textContent+' | Greater Sacramento · Mi Tile';
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', route);
+function extended(code,qty){
+  const r=work.get(code).usd;
+  if(!r||r.high===null)throw new Error('Missing firm upper bound');
+  return [r.low,r.high].map(x=>Math.round(x*qty*100)/100);
+}
+function sum(list){
+  return list.reduce((acc,x)=>[acc[0]+x[0],acc[1]+x[1]],[0,0]);
+}
+function budget(i){
+  const s=data.scenarios[i];
+  const blocks=[];
+  const group=(label,color,lines)=>{
+    if(!lines.length)return;
+    blocks.push({label,color,lines,vals:sum(lines.map(l=>l.vals))});
+  };
+  for(const key of ['labor','package']){
+    group(key==='labor'?(s.labor.W003?'Work and design':'Labor'):'Custom glass',key==='labor'?'#abd1c0':'#f2b57f',
+      Object.entries(s[key]).map(([code,q])=>{
+        const w=work.get(code);
+        return {name:text(w.work)+'<br><span class="sub">'+code+' · '+q+' × '+unit(w)+'</span>',vals:extended(code,q)};
+      }));
+  }
+  group('Products and supplies','#efe1b2',Object.entries(s.products).map(([n,x])=>({name:text(n),vals:[x,x]})));
+  const total=sum(blocks.map(b=>b.vals));
+  const bar=blocks.map(b=>'<span style="background:'+b.color+';flex:'+b.vals[0]+'"></span>').join('');
+  const parts=blocks.map(b=>row('<i class="dot" style="background:'+b.color+'"></i>'+b.label, range(...b.vals))).join('');
+  show('budgetTotal','<div class="eyebrow">Preliminary total · USD</div><div class="big">'+range(...total)+'</div>'+
+    '<div class="bar" aria-hidden="true">'+bar+'</div><p class="sub">How the lower estimate breaks down</p>'+parts+
+    '<p class="sub note">This sample uses product allowances and excludes permits. Confirm site conditions, tax, delivery and final selections before budgeting.</p>');
+  el('room').textContent=s.name;
+  el('summary').textContent=s.summary;
+  show('breakdown',blocks.map(b=>reveal(b.label+' · '+b.lines.length+(b.lines.length===1?' item':' items'),'<div>'+b.lines.map(l=>row(l.name,range(...l.vals))).join('')+'</div>')).join('')+
+    reveal('How the amounts work','<p>Each example uses the published planning rates. Tile purchase quantities include cuts and spares. The bid prices tile labor on installed area. Grout and silicone scale above 200 sq ft. Product allowances can change with your choices.</p><p>Use these samples to compare scope. They do not establish typical prices for a city or a completed home.</p>'));
+  document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.s)===i)));
+}
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>budget(+b.dataset.s));
+function hundredths(id){
+  const field=el(id);
+  const raw=field.value.trim();
+  const ok=/^(?:[0-9]{1,9}|[0-9]{1,3}(?:,[0-9]{3}){1,2})(?:\.[0-9]{1,2})?$/.test(raw);
+  field.setAttribute('aria-invalid',String(!!raw&&!ok));
+  if(!ok)return null;
+  const [all,cents='']=raw.replaceAll(',','').split('.');
+  return Number(all)*100+Number(cents.padEnd(2,'0'));
+}
+const pending=(id,reason)=>show(id,'<h3>Check the amounts</h3><p class="sub note">'+reason+'</p>');
+function compare(){
+  const amounts=[];
+  for(const k of ['A','B']){
+    const [base,extra,allow,actual]=['base','extra','allow','actual'].map(f=>hundredths(f+k));
+    if([base,extra,allow,actual].includes(null))return pending('bidOutput','A required price is missing or invalid. Use nonnegative numbers with up to two decimal places. Confirm any unknown cost before comparing.');
+    if(base===0||allow>base)return pending('bidOutput','Each quoted total must be positive. The included allowance cannot exceed that quote.');
+    if(!allow&&actual)return pending('bidOutput','An item with no allowance belongs in required extras. Set the associated selection to 0 once it is counted.');
+    amounts.push(base+extra+actual-allow);
+  }
+  const [a,b]=amounts, delta=Math.abs(a-b)/100;
+  show('bidOutput','<div class="eyebrow">If the scope matches</div><div class="big">'+(a===b?'The totals match':'Bid '+(a<b?'A':'B')+' saves '+usd(delta))+'</div>'+
+    row('Adjusted bid A',usd(a/100))+row('Adjusted bid B',usd(b/100))+
+    '<p class="sub note">Check the glass, concealed repairs, fixtures and final finishes before choosing. An open item can change which bid costs less.</p>');
+}
+function example(){
+  for(const k of ['A','B']){
+    el('base'+k).value=data.example[k].base_usd;
+    el('extra'+k).value=data.example[k].additional_glass_usd;
+    el('actual'+k).value=el('allow'+k).value=0;
+  }
+  compare();
+}
+el('sample').onclick=example;
+el('clear').onclick=()=>{for(const f of document.querySelectorAll('#bids input')){f.value='';f.removeAttribute('aria-invalid')}compare();el('baseA').focus()};
+el('bids').oninput=compare;
+const pct=data.tile_order;
+el('waste').add(new Option('Standard · '+pct.standard_extra_pct+'%',pct.standard_extra_pct));
+el('waste').add(new Option('Large or complex · '+pct.large_or_complex_extra_pct+'%',pct.large_or_complex_extra_pct));
+function tile(){
+  const area=hundredths('area'),carton=hundredths('carton'),factor=100+Number(el('waste').value);
+  if(!area||!carton)return pending('tileResult','Enter positive areas with up to two decimal places.');
+  const target=area*factor,count=Math.ceil(target/(carton*100));
+  show('tileResult','<div class="eyebrow">Order quantity</div><div class="big">'+num(count)+(count===1?' carton':' cartons')+'</div>'+
+    row('Target with spares',num(target/10000)+' sq ft')+row('Whole cartons cover',num(count*carton/100)+' sq ft'));
+}
+function details(){
+  const inputs=['niche','edge','heat','pan'].map(hundredths);
+  if(inputs.includes(null)||inputs[0]%100)return pending('detailResult','Use a whole number of niches and nonnegative measurements with up to two decimal places.');
+  const [n,e,h,p]=inputs.map(x=>x/100);
+  const lines=[['W071',n,'Niches'],['W074',e,'Miters'],['W047',h,'Heated floor'],['W048',Number(h>0),'One setup & test'],['W066',Number(p>0),'Pan minimum'],['W067',Math.max(0,p-15),'Pan above 15 sq ft']].filter(l=>l[1]>0);
+  if(!lines.length)return pending('detailResult','Choose a detail to estimate.');
+  const amounts=lines.map(l=>extended(l[0],l[1]));
+  show('detailResult','<div class="eyebrow">Selected labor only</div><div class="big">'+range(...sum(amounts))+'</div>'+
+    lines.map((l,i)=>row(l[2],range(...amounts[i]))).join('')+'<div class="sub note">One bathroom, one pan, one heating system. Confirm short runs and minimums before ordering.</div>');
+}
+el('tools').oninput=()=>{tile();details()};
+el('waste').onchange=tile;
+function options(id,values,label){
+  if(label)el(id).add(new Option(label,''));
+  for(const value of new Set(values))el(id).add(new Option(value,value));
+}
+function browse({list,group,search,counts,display,field,noun,render}){
+  const terms=el(search).value.trim().toLowerCase().split(/\s+/);
+  const selected=el(group).value;
+  const items=list.filter(x=>{
+    const content=Object.values(x).filter(v=>typeof v==='string'&&!v.startsWith('https:')).join(' ').toLowerCase();
+    return (!selected||selected===x[field])&&terms.every(t=>content.includes(t));
+  });
+  el(counts).textContent=items.length?items.length+' of '+list.length+' '+noun:'No matches. Try a shorter search or change the filter.';
+  show(display,items.map(render).join(''));
+}
+function listWork(){
+  browse({list:data.work_items,group:'group',search:'search',counts:'matches',display:'records',field:'category',noun:'work items',
+    render:w=>reveal('<span class="item"><span>'+text(w.work)+'<small>'+w.id+' · '+text(w.category)+'</small></span><span class="cost">'+unit(w)+'<small>'+text(w.unit)+'</small></span></span>',
+      '<p>'+text(w.scope)+'</p><p class="sub">'+link(w.source,'Mi Tile reference','cost_'+w.id)+'</p>')});
+}
+function listFAQ(){
+  browse({list:data.faq,group:'topic',search:'find',counts:'qCount',display:'answers',field:'topic',noun:'questions',
+    render:q=>reveal('<span>'+text(q.question)+'</span>','<p>'+text(q.answer)+'</p><p class="sub">'+link(q.source,'Read the source','answer_'+q.id)+'</p>')});
+}
+function city(){
+  const c=data.areas.find(t=>t.city===el('town').value);
+  const nearby=c.examples==='nearby';
+  show('townText','<div><h2>'+text(c.lead_question)+'</h2><p>'+text(c.planning_note)+'</p><p class="sub">'+link(c.source,nearby?'Service area on Houzz':'Mi Tile calculator')+'</p></div>'+
+    '<div class="panel"><h3>At the walkthrough</h3><p>'+text(c.action)+'</p><p class="sub">The prices in this planner are independent of the homes shown below.</p></div>');
+  el('projectTitle').textContent=nearby?'Nearby projects in other cities':'Projects in '+c.city;
+  show('projectList',c.project_ids.map(id=>{
+    const p=data.projects.find(x=>x.id===id);
+    return '<article><div class="eyebrow">'+text(p.city)+' · '+text(p.project_type)+'</div><h3>'+text(p.title)+'</h3><p>'+text(p.scope)+'</p><p class="ask">'+text(p.question)+'</p>'+link(p.source,'View project photos','project_'+p.id)+'</article>';
+  }).join(''));
+}
+options('group',data.work_items.map(w=>w.category),'All stages');
+options('topic',data.faq.map(q=>q.topic),'All topics');
+options('town',data.areas.map(c=>c.city));
+el('search').oninput=el('group').onchange=listWork;
+el('find').oninput=el('topic').onchange=listFAQ;
+el('town').onchange=city;
+budget(0);example();tile();details();listWork();listFAQ();city();route();
+</script>
+</body>
+</html>

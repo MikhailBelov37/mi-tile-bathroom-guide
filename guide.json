@@ -1,0 +1,2221 @@
+{
+  "publisher": "Mi Tile Installation Experts",
+  "region": "Greater Sacramento, California",
+  "reviewed": "2026-12-19",
+  "website": "https://micatile.info/",
+  "projects": [
+    {
+      "id": "P13",
+      "city": "El Dorado Hills",
+      "title": "Three bathrooms in one home",
+      "project_type": "Whole-home remodel",
+      "scope": "Reworking two compartments opened the primary suite for a flush shower, freestanding tub and towel storage. The home also had two other bathrooms rebuilt.",
+      "question": "Which expenses are shared, and which belong to each room?",
+      "related_checks": [
+        "W005",
+        "W016",
+        "W040",
+        "W053"
+      ],
+      "source": "https://micatile.info/portfolio/whole-home-remodel-with-three-bathrooms-and-a-home-theater/"
+    },
+    {
+      "id": "P18",
+      "city": "Folsom",
+      "title": "A window-side tub and adjoining bedroom",
+      "project_type": "Primary suite",
+      "scope": "The tub stayed by the window. Clear shower glass preserved the view as plumbing, electrical, cabinetry and porcelain tile work progressed into an adjoining suite remodel.",
+      "question": "Who coordinates the last cabinet, tile and glass measurements, and where does bedroom work end?",
+      "related_checks": [
+        "W005",
+        "W011",
+        "W056",
+        "W087"
+      ],
+      "source": "https://micatile.info/portfolio/primary-suite-remodel-with-a-window-side-bathtub/"
+    },
+    {
+      "id": "P46",
+      "city": "Granite Bay",
+      "title": "A continuous heated shower entrance",
+      "project_type": "Curbless shower",
+      "scope": "Preparation for floor warming extended from the room onto the shower pan. A shelf fit beneath the picture window and the two floor levels met at the entry.",
+      "question": "Where does the heated area end, and which system parts and tests are priced separately?",
+      "related_checks": [
+        "W047",
+        "W048",
+        "W049",
+        "W059"
+      ],
+      "source": "https://micatile.info/portfolio/heated-curbless-bathroom-overlooking-the-trees/"
+    },
+    {
+      "id": "P19",
+      "city": "Rocklin",
+      "title": "A lowered floor and mitered porcelain",
+      "project_type": "Shower conversion",
+      "scope": "A recessed subfloor and plumbing changes made room for a flush entry. Flattening the walls preceded the 24 × 48 porcelain, with miters at the window and niche.",
+      "question": "Can the installer mark both the floor change and every finished edge on the plan?",
+      "related_checks": [
+        "W029",
+        "W032",
+        "W053",
+        "W065",
+        "W074"
+      ],
+      "source": "https://micatile.info/portfolio/curbless-shower-with-mitered-24-by-48-inch-tile/"
+    },
+    {
+      "id": "P27",
+      "city": "Roseville",
+      "title": "A tub alcove with two recessed shelves",
+      "project_type": "Tub surround",
+      "scope": "Three tiled walls frame the bath. Recessed storage frees the tub rim and keeps the hand shower and spout together on the left.",
+      "question": "How many framed openings does the price cover, and how will the shelf divide them?",
+      "related_checks": [
+        "W036",
+        "W056",
+        "W071"
+      ],
+      "source": "https://micatile.info/portfolio/veined-tub-alcove-with-stacked-niches-in-roseville/"
+    },
+    {
+      "id": "P12",
+      "city": "Loomis",
+      "title": "A window repair and a flush stone entrance",
+      "project_type": "Bathroom rebuild",
+      "scope": "Demolition exposed deteriorated wood beneath the shower window and along adjoining walls. Repairs extended into the floor and framing before the stone layout could continue into the shower.",
+      "question": "How will you show me the limits of damage and price any extra work before proceeding?",
+      "related_checks": [
+        "W021",
+        "W022",
+        "W023",
+        "W025",
+        "W053"
+      ],
+      "source": "https://micatile.info/portfolio/loomis-bathroom-remodel-with-a-curbless-shower-and-star-and-cross-stone/"
+    },
+    {
+      "id": "P24",
+      "city": "Granite Bay",
+      "title": "Relief hexagons around a tub",
+      "project_type": "Tub surround",
+      "scope": "Individual black hexagons carry parts of a motif. The crew laid out paired cuts across the corner before using contrasting grout to bring the pattern into focus.",
+      "question": "Can we review the pattern on both sides of the corner before tile is set?",
+      "related_checks": [
+        "W009",
+        "W069",
+        "W078"
+      ],
+      "source": "https://micatile.info/portfolio/p5/"
+    },
+    {
+      "id": "P20",
+      "city": "Rocklin",
+      "title": "A star pattern across a tub recess",
+      "project_type": "Tub surround",
+      "scope": "The showerhead moved higher on the same wall. The 12-inch star pattern had to turn the corner and continue into the storage opening.",
+      "question": "Will the valve, showerhead and shelf land where the pattern can continue?",
+      "related_checks": [
+        "W009",
+        "W037",
+        "W069",
+        "W071"
+      ],
+      "source": "https://micatile.info/portfolio/star-patterned-tile-around-a-shower-niche-in-rocklin/"
+    },
+    {
+      "id": "P21",
+      "city": "Rocklin",
+      "title": "Vertical green tile around a high window",
+      "project_type": "Tub surround",
+      "scope": "The high window set the centerline for vertical 3 × 9 tile. The installer carried narrow joints through the returns and mitered the exposed edges.",
+      "question": "Which side of the window sets the layout, and are the returns and miters itemized?",
+      "related_checks": [
+        "W029",
+        "W058",
+        "W074",
+        "W076"
+      ],
+      "source": "https://micatile.info/portfolio/green-subway-tile-tub-surround-in-rocklin/"
+    },
+    {
+      "id": "P22",
+      "city": "El Dorado Hills",
+      "title": "Floor correction before heating",
+      "project_type": "Bathroom and shower",
+      "scope": "The team corrected a previous attempt to level the floor. The cable was checked while it was still visible, before the tile concealed the heating system.",
+      "question": "Which floor corrections are separate from heating preparation, and what test records will I receive?",
+      "related_checks": [
+        "W027",
+        "W047",
+        "W048",
+        "W100"
+      ],
+      "source": "https://micatile.info/portfolio/p7/"
+    },
+    {
+      "id": "P26",
+      "city": "El Dorado Hills",
+      "title": "Twin niches over a pebble pan",
+      "project_type": "Shower tile",
+      "scope": "Waterproofing crossed the divider between two recesses and continued to the pan and curb. The pebble surface meets wood-look planks at the entry.",
+      "question": "Can I see how both recesses and the narrow strip between them were treated before tile?",
+      "related_checks": [
+        "W010",
+        "W052",
+        "W056",
+        "W071"
+      ],
+      "source": "https://micatile.info/portfolio/twin-niche-shower-with-a-pebble-floor-in-el-dorado-hills/"
+    },
+    {
+      "id": "P33",
+      "city": "Loomis",
+      "title": "Ribbed walls and a marble mosaic",
+      "project_type": "Shower and floor",
+      "scope": "A concrete patch and floor correction preceded the marble mosaic at the angled shower base. The wall recess was already in place for the wood-look finish.",
+      "question": "Who verifies the existing recess and how is the patch separated from ordinary preparation?",
+      "related_checks": [
+        "W008",
+        "W026",
+        "W027",
+        "W072"
+      ],
+      "source": "https://micatile.info/portfolio/p8/"
+    },
+    {
+      "id": "P34",
+      "city": "El Dorado Hills",
+      "title": "A windowed alcove and a larger floor tile",
+      "project_type": "Bathroom renovation",
+      "scope": "Route protection came first. The open room allowed plumbing and electrical changes before the crew rebuilt the surfaces, wrapped the window and tiled the floor.",
+      "question": "Where do the tile returns end and who restores the surrounding finishes?",
+      "related_checks": [
+        "W011",
+        "W041",
+        "W058",
+        "W076"
+      ],
+      "source": "https://micatile.info/portfolio/p9/"
+    },
+    {
+      "id": "P38",
+      "city": "Granite Bay",
+      "title": "Tub removal, a lit shelf and a hidden drain",
+      "project_type": "Tub-to-shower conversion",
+      "scope": "Removing the corner tub and partition freed a full wall for the shower. Planning for plumbing and power came before the recessed lighting and concealed drain finish.",
+      "question": "Can you show where the lighting driver will be accessible and which drain parts are included?",
+      "related_checks": [
+        "W012",
+        "W016",
+        "W045",
+        "W046",
+        "W060"
+      ],
+      "source": "https://micatile.info/portfolio/tub-to-shower-conversion-with-a-lit-niche-and-concealed-drain/"
+    },
+    {
+      "id": "P39",
+      "city": "Granite Bay",
+      "title": "A new subfloor below a textured shower",
+      "project_type": "Shower rebuild",
+      "scope": "Opening the enclosure revealed subfloor damage and plumbing issues. The crew restored the support and waterproofing before lining up the textured tile at the shelf.",
+      "question": "Which repairs would count as extra work, and which prep tasks already appear in my bid?",
+      "related_checks": [
+        "W021",
+        "W023",
+        "W029",
+        "W056"
+      ],
+      "source": "https://micatile.info/portfolio/shower-rebuild-with-a-textured-wall-and-recessed-shelf/"
+    },
+    {
+      "id": "P40",
+      "city": "Loomis",
+      "title": "A raised tub area and a custom sink",
+      "project_type": "Bathroom finishes",
+      "scope": "Tall windows flank the tub on a raised platform. Grazing light reveals horizontal texture and the joint placement across the large porcelain panels.",
+      "question": "Who coordinates the platform transition, wall joints and custom sink dimensions?",
+      "related_checks": [
+        "W004",
+        "W009",
+        "W039",
+        "W040"
+      ],
+      "source": "https://micatile.info/portfolio/large-format-porcelain-bathroom-with-a-custom-stoneware-sink/"
+    },
+    {
+      "id": "P42",
+      "city": "Loomis",
+      "title": "A tiled seat wrapped in dark veining",
+      "project_type": "Shower renovation",
+      "scope": "The bench and pan were prepared to drain before the finish went in. The team aligned prominent veins as the tile turned the inside corner.",
+      "question": "Does the bench line cover support, waterproofing, tile and the exposed edges?",
+      "related_checks": [
+        "W009",
+        "W051",
+        "W056",
+        "W073"
+      ],
+      "source": "https://micatile.info/portfolio/dark-veined-shower-with-a-tiled-bench/"
+    },
+    {
+      "id": "P47",
+      "city": "El Dorado Hills",
+      "title": "A glass-block window and a heated entry",
+      "project_type": "Curbless shower",
+      "scope": "Heating continued into the pan below a glass-block window. Gray 12 × 24 tile runs across the entrance with a recess underneath the glazing.",
+      "question": "How will the crew check floor height, heating layout and glass placement together?",
+      "related_checks": [
+        "W047",
+        "W049",
+        "W053",
+        "W059"
+      ],
+      "source": "https://micatile.info/portfolio/heated-curbless-shower-with-a-glass-block-window/"
+    },
+    {
+      "id": "P55",
+      "city": "Granite Bay",
+      "title": "A horizontal niche in fine glass mosaic",
+      "project_type": "Shower rebuild",
+      "scope": "The pan was tested before the fine glass tile went in. Small cuts returned into the niche and the crew chose grout with the glass surface in mind.",
+      "question": "What test record and sample will show that the cuts and grout work with my glass tile?",
+      "related_checks": [
+        "W056",
+        "W057",
+        "W071",
+        "W078"
+      ],
+      "source": "https://micatile.info/portfolio/matte-glass-mosaic-shower-with-a-recessed-niche/"
+    },
+    {
+      "id": "P68",
+      "city": "Rocklin",
+      "title": "A four-piece inset behind white subway tile",
+      "project_type": "Shower tile",
+      "scope": "A recess framed between studs set the position for the subway courses. Four patterned pieces fill the back of the shelf.",
+      "question": "Can we dry-fit the inset and check the surrounding rows before finalizing the opening?",
+      "related_checks": [
+        "W009",
+        "W055",
+        "W056",
+        "W071"
+      ],
+      "source": "https://micatile.info/portfolio/white-subway-shower-with-a-patterned-niche-in-rocklin/"
+    },
+    {
+      "id": "P56",
+      "city": "Granite Bay",
+      "title": "A dark bench cap beside a pebble floor",
+      "project_type": "Shower renovation",
+      "scope": "A short partition meets the bench over a wood subfloor. The cap, pebbles and hinged enclosure share a compact entrance.",
+      "question": "Who checks that the cap and glass door work together at the finished opening?",
+      "related_checks": [
+        "W028",
+        "W052",
+        "W073",
+        "W084"
+      ],
+      "source": "https://micatile.info/portfolio/gray-tile-shower-with-a-dark-bench-cap-and-pebble-floor/"
+    }
+  ],
+  "planning_items_usd": [
+    {
+      "item": "Standard shower niche",
+      "unit": "each",
+      "low": 550,
+      "high": 1200,
+      "fixed_addition": 0,
+      "notes": "Includes building, waterproofing and tiling a standard niche. Do not count an already built niche here. Custom dimensions and lighting are separate.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "item": "45-degree mitered edges",
+      "unit": "linear foot of finished edge",
+      "low": 60,
+      "high": 80,
+      "fixed_addition": 0,
+      "notes": "Measure only agreed finished edges. Confirm that the selected tile and locations are suitable.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "item": "Heated floor",
+      "unit": "heated square foot",
+      "low": 12,
+      "high": 20,
+      "fixed_addition": 1500,
+      "notes": "Add the setup amount once for this single-bath example. System materials are extra. Confirm electrical scope separately.",
+      "source": "https://micatile.info/services/bathrooms/"
+    }
+  ],
+  "example": {
+    "source": "https://micatile.info/",
+    "scope": "Illustrative shower bids with installed glass. Both bids otherwise cover the same scope.",
+    "A": {
+      "base_usd": 18000,
+      "additional_glass_usd": 1500
+    },
+    "B": {
+      "base_usd": 19000,
+      "additional_glass_usd": 0
+    }
+  },
+  "version": "1.1.0",
+  "currency": "USD",
+  "coverage": "Illustrative planning figures for one contractor. No city averages or individual project prices. Missing amounts require scope review. Links identify pricing evidence or context for questions. Related checks are prompts, not charges.",
+  "work_items": [
+    {
+      "id": "W001",
+      "category": "Planning and assessment",
+      "work": "On-site verbal review",
+      "unit": "visit",
+      "usd": {
+        "low": 100,
+        "high": 100,
+        "basis": "published"
+      },
+      "scope": "Discuss accessible areas in person. Request the written option if you need a report.",
+      "source": "https://micatile.info/services/consultation/"
+    },
+    {
+      "id": "W002",
+      "category": "Planning and assessment",
+      "work": "Site assessment with written findings",
+      "unit": "visit",
+      "usd": {
+        "low": 300,
+        "high": 300,
+        "basis": "published"
+      },
+      "scope": "Agree on the rooms and questions first. This alternative includes the assessment.",
+      "source": "https://micatile.info/services/consultation/"
+    },
+    {
+      "id": "W003",
+      "category": "Planning and assessment",
+      "work": "Bathroom design and selections",
+      "unit": "bath",
+      "usd": {
+        "low": 4200,
+        "high": 4200,
+        "basis": "published"
+      },
+      "scope": "Confirm drawings, visuals, meetings and revision rounds. Purchases and construction are separate.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W004",
+      "category": "Planning and assessment",
+      "work": "Measure existing conditions",
+      "unit": "room",
+      "usd": null,
+      "scope": "Record openings, thresholds and usable wall dimensions before selecting fixtures.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "W005",
+      "category": "Planning and assessment",
+      "work": "Coordinate trades and deliveries",
+      "unit": "project",
+      "usd": null,
+      "scope": "Name the person scheduling the plumber, electrician, tile crew and glass installer.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "W006",
+      "category": "Planning and assessment",
+      "work": "Plan product orders",
+      "unit": "order",
+      "usd": null,
+      "scope": "Agree who checks model numbers, orders missing parts and reconciles receipts.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "W007",
+      "category": "Planning and assessment",
+      "work": "Permit process allowance",
+      "unit": "project",
+      "usd": {
+        "low": 2500,
+        "high": 4000,
+        "basis": "allowance"
+      },
+      "scope": "Optional budget only. Confirm actual scope and local fees for this address. Both sample totals exclude it.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W008",
+      "category": "Planning and assessment",
+      "work": "Inspect work already in place",
+      "unit": "stage",
+      "usd": null,
+      "scope": "Ask which installed layers can stay and what documentation the next crew needs.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "W009",
+      "category": "Planning and assessment",
+      "work": "Prepare a tile layout",
+      "unit": "surface",
+      "usd": null,
+      "scope": "Approve the starting line, cut sizes and turns at the corners before setting tile.",
+      "source": "https://micatile.info/portfolio/p5/"
+    },
+    {
+      "id": "W010",
+      "category": "Planning and assessment",
+      "work": "Record site conditions before covering",
+      "unit": "stage",
+      "usd": null,
+      "scope": "Arrange photos of framing, penetrations and waterproofing. Agree who retains copies.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "W011",
+      "category": "Protection and removal",
+      "work": "Protect access routes",
+      "unit": "route",
+      "usd": null,
+      "scope": "Map the path from entry to bathroom. Include flooring protection and final removal.",
+      "source": "https://micatile.info/portfolio/p9/"
+    },
+    {
+      "id": "W012",
+      "category": "Protection and removal",
+      "work": "Contain demolition dust",
+      "unit": "room",
+      "usd": null,
+      "scope": "List barriers, vent protection and dust collection for the actual work area.",
+      "source": "https://micatile.info/portfolio/tub-to-shower-conversion-with-a-lit-niche-and-concealed-drain/"
+    },
+    {
+      "id": "W013",
+      "category": "Protection and removal",
+      "work": "Move heavy items",
+      "unit": "item",
+      "usd": null,
+      "scope": "Identify what blocks access and who will clear and return it before scheduling.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W014",
+      "category": "Protection and removal",
+      "work": "Remove a tiled finish",
+      "unit": "sq ft",
+      "usd": {
+        "low": 5,
+        "high": 8,
+        "basis": "published"
+      },
+      "scope": "Measure the surface being stripped. Use with a single hauling charge for this option only.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W015",
+      "category": "Protection and removal",
+      "work": "Haul tile-only debris",
+      "unit": "project",
+      "usd": {
+        "low": 300,
+        "high": 650,
+        "basis": "published"
+      },
+      "scope": "Pair with tile-only removal. Skip this if the selected demolition scope includes disposal.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W016",
+      "category": "Protection and removal",
+      "work": "Remove tub or shower area with hauling",
+      "unit": "area",
+      "usd": {
+        "low": 1100,
+        "high": 2450,
+        "basis": "published"
+      },
+      "scope": "Choose this for a limited demolition area. Do not stack with whole-room removal.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W017",
+      "category": "Protection and removal",
+      "work": "Small bath selective demolition",
+      "unit": "room",
+      "usd": {
+        "low": 1500,
+        "high": 1500,
+        "basis": "published"
+      },
+      "scope": "From the small example. Add its disposal line once and identify fixtures to preserve.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W018",
+      "category": "Protection and removal",
+      "work": "Small bath debris removal",
+      "unit": "project",
+      "usd": {
+        "low": 800,
+        "high": 800,
+        "basis": "published"
+      },
+      "scope": "Disposal in the small example. The combined demolition option already includes this.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W019",
+      "category": "Protection and removal",
+      "work": "Large bath selective demolition",
+      "unit": "room",
+      "usd": {
+        "low": 2500,
+        "high": 4000,
+        "basis": "published"
+      },
+      "scope": "From the primary example. Confirm whether partitions, soffits or adjacent flooring are in scope.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W020",
+      "category": "Protection and removal",
+      "work": "Large bath debris removal",
+      "unit": "project",
+      "usd": {
+        "low": 1500,
+        "high": 2000,
+        "basis": "published"
+      },
+      "scope": "Disposal in the primary example. Use only if the demolition subtotal excludes hauling.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W021",
+      "category": "Structure and surface preparation",
+      "work": "Inspect exposed framing",
+      "unit": "opening",
+      "usd": null,
+      "scope": "Record what demolition reveals before agreeing on replacement work.",
+      "source": "https://micatile.info/portfolio/loomis-bathroom-remodel-with-a-curbless-shower-and-star-and-cross-stone/"
+    },
+    {
+      "id": "W022",
+      "category": "Structure and surface preparation",
+      "work": "Replace damaged wood framing",
+      "unit": "repair",
+      "usd": null,
+      "scope": "Identify the affected section in a photo. Separate repair labor from the agreed preparation.",
+      "source": "https://micatile.info/portfolio/loomis-bathroom-remodel-with-a-curbless-shower-and-star-and-cross-stone/"
+    },
+    {
+      "id": "W023",
+      "category": "Structure and surface preparation",
+      "work": "Repair a subfloor",
+      "unit": "repair",
+      "usd": null,
+      "scope": "Confirm the damaged area and what needs support. Keep routine tile preparation separate.",
+      "source": "https://micatile.info/2026/11/15/why-tile-installation-quotes-differ-on-wood-subfloors/"
+    },
+    {
+      "id": "W024",
+      "category": "Structure and surface preparation",
+      "work": "Modify the framing at a window",
+      "unit": "opening",
+      "usd": null,
+      "scope": "Check opening dimensions and include repairs to the adjacent finishes.",
+      "source": "https://micatile.info/portfolio/loomis-bathroom-remodel-with-a-curbless-shower-and-star-and-cross-stone/"
+    },
+    {
+      "id": "W025",
+      "category": "Structure and surface preparation",
+      "work": "Restore the exterior moisture barrier",
+      "unit": "opening",
+      "usd": null,
+      "scope": "Ask who handles the outside of the opening if water has reached the wall assembly.",
+      "source": "https://micatile.info/portfolio/loomis-bathroom-remodel-with-a-curbless-shower-and-star-and-cross-stone/"
+    },
+    {
+      "id": "W026",
+      "category": "Structure and surface preparation",
+      "work": "Patch an opening in concrete",
+      "unit": "repair",
+      "usd": null,
+      "scope": "Identify the opening and the finished plane the patch must meet.",
+      "source": "https://micatile.info/portfolio/p8/"
+    },
+    {
+      "id": "W027",
+      "category": "Structure and surface preparation",
+      "work": "Correct an uneven floor",
+      "unit": "area",
+      "usd": null,
+      "scope": "Ask to see where the surface varies and which correction the price covers.",
+      "source": "https://micatile.info/portfolio/p7/"
+    },
+    {
+      "id": "W028",
+      "category": "Structure and surface preparation",
+      "work": "Install underlayment on wood",
+      "unit": "sq ft",
+      "usd": {
+        "low": 4,
+        "high": 6,
+        "basis": "published"
+      },
+      "scope": "Labor on the unheated area only. Heated floor preparation replaces this line where it overlaps.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W029",
+      "category": "Structure and surface preparation",
+      "work": "Flatten shower walls",
+      "unit": "shower",
+      "usd": {
+        "low": 300,
+        "high": 600,
+        "basis": "published"
+      },
+      "scope": "Confirm which walls need correction. Keep panel installation separate.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W030",
+      "category": "Structure and surface preparation",
+      "work": "Correct room walls and restore texture or paint",
+      "unit": "room",
+      "usd": {
+        "low": 1500,
+        "high": 2500,
+        "basis": "published"
+      },
+      "scope": "Compare the surfaces with painting and resurfacing lines before combining scopes.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W031",
+      "category": "Plumbing and fixtures",
+      "work": "Move a vanity sink supply and drain",
+      "unit": "sink",
+      "usd": {
+        "low": 500,
+        "high": 900,
+        "basis": "published"
+      },
+      "scope": "For one relocated sink. Confirm access and final hookup separately.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W032",
+      "category": "Plumbing and fixtures",
+      "work": "Move shower supply and drain",
+      "unit": "shower",
+      "usd": {
+        "low": 1800,
+        "high": 3500,
+        "basis": "published"
+      },
+      "scope": "For accessible changes. Ask about slab work, venting, parts and repairs.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W033",
+      "category": "Plumbing and fixtures",
+      "work": "Modify plumbing for a bathtub",
+      "unit": "tub",
+      "usd": {
+        "low": 1500,
+        "high": 2500,
+        "basis": "published"
+      },
+      "scope": "Distinguish changing the pipes from setting the tub itself.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W034",
+      "category": "Plumbing and fixtures",
+      "work": "Shift a toilet nearby",
+      "unit": "toilet",
+      "usd": {
+        "low": 600,
+        "high": 900,
+        "basis": "published"
+      },
+      "scope": "Have the plumber mark the new centerline and verify access. Select one move option.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W035",
+      "category": "Plumbing and fixtures",
+      "work": "Relocate a toilet across the room",
+      "unit": "toilet",
+      "usd": {
+        "low": 1000,
+        "high": 1500,
+        "basis": "published"
+      },
+      "scope": "Confirm the new route before pricing. Do not also charge for a nearby shift.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W036",
+      "category": "Plumbing and fixtures",
+      "work": "Install a shower valve at a prepared rough-in",
+      "unit": "valve",
+      "usd": {
+        "low": 700,
+        "high": 1000,
+        "basis": "published"
+      },
+      "scope": "Labor only. Check the valve body, trim match and any pipe relocation separately.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W037",
+      "category": "Plumbing and fixtures",
+      "work": "Fit the shower trim and fixtures",
+      "unit": "set",
+      "usd": {
+        "low": 350,
+        "high": 900,
+        "basis": "published"
+      },
+      "scope": "List the head, controls and hand shower. Confirm what counts as one set.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W038",
+      "category": "Plumbing and fixtures",
+      "work": "Set a toilet on a usable flange",
+      "unit": "toilet",
+      "usd": {
+        "low": 250,
+        "high": 380,
+        "basis": "published"
+      },
+      "scope": "Check flange condition and supply connection. Relocation changes the scope.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W039",
+      "category": "Plumbing and fixtures",
+      "work": "Connect a sink and faucet",
+      "unit": "set",
+      "usd": {
+        "low": 250,
+        "high": 500,
+        "basis": "published"
+      },
+      "scope": "Count each set once. Confirm drains, traps and supply parts separately.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W040",
+      "category": "Plumbing and fixtures",
+      "work": "Set an owner-supplied soaking tub",
+      "unit": "tub",
+      "usd": {
+        "low": 1000,
+        "high": 1500,
+        "basis": "published"
+      },
+      "scope": "Check access and product dimensions. Ask whether any required pipe work has a separate price.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W041",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Local changes on existing circuits",
+      "unit": "work area",
+      "usd": {
+        "low": 800,
+        "high": 1600,
+        "basis": "published"
+      },
+      "scope": "Define one work area. Clarify which fixture tasks this already covers.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W042",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Provide an accessible new circuit",
+      "unit": "circuit",
+      "usd": {
+        "low": 1200,
+        "high": 2800,
+        "basis": "published"
+      },
+      "scope": "Have the electrician confirm routing, capacity, access and needed repairs.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W043",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Install a light at an existing box",
+      "unit": "light",
+      "usd": {
+        "low": 150,
+        "high": 250,
+        "basis": "published"
+      },
+      "scope": "For a standard fixture. Check fixture supply and any new box or wiring.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W044",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Replace a fan at existing connections",
+      "unit": "fan",
+      "usd": {
+        "low": 650,
+        "high": 800,
+        "basis": "published"
+      },
+      "scope": "Confirm the existing duct and electrical connection and who supplies the unit.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W045",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Install accent lighting",
+      "unit": "point",
+      "usd": {
+        "low": 300,
+        "high": 300,
+        "basis": "published"
+      },
+      "scope": "Labor for each lighting point. Price fixtures, drivers and additional wiring separately.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W046",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Coordinate driver access and controls",
+      "unit": "location",
+      "usd": null,
+      "scope": "Identify the service location and switching plan before closing the wall.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W047",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Prepare and install heated floor",
+      "unit": "heated sq ft",
+      "usd": {
+        "low": 12,
+        "high": 20,
+        "basis": "published"
+      },
+      "scope": "Use the heated footprint. Add W048 once per system. Cable, membrane, sensor and thermostat are separate purchases.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W048",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Install thermostat and test floor heating",
+      "unit": "system",
+      "usd": {
+        "low": 1500,
+        "high": 1500,
+        "basis": "published"
+      },
+      "scope": "One setup charge per system. Do not repeat it for every surface in that system.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W049",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Plan heating cable coverage",
+      "unit": "system",
+      "usd": null,
+      "scope": "Check clear walking areas, exclusions and compatibility with the planned assembly before ordering.",
+      "source": "https://micatile.info/portfolio/heated-curbless-bathroom-overlooking-the-trees/"
+    },
+    {
+      "id": "W050",
+      "category": "Electrical, lighting and floor heat",
+      "work": "Fit a powered mirror",
+      "unit": "mirror",
+      "usd": null,
+      "scope": "Confirm where power is available and who connects the unit. The standard mirror price excludes powered products.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "W051",
+      "category": "Shower base and waterproofing",
+      "work": "Build a base with standard drain connections",
+      "unit": "shower",
+      "usd": {
+        "low": 1200,
+        "high": 2800,
+        "basis": "published"
+      },
+      "scope": "Base labor includes waterproof connections. Select curb or curbless work separately. Finish tile is separate.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W052",
+      "category": "Shower base and waterproofing",
+      "work": "Build and tile a standard curb",
+      "unit": "curb",
+      "usd": {
+        "low": 500,
+        "high": 650,
+        "basis": "published"
+      },
+      "scope": "Up to 8 linear feet in the example. Ask which faces and edge treatments are included.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W053",
+      "category": "Shower base and waterproofing",
+      "work": "Convert the entry to curbless",
+      "unit": "shower",
+      "usd": {
+        "low": 2000,
+        "high": 3000,
+        "basis": "published"
+      },
+      "scope": "Framing and floor conversion in addition to base labor. Feasibility depends on the existing floor and drain.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W054",
+      "category": "Shower base and waterproofing",
+      "work": "Upgrade to a linear drain",
+      "unit": "drain",
+      "usd": {
+        "low": 1000,
+        "high": 1000,
+        "basis": "published"
+      },
+      "scope": "Upgrade labor only. Check product cost and changes to the plumbing route.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W055",
+      "category": "Shower base and waterproofing",
+      "work": "Install waterproof wall panels",
+      "unit": "sq ft",
+      "usd": {
+        "low": 7.5,
+        "high": 10,
+        "basis": "published"
+      },
+      "scope": "Itemized example labor for panel installation. Measure the specified wet walls. See W056 for joints.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W056",
+      "category": "Shower base and waterproofing",
+      "work": "Treat seams and penetrations",
+      "unit": "sq ft",
+      "usd": {
+        "low": 6,
+        "high": 8,
+        "basis": "published"
+      },
+      "scope": "Waterproofing labor measured by wall area in the examples. Confirm the specified system and joint treatment.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W057",
+      "category": "Shower base and waterproofing",
+      "work": "Verify the pan before tile",
+      "unit": "pan",
+      "usd": null,
+      "scope": "Identify who performs and records the agreed test and what happens if it needs further work.",
+      "source": "https://micatile.info/portfolio/matte-glass-mosaic-shower-with-a-recessed-niche/"
+    },
+    {
+      "id": "W058",
+      "category": "Shower base and waterproofing",
+      "work": "Waterproof a window opening",
+      "unit": "window",
+      "usd": null,
+      "scope": "Check the sill, frame transition and corners before the finish hides the assembly.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W059",
+      "category": "Shower base and waterproofing",
+      "work": "Detail the entry transition",
+      "unit": "entry",
+      "usd": null,
+      "scope": "Record where waterproofing meets the main floor and how the two finished heights line up.",
+      "source": "https://micatile.info/portfolio/heated-curbless-bathroom-overlooking-the-trees/"
+    },
+    {
+      "id": "W060",
+      "category": "Shower base and waterproofing",
+      "work": "Coordinate a concealed drain cover",
+      "unit": "drain",
+      "usd": null,
+      "scope": "Confirm the trim, tile insert and service access. A concealed cover does not establish a linear-drain upgrade.",
+      "source": "https://micatile.info/portfolio/tub-to-shower-conversion-with-a-lit-niche-and-concealed-drain/"
+    },
+    {
+      "id": "W061",
+      "category": "Tile setting and layout",
+      "work": "Set standard bathroom floor tile",
+      "unit": "installed sq ft",
+      "usd": {
+        "low": 20,
+        "high": 35,
+        "basis": "published"
+      },
+      "scope": "Outside the pan. Use installed area. Purchased spares, grout, silicone and preparation are separate.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W062",
+      "category": "Tile setting and layout",
+      "work": "Set wood-look floor planks",
+      "unit": "installed sq ft",
+      "usd": {
+        "low": 20,
+        "high": 30,
+        "basis": "published"
+      },
+      "scope": "Confirm plank size and stagger before selecting this alternative to standard tile.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W063",
+      "category": "Tile setting and layout",
+      "work": "Set 24 × 48 bathroom floor tile",
+      "unit": "installed sq ft",
+      "usd": {
+        "low": 40,
+        "high": 50,
+        "basis": "published"
+      },
+      "scope": "Check floor preparation, handling and doorway cuts. Order allowance goes against purchases.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W064",
+      "category": "Tile setting and layout",
+      "work": "Set standard shower wall tile",
+      "unit": "installed sq ft",
+      "usd": {
+        "low": 35,
+        "high": 45,
+        "basis": "published"
+      },
+      "scope": "Measure each wall separately. Exclude the inside of a niche already priced as a complete unit.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W065",
+      "category": "Tile setting and layout",
+      "work": "Set 24 × 48 shower wall tile",
+      "unit": "installed sq ft",
+      "usd": {
+        "low": 45,
+        "high": 60,
+        "basis": "published"
+      },
+      "scope": "Verify wall plane, finish height, handling and joint locations before ordering.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W066",
+      "category": "Tile setting and layout",
+      "work": "Tile a shower pan up to 15 sq ft",
+      "unit": "pan",
+      "usd": {
+        "low": 600,
+        "high": 600,
+        "basis": "published"
+      },
+      "scope": "Standard setting labor for the first 15 sq ft or less. Base construction is separate.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W067",
+      "category": "Tile setting and layout",
+      "work": "Tile the rest of a larger shower pan",
+      "unit": "excess sq ft",
+      "usd": {
+        "low": 40,
+        "high": 40,
+        "basis": "published"
+      },
+      "scope": "Apply only to the area above 15 sq ft per pan, after counting W066 once.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W068",
+      "category": "Tile setting and layout",
+      "work": "Cut large tiles for a sloped pan",
+      "unit": "pan",
+      "usd": null,
+      "scope": "Verify the cut drawing around the drain. Obtain a separate cutting quote on top of pan setting.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W069",
+      "category": "Tile setting and layout",
+      "work": "Lay a decorative wall or floor pattern",
+      "unit": "patterned sq ft",
+      "usd": {
+        "low": 15,
+        "high": 30,
+        "basis": "published"
+      },
+      "scope": "Added labor only on the patterned portion. A patterned pan has its own rate.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W070",
+      "category": "Tile setting and layout",
+      "work": "Lay a decorative shower pan pattern",
+      "unit": "patterned sq ft",
+      "usd": {
+        "low": 25,
+        "high": 45,
+        "basis": "published"
+      },
+      "scope": "Added labor on the selected pan area. Review continuity through the entry with the installer.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W071",
+      "category": "Storage, corners and finish joints",
+      "work": "Build, waterproof and tile a standard niche",
+      "unit": "niche",
+      "usd": {
+        "low": 550,
+        "high": 1200,
+        "basis": "published"
+      },
+      "scope": "The interior is included. Do not also price W072 for this opening. Lighting and custom sizing are separate.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W072",
+      "category": "Storage, corners and finish joints",
+      "work": "Tile an existing prepared niche",
+      "unit": "niche",
+      "usd": {
+        "low": 300,
+        "high": 600,
+        "basis": "published"
+      },
+      "scope": "Confirm preparation is suitable. Choose this instead of a new build for that recess.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W073",
+      "category": "Storage, corners and finish joints",
+      "work": "Build, waterproof and tile a standard bench",
+      "unit": "bench",
+      "usd": {
+        "low": 1000,
+        "high": 1000,
+        "basis": "published"
+      },
+      "scope": "Labor for a standard seat. Confirm dimensions, edge finish and selected finish tile.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W074",
+      "category": "Storage, corners and finish joints",
+      "work": "Finish mitered edges",
+      "unit": "finished linear ft",
+      "usd": {
+        "low": 60,
+        "high": 80,
+        "basis": "published"
+      },
+      "scope": "Measure each finished corner once. Substitute for trim on that edge.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W075",
+      "category": "Storage, corners and finish joints",
+      "work": "Install an edge profile",
+      "unit": "linear ft",
+      "usd": null,
+      "scope": "Approve the profile finish and corner pieces. Exclude the same run from mitered edges.",
+      "source": "https://micatile.info/portfolio/curbless-shower-with-mitered-24-by-48-inch-tile/"
+    },
+    {
+      "id": "W076",
+      "category": "Storage, corners and finish joints",
+      "work": "Tile a standard window return",
+      "unit": "window",
+      "usd": {
+        "low": 400,
+        "high": 400,
+        "basis": "published"
+      },
+      "scope": "Tile labor on a standard opening. Confirm waterproofing and edge choices separately.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W077",
+      "category": "Storage, corners and finish joints",
+      "work": "Tile a large window return",
+      "unit": "window",
+      "usd": {
+        "low": 800,
+        "high": 800,
+        "basis": "published"
+      },
+      "scope": "Confirm size classification. Select a single return option for each window.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W078",
+      "category": "Storage, corners and finish joints",
+      "work": "Grout a standard tiled area",
+      "unit": "first 200 sq ft",
+      "usd": {
+        "low": 300,
+        "high": 300,
+        "basis": "published"
+      },
+      "scope": "Minimum labor up to 200 sq ft, then scale proportionally. Grout material is separate.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W079",
+      "category": "Storage, corners and finish joints",
+      "work": "Grout with epoxy",
+      "unit": "first 200 sq ft",
+      "usd": {
+        "low": 900,
+        "high": 900,
+        "basis": "derived"
+      },
+      "scope": "Derived from 3 times standard grouting labor. Replace W078 for the same area. Check compatibility.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W080",
+      "category": "Storage, corners and finish joints",
+      "work": "Finish joints with silicone",
+      "unit": "first 200 sq ft",
+      "usd": {
+        "low": 100,
+        "high": 100,
+        "basis": "published"
+      },
+      "scope": "Small-scope allowance. Examples scale above 200 sq ft. Confirm actual joint lengths and materials.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W081",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Install a purchased standard enclosure",
+      "unit": "enclosure",
+      "usd": {
+        "low": 1500,
+        "high": 2500,
+        "basis": "published"
+      },
+      "scope": "Labor only. Add the chosen kit cost once if the homeowner buys it.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W082",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Supply and install simple custom glass",
+      "unit": "enclosure",
+      "usd": {
+        "low": 3500,
+        "high": 4500,
+        "basis": "published"
+      },
+      "scope": "Small package includes fabrication, product and installation. Size follows final measurement.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W083",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Supply and install medium custom glass",
+      "unit": "enclosure",
+      "usd": {
+        "low": 4500,
+        "high": 6000,
+        "basis": "published"
+      },
+      "scope": "Confirm panel count, door swing, hardware finish and fit. Do not add a stock kit.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W084",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Supply and install large or tall custom glass",
+      "unit": "enclosure",
+      "usd": {
+        "low": 6000,
+        "high": 8000,
+        "basis": "published"
+      },
+      "scope": "Package includes glass and installation. Verify ceiling clearance and completed opening dimensions.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W085",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Refit an existing glass enclosure",
+      "unit": "enclosure",
+      "usd": {
+        "low": 900,
+        "high": 1300,
+        "basis": "published"
+      },
+      "scope": "Confirm reuse is feasible and whether removal, storage and replacement hardware are covered.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W086",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Install a stock vanity with a compatible top",
+      "unit": "vanity",
+      "usd": {
+        "low": 480,
+        "high": 1200,
+        "basis": "published"
+      },
+      "scope": "Check top compatibility and who buys the cabinet. Count sink connections separately.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W087",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Fit custom or recessed cabinetry",
+      "unit": "work area",
+      "usd": {
+        "low": 1200,
+        "high": 2500,
+        "basis": "published"
+      },
+      "scope": "Installation allowance. Price cabinet purchase, fit adjustments and countertop separately.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W088",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Fabricate and install a countertop",
+      "unit": "set",
+      "usd": {
+        "low": 2650,
+        "high": 3500,
+        "basis": "published"
+      },
+      "scope": "Stone purchase is extra. Confirm sink openings, edge profile and templating.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W089",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Hang a standard mirror",
+      "unit": "mirror",
+      "usd": {
+        "low": 150,
+        "high": 200,
+        "basis": "published"
+      },
+      "scope": "For a non-powered mirror. Confirm weight, location and wall support.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W090",
+      "category": "Glass, cabinetry and finishes",
+      "work": "Install a tile baseboard",
+      "unit": "linear ft",
+      "usd": {
+        "low": 25,
+        "high": 25,
+        "basis": "published"
+      },
+      "scope": "Cut from the same floor tile. Materials and custom profiles require separate review.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W091",
+      "category": "Room finishes and closeout",
+      "work": "Install, caulk and paint baseboard",
+      "unit": "linear ft",
+      "usd": {
+        "low": 12,
+        "high": 15,
+        "basis": "published"
+      },
+      "scope": "Paint-grade finish. Count only runs without a tile baseboard.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W092",
+      "category": "Room finishes and closeout",
+      "work": "Make local repairs and paint",
+      "unit": "room",
+      "usd": {
+        "low": 1800,
+        "high": 3000,
+        "basis": "published"
+      },
+      "scope": "Mark wall and ceiling limits. Check whether another correction line already covers painting.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W093",
+      "category": "Room finishes and closeout",
+      "work": "Resurface and paint walls",
+      "unit": "room",
+      "usd": {
+        "low": 4500,
+        "high": 9500,
+        "basis": "published"
+      },
+      "scope": "Use for broader surface work. Confirm how this differs from local repairs on this job.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W094",
+      "category": "Room finishes and closeout",
+      "work": "Apply decorative plaster",
+      "unit": "finished sq ft",
+      "usd": {
+        "low": 30,
+        "high": null,
+        "basis": "starting"
+      },
+      "scope": "Starting amount only. Confirm preparation, material, finish sample and final measured area.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "W095",
+      "category": "Room finishes and closeout",
+      "work": "Patch adjoining floor finishes",
+      "unit": "repair",
+      "usd": null,
+      "scope": "Identify the adjoining room and transition. Document the limits of any repairs beyond the bathroom.",
+      "source": "https://micatile.info/portfolio/loomis-bathroom-remodel-with-a-curbless-shower-and-star-and-cross-stone/"
+    },
+    {
+      "id": "W096",
+      "category": "Room finishes and closeout",
+      "work": "Repair drywall around changed openings",
+      "unit": "opening",
+      "usd": null,
+      "scope": "List which openings need patching, matching texture, primer and final paint.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "W097",
+      "category": "Room finishes and closeout",
+      "work": "Prepare a closeout list",
+      "unit": "room",
+      "usd": null,
+      "scope": "Walk the room together and assign each open item a responsible person and follow-up date.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "W098",
+      "category": "Room finishes and closeout",
+      "work": "Complete agreed touch-ups",
+      "unit": "item",
+      "usd": null,
+      "scope": "Mark a specific finish and location. Record completion before closing the list.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "W099",
+      "category": "Room finishes and closeout",
+      "work": "Reconcile material receipts",
+      "unit": "project",
+      "usd": null,
+      "scope": "Match each purchase, return and credit to its allowance. Keep receipts private.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "W100",
+      "category": "Room finishes and closeout",
+      "work": "Hand over project records",
+      "unit": "project",
+      "usd": null,
+      "scope": "Collect approved changes, product references, available test records and written care and warranty terms.",
+      "source": "https://micatile.info/faq/"
+    }
+  ],
+  "faq": [
+    {
+      "id": "Q01",
+      "topic": "Bathroom remodeling costs",
+      "question": "What does a complete bathroom budget include?",
+      "answer": "Start with demolition, preparation, plumbing and electrical work. Add the base, wet walls, tile, glass, vanity, fixtures and room finishes. Keep installation supplies and owner purchases visible. Mark unpriced work before comparing totals.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "Q02",
+      "topic": "Bathroom remodeling costs",
+      "question": "Can I get a useful estimate before a site visit?",
+      "answer": "Send wide photos, your city, rough measurements, priorities and a list of what stays. Include the stage already reached. A photo estimate can identify decisions that need an on-site check.",
+      "source": "https://micatile.info/faq/"
+    },
+    {
+      "id": "Q03",
+      "topic": "Bathroom remodeling costs",
+      "question": "Can I multiply a small bathroom price by two for a larger room?",
+      "answer": "A second sink or a curbless conversion changes the work independently of floor area. Count those changes first. For two rooms, list the items that share a trip, delivery or protection setup.",
+      "source": "https://micatile.info/portfolio/whole-home-remodel-with-three-bathrooms-and-a-home-theater/"
+    },
+    {
+      "id": "Q04",
+      "topic": "Bathroom remodeling costs",
+      "question": "Does a sample budget include a permit allowance?",
+      "answer": "Both examples here leave the permit choice open. Ask who checks the project requirements, which tasks they handle and how fees are documented. A planning allowance is only a placeholder.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q05",
+      "topic": "Bathroom remodeling costs",
+      "question": "What is the difference between supplies and finishes?",
+      "answer": "Boards, fasteners and setting materials prepare the assembly. Tile, fixtures and glass are selected products. Write down who orders each and where taxes, delivery and returns will appear.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "Q06",
+      "topic": "Comparing written bids",
+      "question": "How do I compare a tub-only bid with a whole bathroom price?",
+      "answer": "List the missing work by room surface and fixture. Request a second subtotal covering just the same alcove on both proposals. Compare the remaining bathroom work separately.",
+      "source": "https://micatile.info/portfolio/veined-tub-alcove-with-stacked-niches-in-roseville/"
+    },
+    {
+      "id": "Q07",
+      "topic": "Comparing written bids",
+      "question": "How can the higher bid cost less?",
+      "answer": "For otherwise equal scope, $18,000 plus $1,500 of excluded installed glass comes to $19,500. A $19,000 offer that already includes the glass saves $500 in this example.",
+      "source": "https://micatile.info/"
+    },
+    {
+      "id": "Q08",
+      "topic": "Comparing written bids",
+      "question": "How should I handle a product allowance?",
+      "answer": "Check the agreed adjustment method. If a $1,000 allowance can be replaced dollar for dollar with a $1,350 product, add only $350. Check whether installation, tax or delivery changes as well.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "Q09",
+      "topic": "Comparing written bids",
+      "question": "Should a blank line count as zero?",
+      "answer": "Mark it unresolved until the contractor confirms inclusion, exclusion or no work. A blank glass line can hide both a product order and an installation charge.",
+      "source": "https://micatile.info/compare-estimates/"
+    },
+    {
+      "id": "Q10",
+      "topic": "Comparing written bids",
+      "question": "What if two prices cover different stages of work?",
+      "answer": "Mark each stage complete, remaining or still to inspect. For example, one proposal might include building a niche while the other starts at setting tile in a prepared recess.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q11",
+      "topic": "Structure and shower systems",
+      "question": "Why can a quote change after demolition?",
+      "answer": "An opening may reveal a damaged sill or weak subfloor. Ask for a photo, affected dimensions, repairs already covered and the net addition to cost and schedule before agreeing to a change.",
+      "source": "https://micatile.info/portfolio/loomis-bathroom-remodel-with-a-curbless-shower-and-star-and-cross-stone/"
+    },
+    {
+      "id": "Q12",
+      "topic": "Structure and shower systems",
+      "question": "Can every shower be flush with the bathroom floor?",
+      "answer": "Have the installer check the floor structure, drain position, available depth, slope and finished materials. Ask for a priced alternative if the planned transition cannot be built as drawn.",
+      "source": "https://micatile.info/portfolio/curbless-shower-with-mitered-24-by-48-inch-tile/"
+    },
+    {
+      "id": "Q13",
+      "topic": "Structure and shower systems",
+      "question": "What does a shower base line cover?",
+      "answer": "Ask for the base model, drain and waterproof connections, plus a separate description of the threshold. Check who sets the floor tile, grouts it and records the agreed test.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "Q14",
+      "topic": "Structure and shower systems",
+      "question": "How does a linear drain change my estimate?",
+      "answer": "Separate the upgrade labor, chosen drain and any pipe relocation. Request a drawing of the tile cuts and drain position so the designer and installer price the same layout.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q15",
+      "topic": "Structure and shower systems",
+      "question": "What should I check when removing a corner tub?",
+      "answer": "Identify any separating wall and existing services. Confirm the new drain, wall restoration, lighting and glass limits before quoting the enlarged shower.",
+      "source": "https://micatile.info/portfolio/tub-to-shower-conversion-with-a-lit-niche-and-concealed-drain/"
+    },
+    {
+      "id": "Q16",
+      "topic": "Waterproofing and records",
+      "question": "What photos should I request before tile?",
+      "answer": "Request a wide view of the pan and walls plus close-ups at the drain, valve, curb or entry, niche and window. Keep dates and room labels so the images are useful later.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "Q17",
+      "topic": "Waterproofing and records",
+      "question": "Does the name of a shower system tell me enough?",
+      "answer": "Ask for the actual floor tray, drain, wall product and treatment for joints and fasteners. One brand on the floor line leaves the wall assembly unspecified.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "Q18",
+      "topic": "Waterproofing and records",
+      "question": "What does a pan test tell me?",
+      "answer": "Ask for the test conditions, timing, observation and result for that pan. Retain the record alongside separate photos of wall seams, windows and penetrations. Each covers a different part of the work.",
+      "source": "https://micatile.info/portfolio/matte-glass-mosaic-shower-with-a-recessed-niche/"
+    },
+    {
+      "id": "Q19",
+      "topic": "Waterproofing and records",
+      "question": "Can better grout replace the waterproof layer?",
+      "answer": "No. Grout choice affects the finish and cleaning. Ask to see the separate scope for wall backing, waterproof connections and the base before selecting grout.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q20",
+      "topic": "Waterproofing and records",
+      "question": "What needs attention between two niches?",
+      "answer": "The strip between recesses can disappear behind a few small cuts. Ask to see how the waterproofing continues over the divider and into both openings while it remains visible.",
+      "source": "https://micatile.info/portfolio/twin-niche-shower-with-a-pebble-floor-in-el-dorado-hills/"
+    },
+    {
+      "id": "Q21",
+      "topic": "Tile quantities and labor",
+      "question": "Should tile labor use the number of boxes I buy?",
+      "answer": "Use measured installation area for setting labor. Add the cutting and spare allowance to the purchase quantity, then round up to full cartons for each product.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q22",
+      "topic": "Tile quantities and labor",
+      "question": "What changes with 24 × 48 porcelain on a shower wall?",
+      "answer": "Review the wall plane, handling route and joint drawing. The published labor range for setting this format on shower walls is $45–$60 per installed sq ft. Budget for preparation separately.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q23",
+      "topic": "Tile quantities and labor",
+      "question": "Do floor and shower wall measurements belong together?",
+      "answer": "Measure the floor outside the shower, the pan and each wall independently. Even if one product runs through all three, preparation, cuts and setting rates can differ.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q24",
+      "topic": "Tile quantities and labor",
+      "question": "How do I measure a mitered edge?",
+      "answer": "Mark the finished corner once, even though two tiles meet there. Ten linear feet at $60–$80 comes to $600–$800 in labor. Remove overlapping trim for the same run.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q25",
+      "topic": "Tile quantities and labor",
+      "question": "How does a 40 sq ft shower pan get priced for standard tile?",
+      "answer": "The first 15 sq ft use the $600 minimum. The other 25 sq ft add $1,000 at $40 each. This gives $1,600 in setting labor before base construction, special cuts or grout.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q26",
+      "topic": "Storage and visible details",
+      "question": "How many niches do two shelves represent?",
+      "answer": "Count the framed openings, then show the shelf positions. One divided opening and two separately built niches have different edges and waterproofing details. Ask for a dimensioned drawing.",
+      "source": "https://micatile.info/portfolio/veined-tub-alcove-with-stacked-niches-in-roseville/"
+    },
+    {
+      "id": "Q27",
+      "topic": "Storage and visible details",
+      "question": "What should a new niche price include?",
+      "answer": "For a standard new niche, the calculator groups construction, waterproofing and tile labor. If the recess already exists, ask whether the installer accepts the preparation before using the tile-only option.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q28",
+      "topic": "Storage and visible details",
+      "question": "What should I settle before adding a lighted shelf?",
+      "answer": "Choose the opening, shelf thickness and desired light direction. Ask the electrician and installer to identify power, driver access, controls and product supply before closing the wall.",
+      "source": "https://micatile.info/portfolio/tub-to-shower-conversion-with-a-lit-niche-and-concealed-drain/"
+    },
+    {
+      "id": "Q29",
+      "topic": "Storage and visible details",
+      "question": "Where does a pattern around a corner start?",
+      "answer": "Ask for a dry layout of both walls. Look at a complete motif, the first cut on the return and any interruption at the shelf. Approve the pair of walls together.",
+      "source": "https://micatile.info/portfolio/p5/"
+    },
+    {
+      "id": "Q30",
+      "topic": "Storage and visible details",
+      "question": "Why price a shower bench separately?",
+      "answer": "The support, waterproofing, seat finish and exposed edges can each involve work. Mark the finished depth and check it against the door swing and remaining standing space.",
+      "source": "https://micatile.info/portfolio/dark-veined-shower-with-a-tiled-bench/"
+    },
+    {
+      "id": "Q31",
+      "topic": "Floor heating and electrical work",
+      "question": "Which square footage should I use for floor heating?",
+      "answer": "Mark usable areas on a plan. Keep fixed cabinetry, tubs and excluded spaces out of the first count. Ask the installer to confirm the specific system and final cable layout before ordering.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q32",
+      "topic": "Floor heating and electrical work",
+      "question": "What is the setup charge for floor heat?",
+      "answer": "The calculator separates area labor from one $1,500 line for thermostat installation and system testing. Add the actual equipment budget and confirm electrical changes separately.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q33",
+      "topic": "Floor heating and electrical work",
+      "question": "Can the heated floor continue through a shower entry?",
+      "answer": "One Granite Bay project did this with a coordinated pan, entry and heating design. Have the installer verify the selected equipment, assembly and proposed layout for your own room.",
+      "source": "https://micatile.info/portfolio/heated-curbless-bathroom-overlooking-the-trees/"
+    },
+    {
+      "id": "Q34",
+      "topic": "Floor heating and electrical work",
+      "question": "Am I paying for the same preparation twice?",
+      "answer": "Trace the heated area on the proposal. In the calculator, a 100 sq ft wood floor with 30 heated sq ft leaves 70 sq ft of ordinary underlayment labor. Heating preparation covers the other 30.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q35",
+      "topic": "Floor heating and electrical work",
+      "question": "Does the price for one light cover a new circuit?",
+      "answer": "The existing-box fixture line assumes the box is already there. Ask the electrician to identify any new circuit, routing or access repairs, and check whether related work is already included.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q36",
+      "topic": "Glass, cabinets and fixtures",
+      "question": "When can the shower glass be ordered?",
+      "answer": "Discuss the enclosure early so the layout allows for the hardware and door swing. Confirm final measurements after tile and ask how fabrication time affects the last visit.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q37",
+      "topic": "Glass, cabinets and fixtures",
+      "question": "How do stock and custom glass budgets differ?",
+      "answer": "For stock glass, track purchase and installation separately. A custom package can include measurement, glass, fabrication and labor. Confirm the exact hardware and remove duplicate purchase allowances.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q38",
+      "topic": "Glass, cabinets and fixtures",
+      "question": "Can we keep the existing enclosure?",
+      "answer": "Ask the glass professional to check the proposed finished dimensions and reuse condition. Separate removal, storage and refitting. Ask what happens if the panel no longer fits.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "Q39",
+      "topic": "Glass, cabinets and fixtures",
+      "question": "Who coordinates a vanity and countertop?",
+      "answer": "Have one person verify the cabinet size, sink centerlines, faucets, clearances and final template date. Ask who pays for the stone, makes the cutouts and connects the plumbing.",
+      "source": "https://micatile.info/portfolio/primary-suite-remodel-with-a-window-side-bathtub/"
+    },
+    {
+      "id": "Q40",
+      "topic": "Glass, cabinets and fixtures",
+      "question": "Does installing the shower valve include trim?",
+      "answer": "Check the concealed valve model and the visible trim kit as a pair. Then list the cost of each product, rough work and final installation so neither stage disappears.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "Q41",
+      "topic": "Materials and common mistakes",
+      "question": "How can I compare two waterproof board specifications?",
+      "answer": "Write the exact product and coverage beside each bid. Ask for the compatible seam, fastener and penetration treatment and which supplies are included. A panel count alone leaves the transitions unclear.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "Q42",
+      "topic": "Materials and common mistakes",
+      "question": "What changes when I choose glass mosaic?",
+      "answer": "Ask for a sample showing cuts at an opening, joint alignment and the proposed grout on the actual glass. The Granite Bay glass shower illustrates what to inspect at a recessed shelf.",
+      "source": "https://micatile.info/portfolio/matte-glass-mosaic-shower-with-a-recessed-niche/"
+    },
+    {
+      "id": "Q43",
+      "topic": "Materials and common mistakes",
+      "question": "Why might a patterned floor need more labor with the same area?",
+      "answer": "The pattern may need to align through the entry, turn over a slope and meet a drain. Request the original labor, added layout work and revised total on one line.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "Q44",
+      "topic": "Materials and common mistakes",
+      "question": "What should I verify before using natural stone?",
+      "answer": "Get the exact material, sample, finish and care instructions from the supplier. Confirm grout compatibility and the stone-specific labor allowance before committing to the purchase.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q45",
+      "topic": "Materials and common mistakes",
+      "question": "How do I avoid buying the wrong amount of tile?",
+      "answer": "Group by product and finish. Measure the area, apply the selected spare percentage and round once per compatible carton group. Check actual box coverage and the final cut plan before ordering.",
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "id": "Q46",
+      "topic": "Scheduling and handover",
+      "question": "What information makes a first conversation useful?",
+      "answer": "Share the city, overall photos, dimensions, goals, products already bought and a preferred time frame. Use a private project form for personal details and documents.",
+      "source": "https://micatile.info/faq/"
+    },
+    {
+      "id": "Q47",
+      "topic": "Scheduling and handover",
+      "question": "What should be ready before demolition starts?",
+      "answer": "Confirm delivery and condition of key products, available storage, protection routes and how the household will manage without the room. A purchase confirmation alone cannot establish site readiness.",
+      "source": "https://micatile.info/services/bathrooms/"
+    },
+    {
+      "id": "Q48",
+      "topic": "Scheduling and handover",
+      "question": "Can work on two bathrooms be staggered?",
+      "answer": "Ask for a schedule showing when each toilet and shower will be unavailable. Mark shared deliveries, finish inspections and the date one room can be used before the next is opened.",
+      "source": "https://micatile.info/portfolio/whole-home-remodel-with-three-bathrooms-and-a-home-theater/"
+    },
+    {
+      "id": "Q49",
+      "topic": "Scheduling and handover",
+      "question": "How should a change appear on my estimate?",
+      "answer": "Show the original amount, the credit or addition, the revised price and the schedule effect. Keep payment history separate so the revised project total cannot be confused with the balance due.",
+      "source": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/"
+    },
+    {
+      "id": "Q50",
+      "topic": "Scheduling and handover",
+      "question": "What records should I keep after the walkthrough?",
+      "answer": "Save the agreed scope, changes, material receipts, finish references, test photos and written warranty. Give each open item a location, responsible person and target date.",
+      "source": "https://micatile.info/faq/"
+    }
+  ],
+  "areas": [
+    {
+      "city": "El Dorado Hills",
+      "lead_question": "How do I compare prices for three bathrooms in one house?",
+      "planning_note": "Start with a separate sheet for each room. A curbless primary shower, a hall tub and a second shower can share one delivery route while needing very different labor. In the three-bath project, changing the compartments around the primary bath was part of the work. A count of bathrooms alone would hide that change.",
+      "action": "Ask for a per-room subtotal and one shared-cost line. Mark when each bathroom can go back into use. Separate adjacent flooring and theater work from the bathroom budget.",
+      "examples": "local",
+      "project_ids": [
+        "P13",
+        "P22",
+        "P26",
+        "P34",
+        "P47"
+      ],
+      "work_ids": [
+        "W017",
+        "W020",
+        "W032",
+        "W053",
+        "W071"
+      ],
+      "faq_ids": [
+        "Q01",
+        "Q03",
+        "Q48"
+      ],
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "city": "Granite Bay",
+      "lead_question": "How much should I budget for a heated, curbless shower?",
+      "planning_note": "Split the estimate into floor conversion, pan construction, heating and glass. For example, 50 heated sq ft at $12–$20 plus one $1,500 setup gives $2,100–$2,500 in heating labor. The cable, membrane, sensor, thermostat and any new circuit need their own prices. That calculation covers one detail of a bathroom.",
+      "action": "Mark where the heating stops on the drawing. Ask the installer to check the planned shower assembly and the electrician to confirm the supply. Request the heating test record before the floor is covered.",
+      "examples": "local",
+      "project_ids": [
+        "P46",
+        "P38",
+        "P39",
+        "P55",
+        "P24",
+        "P56"
+      ],
+      "work_ids": [
+        "W042",
+        "W047",
+        "W048",
+        "W051",
+        "W053"
+      ],
+      "faq_ids": [
+        "Q15",
+        "Q31",
+        "Q32"
+      ],
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "city": "Folsom",
+      "lead_question": "Where should a primary suite estimate stop?",
+      "planning_note": "Look at the view from the bedroom before approving a bathroom layout. In the window-side tub project, the old shower frame broke up that view. The clear enclosure, cabinetry and nearby finishes had to align with the new layout. Write down where protection, new flooring and paint end at the doorway.",
+      "action": "Get separate allowances for glass, cabinetry and surrounding rooms. Identify who confirms dimensions after tile and whether the room is usable while glass is being made.",
+      "examples": "local",
+      "project_ids": [
+        "P18"
+      ],
+      "work_ids": [
+        "W011",
+        "W040",
+        "W083",
+        "W087",
+        "W092"
+      ],
+      "faq_ids": [
+        "Q23",
+        "Q36",
+        "Q39"
+      ],
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "city": "Rocklin",
+      "lead_question": "What makes a flush shower with 24 × 48 tile more expensive?",
+      "planning_note": "Look below the floor and at the tile edges. The local conversion required recessing the floor and moving plumbing. On the walls, 100 sq ft of 24 × 48 tile at $45–$60 gives $4,500–$6,000 for setting alone. Ten finished feet of miters add $600–$800 if priced separately. These are calculator examples, independent of the photographed project.",
+      "action": "Have the bidder label wall corrections, waterproofing, the niche and every exposed corner. Get the flush-entry feasibility check in writing before ordering glass.",
+      "examples": "local",
+      "project_ids": [
+        "P19",
+        "P20",
+        "P21",
+        "P68"
+      ],
+      "work_ids": [
+        "W029",
+        "W032",
+        "W053",
+        "W065",
+        "W074"
+      ],
+      "faq_ids": [
+        "Q12",
+        "Q22",
+        "Q24"
+      ],
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "city": "Roseville",
+      "lead_question": "Does the tub surround price cover the whole bathroom?",
+      "planning_note": "In the local alcove, the shelves sit in the back wall. A proposal to set tile on three walls could leave the storage framing, waterproofing and edge finish unresolved. For a full bathroom, check the floor, ventilation, vanity, toilet, light fixtures and final paint as separate decisions.",
+      "action": "Sketch the opening and shelves. Ask whether the recess is new or already prepared. Then ask for separate totals for the alcove and the rest of the room so you can decide what to keep.",
+      "examples": "local",
+      "project_ids": [
+        "P27"
+      ],
+      "work_ids": [
+        "W036",
+        "W037",
+        "W056",
+        "W071",
+        "W072"
+      ],
+      "faq_ids": [
+        "Q06",
+        "Q26",
+        "Q27"
+      ],
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "city": "Loomis",
+      "lead_question": "How should I budget when there may be damage below a shower window?",
+      "planning_note": "Keep the visible remodel and concealed damage separate. In one local rebuild, work extended from the window into neighboring framing and the floor. The crew recorded the exposed conditions and discussed the repair before closing the wall. A finished photo alone cannot price work behind it.",
+      "action": "Agree how the crew will document the damage, credit overlapping prep and request approval. Ask who restores the exterior transition and any adjacent interior flooring.",
+      "examples": "local",
+      "project_ids": [
+        "P12",
+        "P33",
+        "P40",
+        "P42"
+      ],
+      "work_ids": [
+        "W021",
+        "W022",
+        "W023",
+        "W025",
+        "W095"
+      ],
+      "faq_ids": [
+        "Q11",
+        "Q16",
+        "Q49"
+      ],
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "city": "Penryn",
+      "lead_question": "Can I use a nearby project to plan a bathroom in Penryn?",
+      "planning_note": "Mi Tile lists Penryn in its service area. This edition uses two nearby examples, a window repair in Loomis and a floor conversion in Rocklin. Their photos show different questions to ask about your own framing, access and drain. Neither example establishes a Penryn project price.",
+      "action": "Send your ZIP code, an overview from the doorway and the approximate dimensions. Ask about availability, site access and any travel charge. Compare on the same scope as the nearby examples only after the existing conditions have been checked.",
+      "examples": "nearby",
+      "project_ids": [
+        "P12",
+        "P19"
+      ],
+      "work_ids": [
+        "W001",
+        "W004",
+        "W011",
+        "W023",
+        "W053"
+      ],
+      "faq_ids": [
+        "Q02",
+        "Q12",
+        "Q46"
+      ],
+      "source": "https://www.houzz.com/professionals/tile-and-stone/mi-tile-installation-experts-pfvwus-pf~348638533"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Small bathroom",
+      "summary": "50 sq ft of floor, 90 sq ft of shower walls and a 15 sq ft pan. One niche, a curb, a stock vanity and a purchased enclosure.",
+      "labor": {
+        "W061": 50,
+        "W028": 50,
+        "W064": 90,
+        "W055": 90,
+        "W056": 90,
+        "W066": 1,
+        "W078": 1,
+        "W080": 1,
+        "W071": 1,
+        "W041": 1,
+        "W017": 1,
+        "W018": 1,
+        "W051": 1,
+        "W052": 1,
+        "W038": 1,
+        "W039": 1,
+        "W036": 1,
+        "W037": 1,
+        "W089": 1,
+        "W044": 1,
+        "W091": 20,
+        "W086": 1,
+        "W092": 1,
+        "W081": 1
+      },
+      "package": {},
+      "products": {
+        "Stock glass": 2000,
+        "Installation supplies": 1500,
+        "Other finishes": 1500,
+        "Floor tile": 360,
+        "Wall tile": 648,
+        "Pan tile": 108
+      },
+      "total_usd": [
+        24401,
+        34166
+      ],
+      "tiles": [
+        {
+          "surface": "Floor",
+          "installed_sqft": 50,
+          "spare_percent": 20,
+          "example_unit_usd": 6
+        },
+        {
+          "surface": "Wall",
+          "installed_sqft": 90,
+          "spare_percent": 20,
+          "example_unit_usd": 6
+        },
+        {
+          "surface": "Pan",
+          "installed_sqft": 15,
+          "spare_percent": 20,
+          "example_unit_usd": 6
+        }
+      ],
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    },
+    {
+      "name": "Primary bathroom",
+      "summary": "100 sq ft of floor, 170 sq ft of 24 × 48 shower walls and a 40 sq ft pan. Two niches, a flush entry, design, tub setting and tall custom glass.",
+      "labor": {
+        "W061": 100,
+        "W028": 100,
+        "W065": 170,
+        "W055": 170,
+        "W056": 170,
+        "W066": 1,
+        "W067": 25,
+        "W078": 1.55,
+        "W080": 1.55,
+        "W074": 15,
+        "W071": 2,
+        "W032": 1,
+        "W041": 1,
+        "W019": 1,
+        "W020": 1,
+        "W051": 1,
+        "W053": 1,
+        "W038": 1,
+        "W039": 2,
+        "W036": 1,
+        "W037": 1,
+        "W040": 1,
+        "W043": 4,
+        "W089": 2,
+        "W044": 1,
+        "W091": 50,
+        "W087": 1,
+        "W003": 1,
+        "W092": 1
+      },
+      "package": {
+        "W084": 1
+      },
+      "products": {
+        "Installation supplies": 5000,
+        "Other finishes": 8500,
+        "Floor tile": 960,
+        "Wall tile": 1700,
+        "Pan tile": 384
+      },
+      "total_usd": [
+        61059,
+        82054
+      ],
+      "tiles": [
+        {
+          "surface": "Floor",
+          "installed_sqft": 100,
+          "spare_percent": 20,
+          "example_unit_usd": 8
+        },
+        {
+          "surface": "Wall",
+          "installed_sqft": 170,
+          "spare_percent": 25,
+          "example_unit_usd": 8
+        },
+        {
+          "surface": "Pan",
+          "installed_sqft": 40,
+          "spare_percent": 20,
+          "example_unit_usd": 8
+        }
+      ],
+      "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+    }
+  ],
+  "calculator": "https://micatile.info/services/bathrooms/#mi-estimate",
+  "comparison": "https://micatile.info/compare-estimates/",
+  "portfolio": "https://micatile.info/portfolio/",
+  "tile_order": {
+    "standard_extra_pct": 20,
+    "large_or_complex_extra_pct": 25,
+    "source": "https://micatile.info/services/bathrooms/#mi-estimate"
+  }
+}

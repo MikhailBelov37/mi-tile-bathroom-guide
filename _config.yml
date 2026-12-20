@@ -1,0 +1,2 @@
+# Keep repository documentation in GitHub and serve only the workbook and its public resources.
+exclude: ["*.md", "*.py", "*.txt", "guide.json", "guide.schema.json", "work.csv"]
