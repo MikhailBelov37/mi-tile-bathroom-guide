@@ -141,6 +141,18 @@ function packages(v){
     note:(ready?"Matched low and high scenarios. ":"Fill in purchases and glass in both packages before comparing complete totals. ")+
     "These packages start with prepared surfaces and existing fixture locations. Extra floor demolition, leveling, permits, utility changes and concealed repairs require a separate review. Allow for all products including heating equipment and tile."};
 }
+function timeline(v){
+  const {base,inspections,per,overlap,delay}=v;
+  valid([base,inspections,per,overlap,delay].every(Number.isInteger),"Use whole working days and a whole number of inspections.");
+  const gross=inspections*per;
+  valid(overlap<=gross,"Days already covered cannot exceed the inspection buffer.");
+  valid(overlap<=base,"Days already covered cannot exceed the base schedule.");
+  const added=gross-overlap,days=base+added+delay;
+  const weeks=Math.floor(days/5),left=days%5;
+  return {days,gross,added,rows:[["Starting schedule",base],["Gross inspection buffer",gross],
+    ["Days already counted or worked in parallel",-overlap],["Other non-overlapping holds",delay]],
+    summary:weeks+" full workweek"+(weeks===1?"":"s")+" and "+left+" working day"+(left===1?"":"s")+" on a five-day schedule."};
+}
 const glassFields=(p,start)=>[
   option(p+"glass","Enclosure",start,glassOptions),
   money(p+"buy","Glass purchase ($) · blank if unknown",v=>v[p+"glass"]==="stock"),
@@ -195,7 +207,14 @@ const MODELS={
       num("floor","Dry floor (sq ft)",50,0,5000),
       yes("demo","Remove tub or shower and haul",true),
       yes("fixtures","Fit a stock vanity, one sink and one toilet",true)),
-      packageGroup("a",false),packageGroup("b",true)]}
+      packageGroup("a",false),packageGroup("b",true)]},
+  timeline:{fn:timeline,title:"How many working days should we plan for?",link:"buffer",
+    intro:"The example starts with ten working days. Reserve one day per inspection as a planning exercise. Subtract any waiting days already included in the schedule or covered by work that can proceed at the same time.",
+    groups:[group("Schedule",
+      num("base","Starting workdays",10,1,5000),num("inspections","Inspections",3,0,100),
+      num("per","Days to allow per inspection",1,0,100,null,true),
+      num("overlap","Buffer days already covered",0,0,5000,null,true),
+      num("delay","Other uncovered delays in workdays",0,0,5000,null,true))]}
 };
 function fields(model){return model.groups.flatMap(g=>g.fields)}
 function defaults(model){return Object.fromEntries(fields(model).map(f=>[f.key,String(f.value)]))}
@@ -225,6 +244,14 @@ function fieldHTML(f){
   return '<label class="'+(f.wide?'wide':'')+'" for="'+id+'">'+f.label+tag+'</label>';
 }
 function resultHTML(result){
+  if(result.days!==undefined){
+    return '<div class="metric"><div class="tag">Illustrative project duration</div>'+
+      '<strong class="total">'+result.days+' working day'+(result.days===1?'':'s')+'</strong>'+
+      '<p>'+result.summary+'</p><p class="delta"><b>'+result.added+' extra inspection day'+(result.added===1?'':'s')+
+      '</b>After removing time already covered.</p><table><tbody>'+
+      result.rows.map(([title,value])=>'<tr><th scope="row">'+title+'</th><td>'+value+'</td></tr>').join("")+
+      '</tbody></table><p class="detail">Count each delay once. This is a planning scenario. Neither inspection availability nor a completion date is guaranteed. Check actual holidays, inspection windows and any correction work separately.</p></div>';
+  }
   return result.metrics.map(m=>'<div class="metric"><div class="tag">'+m.title+'</div>'+
     '<strong class="total">'+range(m.total)+'</strong>'+(m.info?'<p>'+m.info+'</p>':'')+
     m.notes.map(t=>'<p class="detail">'+t+'</p>').join("")+

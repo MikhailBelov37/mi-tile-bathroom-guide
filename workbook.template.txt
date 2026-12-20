@@ -117,7 +117,7 @@ summary+div,.tip{padding-bottom:14px}
 <a href="#budget">Budgets</a><a href="#compare">Compare bids</a><a href="#tools">Calculators</a>
 <a href="#work">Work &amp; costs</a><a href="#cities">By city</a><a href="#questions">Questions</a>
 </nav>
-<div class="extras"><a href="field-notes.html">Remodeling field notes</a><a href="calculators.html">Five project calculators</a><a href="sources.html">Project &amp; media index</a></div>
+<div class="extras"><a href="field-notes.html">Remodeling field notes</a><a href="calculators.html">Six project calculators</a><a href="sources.html">Project &amp; media index</a></div>
 <noscript>This offline workbook needs JavaScript. The repository also includes the full guide in Markdown and CSV.</noscript>
 <main>
 <section id="budget">

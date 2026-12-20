@@ -11,7 +11,7 @@ from locality import BASE, link_to
 from planner import ROOT, DATA, WORK
 
 TOOLS = dict(conversion='Tub to shower', curbless='Curbless entry', formats='Tile formats',
-             extras='Extra costs', packages='Bathroom packages')
+             extras='Extra costs', packages='Bathroom packages', timeline='Working days')
 PAGES = ('field-notes.html', 'calculators.html', 'sources.html')
 CHANNEL = dict(A='Article', P='Project', Y='YouTube', H='Houzz', I='Instagram')
 CLEAN = re.compile(r'@|https?:|www\.|<|>|\b(?:drive|docs)\.google|libfile_|/workspace/|'
@@ -93,6 +93,13 @@ def page(name, title, desc, body, script, reviewed):
         current = ' aria-current="page"' if filename == name else ''
         return f'<a href="{filename}"{current}>{label}</a>'
     home = link_to('https://micatile.info/', name.removesuffix('.html'))
+    public_links = {
+        PAGES[0]: (DATA['portfolio'], 'See finished projects'),
+        PAGES[1]: (DATA['comparison'], 'Compare written estimates'),
+        PAGES[2]: (DATA['portfolio'], 'Browse the Mi Tile portfolio'),
+    }
+    target, caption = public_links[name]
+    referral = link_to(target, name.removesuffix('.html') + '_intro')
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -106,7 +113,7 @@ def page(name, title, desc, body, script, reviewed):
 <div class="wrap"><nav aria-label="Guide">
 {nav("index.html","Budget guide")}{nav(PAGES[0],"Field notes")}{nav(PAGES[1],"Calculators")}{nav(PAGES[2],"Source index")}</nav>
 <main><div class="intro"><div class="tag">Greater Sacramento &nbsp; / &nbsp; California</div>
-<h1>{attr(title)}</h1><p>{attr(desc)}</p></div>
+<h1>{attr(title)}</h1><p>{attr(desc)}</p><p><a class="go" href="{attr(referral)}">{caption} at micatile.info ↗</a></p></div>
 {body}</main>
 <footer><a href="{attr(home)}">See more work at micatile.info ↗</a><span>Mi Tile Installation Experts · Reviewed {reviewed}</span></footer></div>
 <script>
@@ -205,14 +212,14 @@ def generate():
     details = f'''<div class="tools" aria-label="Choose a calculator">{tabs}</div>
 <noscript>Turn on JavaScript for local calculations. Field notes and source links also work without it.</noscript>
 <section id="active"></section>
-<p class="hint">Planning examples in US dollars, using Mi Tile work ranges reviewed {DATA['reviewed']}. Each example covers only the listed work. Confirm conditions, delivery, tax, permits and product selections separately. No quote is submitted. Values stay on this page.</p>
+<p class="hint">Time estimates use working days. Cost examples use US dollars and Mi Tile work ranges reviewed {DATA['reviewed']}. Each example covers only the listed work. Confirm conditions, delivery, tax, permits and product selections separately. No quote is submitted. Values stay on this page.</p>
 <p><a href="index.html#work">View the work catalog</a> · <a href="{attr(link_to(DATA["calculator"],"calculators"))}">Open the full bathroom planner on micatile.info ↗</a></p>'''
     prices = {k: [v['work'], v['usd']['low'], v['usd']['high']] for k,v in WORK.items()
               if v['usd'] and v['usd']['high'] is not None}
     js = (ROOT / 'calculators.template.txt').read_text(encoding='utf-8')
     js = js.replace('@@RATES@@', json.dumps(prices, ensure_ascii=False).replace('<',r'\u003c'))
     result[PAGES[1]] = page(PAGES[1], 'Bathroom calculators',
-        'Compare five remodeling decisions. Edit the sample measurements, check the work included and print a breakdown for your walk-through.',
+        'Compare six remodeling decisions. Edit the sample measurements, check the work included and print a breakdown for your walk-through.',
         details, js, when)
     return result
 

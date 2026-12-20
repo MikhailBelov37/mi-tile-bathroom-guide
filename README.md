@@ -6,11 +6,11 @@ Two contractors can quote different prices for the same drawing. First check who
 
 [Bathroom cost breakdowns](COSTS.md) · [Work and unit costs](CATALOG.md) · [Project photos and field notes](PROJECTS.md) · [Shower systems](FIELD-GUIDE.md) · [50 questions](FAQ.md) · [Walkthrough checklist](CHECKLIST.md)
 
-## Field notes and five project calculators
+## Field notes and six project calculators
 
 [Read field notes](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/field-notes.html) · [Open the calculators](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/calculators.html) · [Browse articles, projects and social posts](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/sources.html)
 
-For a tub conversion, start by measuring the old and proposed footprints from the same wall. For a flush entry, compare the two ways of building the threshold. When buying tile, compare cartons and setting labor separately. Use the additional-cost worksheet to replace an allowance, then compare two packages for the same room.
+For a tub conversion, start by measuring the old and proposed footprints from the same wall. For a flush entry, compare the two ways of building the threshold. When buying tile, compare cartons and setting labor separately. Use the additional-cost worksheet to replace an allowance, then compare two packages for the same room. The schedule tool separates inspection days from work that can continue during a wait.
 
 The [field data](experience.json) pairs practical checks with a record to keep. Examples include real projects, design studies and sample bids. A source label identifies a topic. Related media may show the same room on several platforms. The collection omits private client records and private discussions.
 

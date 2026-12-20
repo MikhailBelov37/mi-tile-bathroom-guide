@@ -54,7 +54,7 @@ The static workbook reads embedded data locally. It uses no cookies, remote libr
 
 [Guide](README.md) · [Budgets](COSTS.md) · [Scope catalog](CATALOG.md)
 
-## How the five additional calculators work
+## How the six additional calculators work
 
 Each calculation runs in the page. The rates come from the same public work catalog as the workbook. Figures cover the selected lines only. Dollar amounts display to the nearest cent. The editable examples use US inches and square feet.
 
@@ -65,6 +65,7 @@ Each calculation runs in the page. The rates come from the same public work cata
 | Tile format | Round up the installed area with the selected spare percentage divided by coverage per carton. Multiply by price per carton when provided. | Setting labor uses installed area. Compare the same surface. Check cuts, finish suitability and supplier quantities. |
 | Extra costs | Start with the bid, replace an included allowance by the selection difference, add documented extras once, subtract other credits. | Pending costs stay open. A separate reserve uses the adjusted subtotal. Leave any pending selection blank to keep the original allowance. |
 | Bathroom packages | Hold the three net surface areas constant. Change entry, tile, glass, heat, niche and product choices by package. | One heated zone uses W047 on the heated area and one W048. One purchased enclosure uses W081 plus the purchase. W082–W084 include glass. |
+| Working days | Starting working days plus inspection count × days per inspection, less the days already covered, plus other non-overlapping delays. | The sample buffer reflects one scheduling example from Mi Tile. A five-day workweek converts days to weeks. Verify the actual release dates separately. |
 
 A standard niche includes its own tiling. Enter net field wall area and keep niche interiors outside that area. Assume a standard curb up to 8 ft where selected. Pan setting uses W066 once and W067 for area beyond 15 sq ft. Both conversion and package calculations apply W078 and W080 once per 200 sq ft of combined tiled area with a one-unit minimum and proportional scaling above that. The calculator leaves inputs in memory until the page is closed or refreshed.
 

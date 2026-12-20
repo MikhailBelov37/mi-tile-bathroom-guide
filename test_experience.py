@@ -19,7 +19,7 @@ class FieldTests(unittest.TestCase):
         self.assertEqual(set('APHYI'), {x['id'][0] for x in self.data['sources']})
         for key in ('notes','sources'):
             self.assertEqual(len({x["id"] for x in self.data[key]}),len(self.data[key]))
-        self.assertGreaterEqual(len(self.data['notes']),77)
+        self.assertGreaterEqual(len(self.data['notes']),100)
         self.assertGreaterEqual(len(self.data['sources']),287)
 
     def test_references(self):
