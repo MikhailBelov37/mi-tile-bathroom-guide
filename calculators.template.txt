@@ -1,0 +1,282 @@
+// All amounts come from the public catalog or the user's inputs. No network calls.
+const prices=@@RATES@@;
+const cash=n=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",
+  minimumFractionDigits:0,maximumFractionDigits:2}).format(Math.round(n*100)/100);
+const dec=n=>Number(n.toFixed(3)).toLocaleString("en-US",{maximumFractionDigits:3});
+const range=([lo,hi])=>cash(lo)+(Math.abs(hi-lo)<0.005?"":" – "+cash(hi));
+const sum=rows=>[0,1].map(i=>rows.reduce((n,r)=>n+r.bounds[i],0));
+const cents=n=>Math.round(n*100)/100;
+const fixed=(title,n)=>({title,bounds:[n,n]});
+function rate(id,count=1){
+  const [title,lo,hi]=prices[id];
+  return {title,unit:id+" · "+dec(count)+" × "+range([lo,hi]),bounds:[lo*count,hi*count]};
+}
+function valid(ok,message){if(!ok)throw new Error(message)}
+function option(key,label,value,items,when,wide=true){return {key,label,value,items,when,wide}}
+function num(key,label,value,min=0,max=1000000,when,wide=false){
+  return {key,label,value,min,max,when,wide};
+}
+const money=(key,label,when)=>num(key,label,"",0,1000000,when,true);
+const yes=(key,label,on=false)=>option(key,label,on?"yes":"no",{no:"No",yes:"Yes"});
+const group=(title,...fields)=>({title,fields});
+const glassOptions={omit:"Excluded · obtain separate price",stock:"Purchased · fit only",simple:"Simple custom · supplied and fitted",
+  mid:"Medium custom · supplied and fitted",tall:"Tall custom · supplied and fitted"};
+const pieces={standard:"Standard tile",large:"24 × 48 tile"};
+const entry={curb:"Standard curb",flush:"Curbless entry"};
+const glassCode={stock:'W081',simple:'W082',mid:'W083',tall:'W084'};
+function addGlass(rows,notes,g,buy){
+  if(g==='omit'){notes.push("Glass is outside this scope.");return}
+  rows.push(rate(glassCode[g]));
+  if(g==="stock")addProduct(rows,notes,buy,"Purchased enclosure");
+  else notes.push("Glass supply and installation are included once. Exclude glass from other purchases.");
+}
+function addProduct(rows,notes,value,label){
+  if(value===null)notes.push(label+" pending. This amount is outside the subtotal.");
+  else rows.push(fixed(label,value));
+}
+function finish(rows,area){
+  const factor=Math.max(1,area/200);
+  rows.push(rate('W078',factor),rate('W080',factor));
+}
+function shower(rows,area,pan,threshold,format,linear){
+  rows.push(rate('W051'),rate(threshold==="flush"?"W053":"W052"));
+  if(linear==="yes")rows.push(rate('W054'));
+  rows.push(rate('W055',area),rate('W056',area),rate(format==="large"?"W065":"W064",area),rate('W066'));
+  if(pan>15)rows.push(rate('W067',pan-15));
+}
+function metric(title,rows,notes=[],info=''){
+  return {title,rows,notes,info,total:sum(rows)};
+}
+function conversion(v){
+  const area=(v.length+2*v.depth)*v.height/144-v.openings,pan=v.length*v.depth/144;
+  valid(area>0,"Openings must be smaller than the combined walls.");
+  const strip=v.old-v.depth;
+  const notes=[strip>0?dec(strip)+" in of possible uncovered floor along the tub front ("+
+    dec(strip*v.length/144)+" sq ft). Check for existing tile underneath. Patching is excluded.":
+    strip<0?"The new footprint extends "+dec(-strip)+" in farther into the room. Check clearances.":"Both front edges line up if measured from the same wall."];
+  if(v.entry==="curb"&&v.length>96)notes.push("The sample curb rate covers up to 8 ft. Confirm the length and extra cost.");
+  const rows=[rate('W016')];
+  if(v.move==="yes")rows.push(rate('W032'));
+  rows.push(rate("W036"),rate("W037"));
+  if(v.prep==="yes")rows.push(rate('W029'));
+  shower(rows,area,pan,v.entry,v.format,v.linear);
+  if(v.niche==="yes")rows.push(rate('W071'));
+  finish(rows,area+pan);
+  addGlass(rows,notes,v.glass,v.buy);
+  addProduct(rows,notes,v.goods,"Other materials and fixtures");
+  notes.push("Assumes three tiled walls, valve and trim work, pan, entry, wall panels, seam treatment, tile, grout and silicone. Hauling is in removal. Confirm any drain-only changes, substrate repairs and dry-area work separately.");
+  return {metrics:[metric("Selected conversion scope",rows,notes,dec(area)+" sq ft of walls · "+dec(pan)+" sq ft of pan")]};
+}
+function curbless(v){
+  const a=[rate('W051'),rate('W052')],b=[rate('W051'),rate('W053')];
+  if(v.linear==="both")a.push(rate('W054'));
+  if(v.linear!=="neither")b.push(rate('W054'));
+  if(v.extra!==null)b.push(fixed("Additional confirmed work",v.extra));
+  const A=metric("A · Base with curb",a),B=metric("B · Base with flush entry",b);
+  const paired=B.total.map((n,i)=>n-A.total[i]);
+  return {metrics:[A,B],delta:range(paired)+" added in B",
+    note:"Compares the low with the low and the high with the high, using the same base work. The standard curb and curbless work are alternatives. "+
+      (v.extra===null?"Any separate site work remains unpriced. ":"")+
+      "Tile setting on the pan, drain product, tile purchases and plumbing relocation are excluded. A floor survey is needed before assuming a recess is possible."};
+}
+function formats(v){
+  const wall=v.surface==="wall";
+  const details=["a","b"].map((p,i)=>{
+    const size=v[p+"box"],spare=v[p+"spare"],unit=v[p+"price"];
+    // Integer hundredths prevent a whole carton boundary from rounding up twice.
+    const boxes=Math.ceil((Math.round(v.area*100)*(10000+Math.round(spare*100)))/(10000*Math.round(size*100)));
+    const purchased=cents(boxes*size);
+    const code=wall?(i?"W065":"W064"):(i?"W063":"W061");
+    const rows=[rate(code,v.area)],notes=[];
+    if(unit===null)notes.push("Box price pending. Only setting labor is shown.");
+    else rows.push(fixed("Tile · "+boxes+" cartons at "+cash(unit),cents(boxes*unit)));
+    const info=boxes+" cartons · "+dec(purchased)+" sq ft ordered · "+dec(purchased-v.area)+" sq ft above installed area";
+    return metric(i?"B · 24 × 48":"A · Standard tile",rows,notes,info);
+  });
+  const priced=(v.aprice===null)===(v.bprice===null);
+  return {metrics:details,delta:priced?pairedDifference(details):"Incomplete comparison",
+    note:(priced?"Matched low and high scenarios for the same installed area. ":"Enter both carton prices or clear both. ")+
+      "Labor uses installed area only. Spare percentages are editable examples. Check pattern cuts, actual carton coverage, substrate, trim, grout and setting materials separately."};
+}
+function extras(v){
+  const rows=[fixed('Base including allowance',v.base)],notes=[];
+  valid(v.allow<=v.base,"The included allowance cannot exceed your base.");
+  if(v.selected===null)notes.push("Selection pending. The original allowance stays in the base.");
+  else rows.push(fixed("Selection less original allowance",cents(v.selected-v.allow)));
+  for(const [key,label] of [['repair','Repair'],['owner','Direct purchases'],['fee','Delivery, tax and fees']]){
+    if(v[key]==='extra')rows.push(fixed(label,v[key+'price']));
+    if(v[key]==='open')notes.push(label+" pending. No amount added.");
+  }
+  rows.push(fixed("Other confirmed credits",-v.credit));
+  const total=sum(rows)[0];
+  valid(total>=0,"Credits exceed the selected scope. Verify the base and deductions.");
+  const reserve=cents(total*v.reserve/100);
+  return {metrics:[metric("Known scope including changes",rows,notes)],delta:cash(total+reserve)+" with reserve",
+    note:"Change from base "+cash(total-v.base)+". Optional planning reserve "+cash(reserve)+" ("+dec(v.reserve)+"% of the adjusted subtotal). Keep the reserve separate from approved charges. Pending items still need prices."};
+}
+function pairedDifference(metrics){
+  const [a,b]=metrics;
+  const d=b.total.map((n,i)=>n-a.total[i]);
+  return "B minus A · "+cash(d[0])+" at low / "+cash(d[1])+" at high";
+}
+function packages(v){
+  const metrics=["a","b"].map(p=>{
+    const rows=[],notes=[];
+    if(v.demo==="yes")rows.push(rate('W016'));
+    rows.push(rate("W036"),rate("W037"));
+    shower(rows,v.wall,v.pan,v[p+"entry"],v[p+"format"],v[p+"linear"]);
+    if(v.floor)rows.push(rate(v[p+"floor"]==="large"?"W063":"W061",v.floor));
+    if(v.fixtures==="yes")rows.push(rate("W086"),rate("W039"),rate("W038"));
+    if(v[p+"niche"]==="yes")rows.push(rate("W071"));
+    const heating=v[p+"heat"];
+    valid(heating<=v.floor,"Package "+p.toUpperCase()+" has more heated area than dry floor.");
+    if(heating)rows.push(rate("W047",heating),rate("W048"));
+    finish(rows,v.wall+v.pan+v.floor);
+    addGlass(rows,notes,v[p+"glass"],v[p+"buy"]);
+    addProduct(rows,notes,v[p+"goods"],"Other purchases");
+    return metric("Package "+p.toUpperCase()+" · known scope",rows,notes);
+  });
+  const ready=metrics.every(m=>!m.notes.some(t=>t.includes("pending")||t.includes("outside this scope")));
+  return {metrics,delta:ready?pairedDifference(metrics):"Partial totals only",
+    note:(ready?"Matched low and high scenarios. ":"Fill in purchases and glass in both packages before comparing complete totals. ")+
+    "These packages start with prepared surfaces and existing fixture locations. Extra floor demolition, leveling, permits, utility changes and concealed repairs require a separate review. Allow for all products including heating equipment and tile."};
+}
+const glassFields=(p,start)=>[
+  option(p+"glass","Enclosure",start,glassOptions),
+  money(p+"buy","Glass purchase ($) · blank if unknown",v=>v[p+"glass"]==="stock"),
+  money(p+"goods","Supplies and fixtures except glass ($) · blank if unknown")
+];
+const changeFields=(key,label)=>[
+  option(key,label,"open",{open:"Awaiting price",included:"Already covered or unnecessary",extra:"Additional confirmed cost"}),
+  num(key+"price",label+" ($)",0,0,1000000,v=>v[key]==="extra",true)
+];
+const packageGroup=(p,up)=>group("Package "+p.toUpperCase(),
+  option(p+"entry","Entry",up?"flush":"curb",entry,null,false),
+  option(p+"format","Shower wall tile",up?"large":"standard",pieces,null,false),
+  option(p+"floor","Dry floor tile","standard",pieces,null,false),
+  num(p+"heat","Heated floor (sq ft)",0,0,5000),
+  yes(p+"linear","Linear drain upgrade",up),
+  yes(p+"niche","One complete standard niche",up),
+  ...glassFields(p,up?"simple":"stock"));
+const MODELS={
+  conversion:{fn:conversion,title:"Replace a bathtub with a shower",link:"footprint",
+    intro:"Measure from the same back wall to each front edge. These sample dimensions assume two equal side walls. Deduct openings and any niche priced separately.",
+    groups:[group("Existing tub and new shower",
+      num("old","Old projection (in)",32,1,240),num("depth","New depth (in)",30,1,240),
+      num("length","Back wall (in)",60,1,360),num("height","Tile height (in)",96,1,300),
+      num("openings","Total openings (sq ft)",0,0,2000)),
+    group("Work to include",option("entry","Entry","curb",entry),option("format","Wall format","standard",pieces),
+      yes("move","Move supply and drain together"),yes("prep","Flatten shower walls"),
+      yes("linear","Linear drain upgrade"),yes("niche","One complete standard niche"),...glassFields("","omit"))]},
+  curbless:{fn:curbless,title:"Compare a curb with a flush entry",link:"section",
+    intro:"One base per option. The flush-entry labor replaces the standard curb. Compare both before adding separate costs for conditions beyond the included floor conversion.",
+    groups:[group("One shower · curb up to 8 ft",
+      option("linear","Linear drain upgrade","neither",{neither:"Neither option",flush:"Flush entry only",both:"Both options"}),
+      money("extra","Additional work only for B ($) · blank if unknown"))]},
+  formats:{fn:formats,title:"Standard tile or 24 × 48?",link:"batch",
+    intro:"Use one surface at a time. Enter the coverage printed on each carton. Both options count the same installed area.",
+    groups:[group("Installed surface",option("surface","Location","wall",{wall:"Shower walls",floor:"Bathroom floor outside the shower"}),
+      num("area","Net area (sq ft)",100,0.01,100000)),
+      ...['a','b'].map((p,i)=>group(i?"B · 24 × 48":"A · Standard tile",
+        num(p+"box","Sq ft per carton",i?16:12,0.01,1000),
+        num(p+"spare","Extra for cuts (%)",i?25:20,0,100),
+        money(p+"price","Price per carton ($) · blank for labor only")))]},
+  extras:{fn:extras,title:"What will the additions cost?",link:"allowance",
+    intro:"The example starts with an allowance inside the bid. Enter the new price on the same basis. Count each uncovered cost in only one category.",
+    groups:[group("Base and selection",
+      num("base","Base bid ($)",20000),num("allow","Included allowance ($)",800),
+      money("selected","New price for that selection ($) · blank to keep allowance")),
+    group("Outside the base",...changeFields("repair","Repair"),...changeFields("owner","Direct purchases"),...changeFields("fee","Delivery, tax and fees")),
+    group("Adjustments",num("credit","Other credits ($)",0),num("reserve","Optional reserve (%)",0,0,100))]},
+  packages:{fn:packages,title:"Two packages for the same bathroom",link:"package",
+    intro:"Use net installed areas. Exclude the pan from the dry floor. Enter products, supplies and fixtures separately for each package. A heated area above zero adds one thermostat installation.",
+    groups:[group("Shared scope",
+      num("wall","Net shower walls (sq ft)",100,0.01,5000),num("pan","Shower pan (sq ft)",15,0.01,500),
+      num("floor","Dry floor (sq ft)",50,0,5000),
+      yes("demo","Remove tub or shower and haul",true),
+      yes("fixtures","Fit a stock vanity, one sink and one toilet",true)),
+      packageGroup("a",false),packageGroup("b",true)]}
+};
+function fields(model){return model.groups.flatMap(g=>g.fields)}
+function defaults(model){return Object.fromEntries(fields(model).map(f=>[f.key,String(f.value)]))}
+function calculate(model,raw){
+  const v={};
+  for(const f of fields(model)){
+    if(f.when&&!f.when(raw))continue;
+    const x=String(raw[f.key]??"").trim();
+    if(f.items){
+      valid(Object.hasOwn(f.items,x),"Choose a valid option for "+f.label+".");v[f.key]=x;continue;
+    }
+    if(!x&&f.value===""){v[f.key]=null;continue}
+    const n=Number(x);
+    valid(/^(?:\d+\.?\d{0,2}|\.\d{1,2})$/.test(x)&&n>=f.min&&n<=f.max,
+      "Check "+f.label+". Enter "+f.min+" to "+f.max+" with at most two decimal places.");
+    v[f.key]=n;
+  }
+  return model.fn(v);
+}
+// UI templates contain only static copy, generated catalog data, or formatted numbers.
+function fieldHTML(f){
+  const id='input-'+f.key;
+  const tag=f.items?'<select id="'+id+'">'+Object.entries(f.items).map(([key,t])=>
+    '<option value="'+key+'">'+t+'</option>').join("")+'</select>':
+    '<input id="'+id+'" type="number" inputmode="decimal" min="'+f.min+'" max="'+f.max+
+    '" step="0.01" '+(f.value===''?'placeholder="Pending"':'required')+'>';
+  return '<label class="'+(f.wide?'wide':'')+'" for="'+id+'">'+f.label+tag+'</label>';
+}
+function resultHTML(result){
+  return result.metrics.map(m=>'<div class="metric"><div class="tag">'+m.title+'</div>'+
+    '<strong class="total">'+range(m.total)+'</strong>'+(m.info?'<p>'+m.info+'</p>':'')+
+    m.notes.map(t=>'<p class="detail">'+t+'</p>').join("")+
+    '<details><summary>Show '+m.rows.length+' cost lines</summary><table><tbody>'+
+    m.rows.map(r=>'<tr><th scope="row">'+r.title+(r.unit?'<small>'+r.unit+'</small>':'')+
+      '</th><td>'+range(r.bounds)+'</td></tr>').join("")+'</tbody></table></details></div>').join("")+
+    (result.delta?'<div class="delta"><b>'+result.delta+'</b></div><p>'+result.note+'</p>':'');
+}
+function start(){
+  const store=new Map();
+  const active=document.getElementById("active");
+  function render(){
+    const slug=location.hash.slice(1);
+    const key=Object.hasOwn(MODELS,slug)?slug:"conversion";
+    const m=MODELS[key],fs=fields(m);
+    const raw=store.get(key)||defaults(m);
+    store.set(key,raw);
+    for(const a of document.querySelectorAll(".tools a")){
+      if(a.hash==="#"+key)a.setAttribute("aria-current","page");
+      else a.removeAttribute("aria-current");
+    }
+    document.title=m.title+" | Mi Tile";
+    active.innerHTML='<div class="panel"><div class="sheet"><h2>'+m.title+'</h2><p>'+m.intro+'</p>'+
+      m.groups.map(g=>'<fieldset><legend>'+g.title+'</legend>'+g.fields.map(fieldHTML).join("")+'</fieldset>').join("")+
+      '<div class="controls"><button id="showresult">See results ↓</button><button id="restore">Reset example</button><a href="field-notes.html#'+m.link+'">Read the field note →</a></div></div>'+
+      '<div class="output" tabindex="-1" id="answer" aria-live="polite" aria-atomic="true"></div></div>';
+    const output=document.getElementById("answer");
+    const controls=fs.map(f=>[f,document.getElementById("input-"+f.key)]);
+    for(const [f,el] of controls)el.value=raw[f.key];
+    function update(){
+      const opened=Array.from(output.querySelectorAll("details"),e=>e.open);
+      for(const [f,el] of controls)raw[f.key]=el.value;
+      for(const [f,el] of controls){
+        el.disabled=el.parentElement.hidden=!!(f.when&&!f.when(raw));
+        el.setAttribute("aria-invalid",String(!el.disabled&&!el.validity.valid));
+      }
+      try{
+        valid(!controls.some(([,el])=>!el.disabled&&el.validity.badInput),"Finish entering the highlighted number.");
+        output.innerHTML=resultHTML(calculate(m,raw));
+        output.querySelectorAll("details").forEach((e,i)=>{e.open=!!opened[i]});
+      }catch(error){output.textContent=error.message}
+    }
+    document.getElementById("showresult").onclick=()=>{output.focus();output.scrollIntoView({block:"start"})};
+    document.getElementById("restore").onclick=()=>{store.delete(key);render()};
+    active.oninput=update;
+    active.onchange=update;
+    update();
+  }
+  let folded=[];
+  window.addEventListener("beforeprint",()=>{folded=[...active.querySelectorAll("details:not([open])")];folded.forEach(x=>x.open=true)});
+  window.addEventListener("afterprint",()=>folded.forEach(x=>x.open=false));
+  window.addEventListener("hashchange",render);
+  render();
+}
+if(typeof document!=="undefined") start();

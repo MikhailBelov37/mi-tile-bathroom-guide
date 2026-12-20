@@ -136,7 +136,10 @@ class ContentTests(unittest.TestCase):
             content=path.read_text(encoding='utf-8')
             for url in re.findall(r'\]\(([^)]+)\)',content):
                 if '://' in url:
-                    self.check_url(url)
+                    if url in {'https://mikhailbelov37.github.io/mi-tile-bathroom-guide/' + page for page in build.experience.PAGES}:
+                        self.assertEqual(path.name, 'README.md')
+                    else:
+                        self.check_url(url)
                 else:
                     self.assertTrue((ROOT/url.split('#')[0]).is_file(),(path,url))
         for path in ROOT.glob('*'):

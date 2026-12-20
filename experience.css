@@ -1,0 +1,107 @@
+*{box-sizing:border-box}
+:root{--ink:#163b34;--soft:#e4ece7;--rust:#96401e;--page:#faf9f4;--edge:#cad6cf;--dim:#476058;--serif:Georgia,serif}
+body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--page);font-variant-numeric:tabular-nums}
+.wrap{width:min(1130px,91%);margin:auto}
+header{background:var(--ink);color:white}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+header .row{padding:16px 0}
+.row,nav,footer,.brand,.tools,.controls,.filter{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.row,footer{justify-content:space-between}
+.brand{font-size:15px;font-weight:600;text-decoration:none;gap:13px}
+.brand i{font:italic 36px/1 var(--serif);letter-spacing:-.08em;border-right:1px solid #ffffff70;padding-right:15px}
+nav{gap:clamp(14px,4vw,46px);border-bottom:1px solid var(--edge)}
+nav a,.tools a{font-weight:600;font-size:15px;text-decoration:none;padding:16px 0;border-bottom:3px solid transparent}
+nav a[aria-current],nav a:hover,summary:hover,a.go:hover{color:var(--rust);border-color:currentColor}
+h1,h2,h3,p{margin:0}
+h1,h2,.total{font:400 clamp(38px,5vw,65px)/1.04 var(--serif);letter-spacing:-.045em;text-wrap:balance}
+.intro{padding:40px 0 24px}
+.intro p{max-width:760px;font-size:18px;color:var(--dim);margin-top:14px}
+.tag,h3,legend{color:var(--rust);font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(26px,3vw,34px);letter-spacing:-.025em;line-height:1.12;margin-bottom:14px}
+h2 a{text-decoration:none}
+h2 a:hover{text-decoration:underline}
+p+p,h3{margin-top:16px}
+h3{margin-bottom:4px}
+.filter,.hint{background:var(--soft);padding:16px 20px;border-radius:6px;font-size:15px}
+.hint{margin:16px 0}
+.filter{align-items:end;margin:24px 0;gap:14px}
+.filter label:first-child{flex:2 1 240px}
+.filter label{flex:1 1 190px}
+.filter span{align-self:center;margin-top:24px;min-width:86px;color:var(--dim)}
+.library,.paired,.panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.library.sources{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+article,.sheet,.output{background:#fffefa;border:1px solid var(--edge);border-radius:8px;padding:clamp(18px,3vw,30px);overflow-wrap:anywhere;min-width:0}
+article{display:flex;flex-direction:column;scroll-margin-top:12px}
+article[hidden],[hidden]{display:none!important}
+article:target{outline:3px solid var(--rust)}
+article .tag{margin-bottom:15px}
+.take{border-left:3px solid var(--rust);padding-left:13px;margin-bottom:15px}
+.take b{display:block}
+.go,summary{color:var(--ink);font-weight:600;font-size:15px}
+.go{margin-top:auto;padding-top:12px}
+summary{cursor:pointer}
+li+li{margin-top:7px}
+ul{padding-left:22px;font-size:15px}
+.sources article{padding:20px}
+.sources h2{font-size:23px}
+.sources .tag{font-size:11px}
+.tools{gap:8px;margin:0 0 20px}
+.tools a,button{background:#fffefa;color:var(--ink);border:1px solid #b5c8bf;border-radius:5px;padding:10px 16px;cursor:pointer}
+button{line-height:1.4;font-family:inherit;font-size:15px;font-weight:600;min-height:44px}
+.tools a:hover,.tools a[aria-current],button:hover{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #bb5723;outline-offset:3px}
+label{display:block;color:var(--dim);font-size:14px;font-weight:600;min-width:0}
+input,select{display:block;line-height:1.35;font-family:inherit;font-size:16px;color:var(--ink);background:white;border:1px solid #98b2a7;min-height:45px;padding:8px 10px;border-radius:4px;margin:5px 0 0;width:100%}
+input:invalid,[aria-invalid=true]{border-color:#b24220}
+.panel{align-items:start;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;gap:13px;margin:20px 0;padding:16px 0 0;border:0;border-top:1px solid var(--edge);align-items:end}
+legend{padding:0 12px 0 0;margin:0}
+.wide{grid-column:1/-1}
+.controls{margin-top:22px;justify-content:space-between}
+.output{background:var(--ink);color:#fffefa;border:0}
+.output .tag{color:#b6dacc}
+.total{display:block;font-size:clamp(28px,3.1vw,41px);margin-bottom:16px}
+.output p{font-size:15px;line-height:1.48;color:#e0eae4}
+.output .metric{padding:16px 0;border-top:1px solid #ffffff50}
+.metric:first-child{border:0;padding-top:0}
+.output summary{color:white;padding:12px 0}
+.output .detail{font-size:14px;color:#e1ece5}
+.output .delta{padding:14px 15px;border-radius:5px;color:var(--ink);background:#e5ede6;margin:14px 0}
+.output .delta b{display:block;font-size:19px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{font-weight:400;text-align:left;vertical-align:top;padding:8px 0;border-bottom:1px solid #ffffff40}
+td{text-align:right;min-width:91px;padding-left:10px}
+th small{display:block;color:#c5dacf;font-size:12px}
+footer{margin-top:55px;padding:20px 0 38px;border-top:1px solid var(--edge);font-size:14px}
+@media(max-width:900px){.library.sources{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{grid-template-columns:1fr}.sheet,.output{padding:22px}}
+@media(max-width:680px){
+.library,.library.sources{grid-template-columns:1fr;gap:14px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+nav a{padding:10px 0}
+.brand{font-size:12px;gap:8px}
+.brand i{font-size:30px;padding-right:10px}
+header button,button,.tools a{font-size:14px;padding:9px 10px}
+header .row{gap:4px;padding:12px 0}
+.intro{padding:25px 0 12px}
+.filter{padding:15px;gap:12px}
+.filter span{margin-top:0}
+.tools{gap:6px}
+.controls{gap:12px}
+.sheet,.output{padding:17px}
+fieldset{gap:12px 9px}
+.wide select{font-size:16px}
+}
+@media(max-width:390px){fieldset{grid-template-columns:1fr}.brand{max-width:170px;flex-wrap:nowrap}}
+@media print{
+body,header,.output,.output p,.output summary,.output .tag,.output .detail,th small,.output .delta{background:white!important;color:black!important}
+body{font-size:11pt}.wrap{width:100%}header .row,.intro{padding:5px 0}
+h1{font-size:24pt}h2,.total{font-size:18pt}
+nav,button,.tools,.filter,.controls,footer,.go,article details,header{display:none}
+.library,.library.sources,.panel{display:block}
+article,.metric,tr,fieldset{break-inside:avoid}
+article,.output,.sheet{padding:12px;border:1px solid #aaa;margin-bottom:10px}
+td,th,.output .metric{border-color:#aaa}
+input,select{color:black;min-height:24px;padding:3px}
+}
+
+.output{scroll-margin-top:15px} @media(min-width:901px){#showresult{display:none}}

@@ -6,6 +6,14 @@ Two contractors can quote different prices for the same drawing. First check who
 
 [Bathroom cost breakdowns](COSTS.md) · [Work and unit costs](CATALOG.md) · [Project photos and field notes](PROJECTS.md) · [Shower systems](FIELD-GUIDE.md) · [50 questions](FAQ.md) · [Walkthrough checklist](CHECKLIST.md)
 
+## Field notes and five project calculators
+
+[Read field notes](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/field-notes.html) · [Open the calculators](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/calculators.html) · [Browse articles, projects and social posts](https://mikhailbelov37.github.io/mi-tile-bathroom-guide/sources.html)
+
+For a tub conversion, start by measuring the old and proposed footprints from the same wall. For a flush entry, compare the two ways of building the threshold. When buying tile, compare cartons and setting labor separately. Use the additional-cost worksheet to replace an allowance, then compare two packages for the same room.
+
+The [field data](experience.json) pairs practical checks with a record to keep. Examples include real projects, design studies and sample bids. A source label identifies a topic. Related media may show the same room on several platforms. The collection omits private client records and private discussions.
+
 ## How much could a bathroom remodel cost?
 
 Here are two examples from the [Mi Tile bathroom calculator](https://micatile.info/services/bathrooms/?utm_source=github&utm_medium=referral&utm_campaign=mi_bathroom_guide&utm_content=readme#mi-estimate). Both include work and product budgets. The optional permit allowance is excluded.
@@ -60,7 +68,7 @@ Open `index.html` from the unpacked project, then select a city below the calcul
 
 Use [guide.json](guide.json) for structured data, [guide.schema.json](guide.schema.json) to validate it or [work.csv](work.csv) for a spreadsheet. [Calculation notes](METHOD.md) explain the data fields, the source of each rate, known differences in the source calculator and how to regenerate the reading copies.
 
-The command-line tools use Python 3.9 or later and the standard library. Run these from the repository folder.
+The command-line tools use Python 3.9 or later and the standard library. Run these from the repository folder. The browser calculator tests also use Node.js 18 or later with no packages.
 
 ```sh
 python3 planner.py
@@ -69,6 +77,7 @@ python3 planner.py tile 100 12 --large-or-complex
 python3 planner.py details --niches 1 --edges 10 --heated 50 --pan 40
 python3 -m unittest -v
 python3 build.py --check
+node test_calculators.cjs
 ```
 
 The comparison arguments are the first quote, its confirmed extras, the second quote and its confirmed extras. Zero means no additional cost for that scope. The tile example takes installed square footage and coverage per carton. The detail example uses whole niches, finished linear feet, heated square feet and shower pan square feet for one bathroom.

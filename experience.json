@@ -1,0 +1,2786 @@
+{
+  "reviewed": "2026-12-19",
+  "notes": [
+    {
+      "id": "survey",
+      "group": "Shower planning",
+      "origin": "Project lesson",
+      "calc": "curbless",
+      "title": "What changed under the Fair Oaks floor?",
+      "context": "In one Fair Oaks bathroom the floor was nearly 2 inches out of level and the shower studs were 5/8 to 3/4 inch out of plumb. The crew corrected the framing, leveled the floor and recessed the shower base.",
+      "check": "Ask for elevations at the bathroom door, shower entry and drain before choosing a base. Measure wall plumb separately. These measurements describe one home.",
+      "record": "A dimensioned section with the existing and proposed finished heights."
+    },
+    {
+      "id": "flush",
+      "group": "Shower planning",
+      "origin": "Project lesson",
+      "calc": "curbless",
+      "title": "Where does a curbless shower begin?",
+      "context": "In Fair Oaks, long bathroom tiles meet small shower hexagons. The change in pattern marks the entrance even though the surface has no raised step.",
+      "check": "Put a sample of each tile beside the glass line. Include the setting layers and base in the height comparison. Check the cut at both jambs.",
+      "record": "A full-size transition sample and the intended glass line."
+    },
+    {
+      "id": "section",
+      "group": "Shower planning",
+      "origin": "Planning check",
+      "calc": "curbless",
+      "title": "Can this room accept a flush entry?",
+      "context": "A level hallway, a bathroom floor and a sloped shower pan meet at different points. Removing the curb alone leaves the height problem unresolved.",
+      "check": "Ask the installer to identify the substrate, available depth, drain location and neighboring finish. Have any structural change evaluated before pricing it as a routine recess.",
+      "record": "A written feasibility decision with any extra structural work priced separately."
+    },
+    {
+      "id": "open",
+      "group": "Shower planning",
+      "origin": "Planning check",
+      "calc": "curbless",
+      "title": "Will an open shower contain the spray?",
+      "context": "A wide opening and a floor falling toward the drain solve different problems. A hand shower can still direct water toward the doorway.",
+      "check": "Mark the spray source, opening, dry walkway and towel position on the plan. Ask how the team will check runoff and splash at handover.",
+      "record": "A marked wet area and an agreed splash check."
+    },
+    {
+      "id": "pooling",
+      "group": "Shower planning",
+      "origin": "Planning check",
+      "calc": "curbless",
+      "title": "Where does water linger after a shower?",
+      "context": "A wet corner, a low joint beside the grate and slow drainage across the whole pan are different observations.",
+      "check": "After typical use, note the wet outline and elapsed time. Compare corners and the perimeter of the grate. Let the installer check the finished planes and drain before choosing a repair.",
+      "record": "Photos from the same position with times and the drain in view."
+    },
+    {
+      "id": "footprint",
+      "group": "Shower planning",
+      "origin": "Planning check",
+      "calc": "conversion",
+      "title": "Will the old tub leave a strip of exposed floor?",
+      "context": "A replacement that projects 30 inches from a reference wall may uncover 2 inches where a 32-inch tub once met the flooring.",
+      "check": "Measure from the same finished wall. Check whether the existing tile continues underneath and whether a matching piece is available. Separate the patch from the shower work.",
+      "record": "Both footprints, a threshold detail and the patch allowance if needed."
+    },
+    {
+      "id": "join",
+      "group": "Shower planning",
+      "origin": "Planning check",
+      "calc": "conversion",
+      "title": "Can a shower pan be replaced on its own?",
+      "context": "A prefabricated base may disappear in a day. The difficult part is the connection between the new waterproofing and the walls that remain.",
+      "check": "Ask which bottom courses need to come off, how the remaining system can be identified and what finding would expand the repair.",
+      "record": "A proposed removal line, tie-in detail and fallback scope."
+    },
+    {
+      "id": "tubdeck",
+      "group": "Shower planning",
+      "origin": "Planning check",
+      "calc": "conversion",
+      "title": "How much room can a tub deck give back?",
+      "context": "The deck can hide plumbing and extend well beyond the actual tub. Its full width is rarely a reliable measure of usable space.",
+      "check": "Draw the existing deck, actual tub, fixture access and adjacent shower on one plan. Compare what remains after finishes and service access.",
+      "record": "Two measured plans with the clear passage shown."
+    },
+    {
+      "id": "clearance",
+      "group": "Shower planning",
+      "origin": "Community advice",
+      "calc": "conversion",
+      "title": "Can you actually turn around in the shower?",
+      "context": "A floor plan can look spacious until a door swings, a shelf projects or an elbow meets glass.",
+      "check": "Tape the finished inside faces on the floor. Stand in the enclosure and mimic washing your hair. Try the door and towel reach with the second layout marked in another color.",
+      "record": "Clear inside dimensions and the first obstruction you touched."
+    },
+    {
+      "id": "templates",
+      "group": "Shower planning",
+      "origin": "Community advice",
+      "calc": "conversion",
+      "title": "Which width works in a narrow bathroom?",
+      "context": "A few inches can change the route between the vanity, towel hook and shower.",
+      "check": "Try 36-inch and 42-inch paper templates as alternatives. Open drawers, pass with a towel and include the projecting handles. These are trial sizes.",
+      "record": "Photographs of both mockups from the doorway."
+    },
+    {
+      "id": "bottles",
+      "group": "Shower details",
+      "origin": "Design comparison",
+      "calc": "packages",
+      "title": "Will a shampoo pump fit the niche?",
+      "context": "A centered shelf can make both compartments too short. One tall recess, stacked openings, a long recess, a wraparound shelf and a ledge each use space differently.",
+      "check": "Unlock your tallest pump. Place your hand above it and press. Measure that height and the bottle depth, then check the clear opening after tile, sill and trim.",
+      "record": "Finished clear height, depth and shelf position on the wall drawing."
+    },
+    {
+      "id": "glass",
+      "group": "Shower details",
+      "origin": "Design comparison",
+      "calc": "packages",
+      "title": "What can you see through the enclosure?",
+      "context": "Clear, satin, fluted, bronze, hammered, rain and tinted glass change how a lit shelf appears. The same glass can look different against a bright window.",
+      "check": "Hold samples in front of actual bottles with the niche light on and off. Check the view from the entrance and from inside the shower.",
+      "record": "Named glass finish, pattern direction, hardware and sample approval."
+    },
+    {
+      "id": "choices",
+      "group": "Shower details",
+      "origin": "Design comparison",
+      "calc": "packages",
+      "title": "Which design choices affect the work behind the wall?",
+      "context": "A drain location or wall-mounted fixture can change the layout before finish selections are final.",
+      "check": "Compare a center drain with a linear drain and a floor-mounted toilet with a wall-hung option. Ask which rough-ins, supports and access provisions change with each selection.",
+      "record": "A decision list tied to the last day each rough-in can change."
+    },
+    {
+      "id": "light",
+      "group": "Shower details",
+      "origin": "Design comparison",
+      "calc": "packages",
+      "title": "Where should the light fall?",
+      "context": "In a hallway concept, a continuous perimeter strip lights the edges. A strip along one side and two spotlights direct attention to artwork.",
+      "check": "Sketch the target of each light. Compare glare at eye height, shadows on textured tile and access to replace components. Ask the electrician to confirm feasibility.",
+      "record": "A lighting plan with fixture locations, switching and service access."
+    },
+    {
+      "id": "stone",
+      "group": "Shower details",
+      "origin": "Design comparison",
+      "calc": "packages",
+      "title": "How will two small stone samples look at wall scale?",
+      "context": "Pattern scale and vein direction are easy to miss on a small sample. A bathroom visualization illustrates a pairing without documenting the delivered stone.",
+      "check": "Compare several pieces or slab photos at the installed orientation. Identify the main surface, the accent and the corner where they meet. Review the actual lot under room lighting.",
+      "record": "A marked selection photo and an approved layout."
+    },
+    {
+      "id": "routine",
+      "group": "Shower details",
+      "origin": "Design comparison",
+      "calc": "packages",
+      "title": "Which upgrade will you use every morning?",
+      "context": "A warm walkway, space for two at a vanity and a reachable towel are easier to evaluate by following a routine.",
+      "check": "Walk through the morning from doorway to sink to shower. Mark where two people cross, where feet land and where items accumulate.",
+      "record": "Ranked essentials for the base scope and a separate wish list."
+    },
+    {
+      "id": "controls",
+      "group": "Shower details",
+      "origin": "Project lesson",
+      "calc": "packages",
+      "title": "How do the fixtures line up with large tile?",
+      "context": "One curbless project put the showerhead, valve and outlet on a shared vertical axis against 24 × 48 wall tile.",
+      "check": "Draw the tile grid first. Overlay fixture centerlines, trim diameters and the finished wall plane. Confirm reach and trim adjustment range before closing the wall.",
+      "record": "An elevation with dimensions from one fixed edge."
+    },
+    {
+      "id": "mix",
+      "group": "Shower details",
+      "origin": "Project lesson",
+      "calc": "packages",
+      "title": "Where do two tile patterns meet?",
+      "context": "One shower paired offset 3 × 12 ceramic side walls with a herringbone center wall. The corner is where both patterns have to work together.",
+      "check": "Draw both elevations to the same scale. Include actual joint widths and the thickness difference between materials. Decide which wall sets the visible starting line.",
+      "record": "A corner sample and a start line for each wall."
+    },
+    {
+      "id": "bench",
+      "group": "Shower details",
+      "origin": "Project lesson",
+      "calc": "packages",
+      "title": "Will a bench leave enough standing room?",
+      "context": "A bench cap can project beyond its support. A corner seat changes usable depth differently from a full-width bench.",
+      "check": "Mark the finished front edge, cap overhang and knee space. Check the door, valve reach and the planned water path at the seat-to-wall joint.",
+      "record": "A side section and the remaining clear floor area."
+    },
+    {
+      "id": "window",
+      "group": "Shower details",
+      "origin": "Project lesson",
+      "calc": "packages",
+      "title": "What happens where the tile turns into a window?",
+      "context": "A deep window return adds small cuts and exposed edges even when the window subtracts area from the main wall.",
+      "check": "Measure all returns, sill depth and the operable sash. Confirm how the finish meets the frame and, in a shower, how the surrounding waterproofing connects.",
+      "record": "A four-sided opening detail with finish and waterproofing assigned separately."
+    },
+    {
+      "id": "edge",
+      "group": "Shower details",
+      "origin": "Project lesson",
+      "calc": "packages",
+      "title": "Can a metal profile be changed to a miter later?",
+      "context": "A finished face can conceal a very different tile body at the cut edge. A profile already set under tile may require removing adjacent pieces to change it.",
+      "check": "Compare a sample corner with the intended trim and a finished miter before setting. Check the niche depth left by each. For existing work, confirm spare tiles and repair boundaries.",
+      "record": "An edge choice for each niche, jamb and wall end, with measured lengths."
+    },
+    {
+      "id": "base",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "conversion",
+      "title": "What does a tiled shower floor include?",
+      "context": "The tile you stand on is one part of a base. The supporting assembly, waterproofing, drain connection and tile setting may appear on different lines.",
+      "check": "Trace each component on the drawing. Identify who supplies the drain and who forms the base, makes the connection, verifies it and sets the tile.",
+      "record": "An itemized pan scope and one named responsible trade for each step."
+    },
+    {
+      "id": "drain",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "conversion",
+      "title": "How does the waterproof layer reach the drain?",
+      "context": "Two tiled pans can look identical while managing water differently below the tile.",
+      "check": "Ask the installer to trace the water path in the specific assembly from the wall and pan to the drain connection. Request the matching system detail and a photo before concealment.",
+      "record": "A labeled drawing and an unobstructed photo of the drain connection."
+    },
+    {
+      "id": "seams",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "conversion",
+      "title": "What should the waterproofing photos show?",
+      "context": "A wide photograph of covered walls can miss corners inside the niche and the openings around fixtures.",
+      "check": "Start with one photo per wall. Add close views of panel seams, inside and outside corners, pipe penetrations, niche corners and the entry. Identify the system and the person checking the details.",
+      "record": "A dated photo set indexed to the wall drawing."
+    },
+    {
+      "id": "board",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "conversion",
+      "title": "Does naming a waterproof board describe the whole shower?",
+      "context": "A board name leaves joints, washers, penetrations, transitions and pan connections unspecified.",
+      "check": "Ask for the actual components and installation instructions for this assembly. If systems meet, obtain the applicable compatibility and transition details from the responsible professionals.",
+      "record": "A component list with the relevant transition details."
+    },
+    {
+      "id": "test",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "conversion",
+      "title": "What does a pan test document?",
+      "context": "A water-level photo alone leaves the starting point and elapsed time unknown. A pan test also has a limited test boundary.",
+      "check": "Ask which connections were included, what method and duration the project requires, where the level was marked and what was observed around and below the area. Check supply plumbing separately.",
+      "record": "A start and finish record, observations, any corrective work and a retest if required."
+    },
+    {
+      "id": "exposed",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "conversion",
+      "title": "When does a floor job need a shower review?",
+      "context": "In a Roseville example an exposed wall edge raised a question about the concealed shower assembly during a floor project.",
+      "check": "Photograph the visible layers and the exact boundary. Separate what is observable there from assumptions about the rest of the shower. Discuss any further inspection before expanding demolition.",
+      "record": "An agreed inspection scope and a separate decision about rebuilding."
+    },
+    {
+      "id": "repair",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "extras",
+      "title": "Where can a shower repair stop?",
+      "context": "The place where moisture appears can differ from the place where it escapes. A small opening still needs a reliable way to restore the assembly.",
+      "check": "Ask the appropriate trade to distinguish supply, drainage, enclosure splash and waterproofing issues. Agree on the first opening and how the crew will decide whether to enlarge it.",
+      "record": "A diagnosis or open question, a repair boundary and a stop point."
+    },
+    {
+      "id": "regrout",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "extras",
+      "title": "Will new grout fix the problem?",
+      "context": "Renewing worn joints can improve the surface while leaving a plumbing leak or failed connection untouched.",
+      "check": "Record whether the symptom occurs during use, afterward or when the shower is idle. Ask which cause a proposed regrout would address and what evidence supports it.",
+      "record": "Separate prices for surface maintenance and any confirmed underlying repair."
+    },
+    {
+      "id": "pebble",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "extras",
+      "title": "Why is one area of the pebble floor staying wet?",
+      "context": "Individual stones, joint recesses and the transition to the grate all affect how the finished surface sheds water.",
+      "check": "Mark persistent wet pockets and loose stones on a plan. Have the installer compare local drainage, bond and the underlying assembly before recommending a sealer or replacement.",
+      "record": "A location map with observations and a proposed inspection sequence."
+    },
+    {
+      "id": "patch",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "extras",
+      "title": "Who restores the tiled wall after the plumber leaves?",
+      "context": "Replacing a fitting may require access wider than a trim plate. The opening also cuts through layers behind the tile.",
+      "check": "Agree on the access side, number of spare pieces, finish match and who restores the backing and waterproofing. Document the opening before it is closed.",
+      "record": "A written handoff between plumber and tile installer."
+    },
+    {
+      "id": "audit",
+      "group": "Waterproofing & repair",
+      "origin": "Planning check",
+      "calc": "extras",
+      "title": "What can an inspection establish mid-project?",
+      "context": "A chipped tub, a loose niche and an unfinished edge can be visible. Concealed work may need evidence from an earlier stage.",
+      "check": "List observed conditions separately from unverified layers. Match each photo to a precise location and ask for the planned correction before completing adjacent finishes.",
+      "record": "A dated list of observations, questions and agreed checks."
+    },
+    {
+      "id": "residue",
+      "group": "Tile & substrate",
+      "origin": "Project lesson",
+      "calc": "formats",
+      "title": "What is left after removing tile over wood?",
+      "context": "On one Mi Tile floor the old backer board was bonded and stapled. Removing the board still left fasteners and mortar before the wood surface could be reviewed for the new membrane.",
+      "check": "Ask for separate lines for removing the old assembly, addressing residue and fasteners, assessing the exposed wood, and preparing it for the specified membrane. Review photos before it is covered.",
+      "record": "Photos after removal and again after preparation, with repair limits marked."
+    },
+    {
+      "id": "transition",
+      "group": "Tile & substrate",
+      "origin": "Project lesson",
+      "calc": "formats",
+      "title": "Will tile meet the carpet cleanly?",
+      "context": "In a green subway bathroom, the adjacent carpet influenced the finished height of a 24 × 24 porcelain floor.",
+      "check": "Compare the finished surface on both sides of the closed door, including underlayment. Locate the intended joint under the door and check door clearance.",
+      "record": "A doorway section with both floor build-ups and the transition treatment."
+    },
+    {
+      "id": "pattern",
+      "group": "Tile & substrate",
+      "origin": "Project lesson",
+      "calc": "formats",
+      "title": "Where should a pattern repeat start?",
+      "context": "On a patterned 12 × 12 bathroom wall, moving the first piece changes the motif at every corner, opening and return.",
+      "check": "Lay out a complete repeat using actual pieces. Photograph the preferred rotation and mark the start point. Compare the cut at the last visible corner before setting the first row.",
+      "record": "A numbered pattern repeat and corner layout."
+    },
+    {
+      "id": "flat",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "How does 24 × 48 tile change the prep discussion?",
+      "context": "A long piece spans several high and low spots. A surface that looks acceptable in a photo can need additional preparation.",
+      "check": "Ask the installer to survey the substrate in several directions and compare the findings with the requirements for the selected tile. Identify which corrections are included before comparing setting rates.",
+      "record": "A marked surface survey and separate prep line."
+    },
+    {
+      "id": "level",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "Does the room need flattening or a height correction?",
+      "context": "Flat describes the surface within a plane. Level describes that plane relative to horizontal. A flat shower plane can intentionally slope toward the drain.",
+      "check": "Record high and low spots separately from target elevations. Describe which surfaces should drain and which must meet an adjoining finish.",
+      "record": "One map for surface variation and a second set of target heights."
+    },
+    {
+      "id": "crack",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "Why does the same joint crack again?",
+      "context": "A repeated crack along a boundary calls for a different investigation than one isolated grout void.",
+      "check": "Map the crack relative to substrate joints, corners and changes of material. Note when it returned and ask the installer to review movement accommodation, support and the grout specification.",
+      "record": "A crack map with the proposed correction and follow-up check."
+    },
+    {
+      "id": "spec",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "Is the display sample the tile you will receive?",
+      "context": "A showroom sample can conceal size variation, bow, texture or a repeat in the printed face.",
+      "check": "Verify the series, finish, intended application and format on the technical sheet. Compare several pieces from the actual delivery with the lighting and joint width planned for the room.",
+      "record": "The selected product code, a photo of the carton label and a physical sample."
+    },
+    {
+      "id": "delivery",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "What should be checked before boxes are moved inside?",
+      "context": "An intact stack can conceal a damaged corner or mixed labels. A replacement shipment may arrive after setting was scheduled.",
+      "check": "Count cartons against the order, record damaged packaging and compare labels across the delivery. Confirm who reports shortages and the supplier’s claim window before installation.",
+      "record": "A receiving log with dated photographs and any replacement order."
+    },
+    {
+      "id": "batch",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "Can one missing carton change the whole wall?",
+      "context": "Matching a product name alone can still leave a different shade or caliber in the last row.",
+      "check": "Check shade, lot and caliber labels where provided. Plan cuts from the actual layout. Add spare coverage once, round up to whole cartons and keep labeled repair pieces.",
+      "record": "Installed area, ordered area, carton count and the kept lot label."
+    },
+    {
+      "id": "layout",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "How do you compare ten layouts using one tile?",
+      "context": "Changing from a stack to a brick bond, herringbone, basketweave or a one-third offset moves the joints around every opening.",
+      "check": "Overlay the niche and valve on two shortlisted layouts. Count small cuts, check orientation and confirm the pattern is suitable for the selected tile before ordering.",
+      "record": "Two wall elevations with cut sizes and pattern-specific waste."
+    },
+    {
+      "id": "vein",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "Can the vein turn a corner continuously?",
+      "context": "Two pieces can share the same color and still make an abrupt break at a return. Printed faces may also repeat.",
+      "check": "Lay out available faces, rotate only where the design permits and photograph adjacent pieces as pairs. Number the corners and note where continuity is impossible.",
+      "record": "A placement map approved before cutting."
+    },
+    {
+      "id": "plank",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "Which direction should wood-look tile run?",
+      "context": "A line that works at the front door may produce a narrow rip through a long hall.",
+      "check": "Draw a control line through adjoining rooms. Dry-layout a few rows at the hall and the far wall, compare end cuts, and confirm the offset with the tile maker.",
+      "record": "An agreed direction, starting line, offset and doorway treatments."
+    },
+    {
+      "id": "sheets",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "Will the mosaic show a square grid?",
+      "context": "A sheet edge can be visible when the space between sheets differs from the joints inside each sheet.",
+      "check": "Lay several sheets together, view them from normal standing distance and inspect them under side light. Check the cut around a switch, corner or drain on the sample.",
+      "record": "An approved multi-sheet sample and a plan for trimming the perimeter."
+    },
+    {
+      "id": "glass-tile",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "How will a cut look through matte glass?",
+      "context": "A glass mosaic can reveal a backing color or a chipped edge that was invisible on the full sheet.",
+      "check": "Ask for a sample using the proposed setting material, grout and cut edge. View it in the installed light and verify product compatibility with the glass manufacturer.",
+      "record": "A cured sample with the approved materials and edge treatment."
+    },
+    {
+      "id": "inset",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "Will the decorative inset sit flush?",
+      "context": "An accent sheet and a field tile can be sold for the same application yet differ in thickness and joint spacing.",
+      "check": "Measure a sample of each assembly including the proposed setting layers. Dry-fit the border and check the center against the actual range hood or doorway.",
+      "record": "A full-size corner sample and dimensions for the recess."
+    },
+    {
+      "id": "cabinets",
+      "group": "Kitchens & living spaces",
+      "origin": "Community advice",
+      "calc": "extras",
+      "title": "Does the kitchen still work with the dishwasher open?",
+      "context": "A clear aisle on an empty plan can disappear when the dishwasher, a drawer and a person occupy it together.",
+      "check": "Open the appliance or mark the full projection of its door. Pull out the drawer opposite it and walk the normal route past both. Compare two opening locations.",
+      "record": "The narrowest usable passage with doors and drawers open."
+    },
+    {
+      "id": "termination",
+      "group": "Kitchens & living spaces",
+      "origin": "Community advice",
+      "calc": "extras",
+      "title": "Where should the backsplash end beside the cabinet?",
+      "context": "A measurement to the cabinet box can miss the thickness of a decorative end panel.",
+      "check": "Mark the outside face of the finished panel on the wall. Compare that line with the counter overhang and tile edge before cutting the last course.",
+      "record": "A dimension from a fixed wall to the finished outside face."
+    },
+    {
+      "id": "uppers",
+      "group": "Kitchens & living spaces",
+      "origin": "Community advice",
+      "calc": "extras",
+      "title": "What will new upper cabinets leave exposed?",
+      "context": "Replacing open shelving with cabinets can leave fixing holes visible beside the new doors.",
+      "check": "Tape the finished cabinet outline and door swings on the wall. Mark each old bracket hole outside that outline and check any interference with nearby trim.",
+      "record": "An elevation with exposed patching and paint areas."
+    },
+    {
+      "id": "hearth",
+      "group": "Kitchens & living spaces",
+      "origin": "Community advice",
+      "calc": "extras",
+      "title": "Will a raised hearth crowd the furniture?",
+      "context": "A flat outline misses the corner you walk around at shin height. A deeper mantel changes the room differently than a deeper hearth.",
+      "check": "Mock up the hearth corners with boxes at the proposed height in a cold, unused area. Walk between the mockup and actual seating. Have the appliance and clearance details reviewed separately.",
+      "record": "A measured walkway and an approved projection for each element."
+    },
+    {
+      "id": "splash",
+      "group": "Kitchens & living spaces",
+      "origin": "Planning check",
+      "calc": "extras",
+      "title": "Why do equal backsplash areas cost different amounts?",
+      "context": "Two walls of equal area can have different outlet cuts, windows, returns, exposed edges and demolition requirements.",
+      "check": "Sketch each run. Count penetrations and ends, note the substrate after removal and separate electrical work, finish trim and surface protection from tile setting.",
+      "record": "A run-by-run takeoff with area, cutouts, edge length and preparation."
+    },
+    {
+      "id": "returns",
+      "group": "Kitchens & living spaces",
+      "origin": "Planning check",
+      "calc": "extras",
+      "title": "How much work is hidden at a fireplace corner?",
+      "context": "A face-only measurement misses the return depth, corner finishes and the underside of a projection.",
+      "check": "Measure each visible face and return, then list the outside edges in linear feet. Compare a miter mockup with an available profile. Confirm the appliance requirements independently.",
+      "record": "A face schedule plus measured edge lengths and finish samples."
+    },
+    {
+      "id": "access",
+      "group": "Kitchens & living spaces",
+      "origin": "Planning check",
+      "calc": "extras",
+      "title": "Why price access on a tall surround separately?",
+      "context": "A tall freestanding fireplace requires a plan for reaching each face and protecting the occupied room.",
+      "check": "Ask the contractor to include access equipment, staging space, floor protection, equipment moves and restoration. Confirm which faces are visible from an upper landing.",
+      "record": "An access and protection line tied to all elevations."
+    },
+    {
+      "id": "cap",
+      "group": "Kitchens & living spaces",
+      "origin": "Planning check",
+      "calc": "extras",
+      "title": "Which surfaces are included on a stone gate pillar?",
+      "context": "The broad face, two returns, a top cap and the back can each have different finishes.",
+      "check": "Ask for a drawing of each exposed face, the corner pattern and cap projection. Confirm who coordinates the exterior water-management details and adjacent gate hardware.",
+      "record": "A face count and cap dimensions for each pillar."
+    },
+    {
+      "id": "heat",
+      "group": "Project scope",
+      "origin": "Planning check",
+      "calc": "packages",
+      "title": "How much of the floor is actually heated?",
+      "context": "A bathroom footprint, tiled area and approved heating layout may be three different quantities.",
+      "check": "Outline the intended heated zone with the selected system designer. Separate equipment, installation by area, thermostat work, tests and any electrical changes. Count shared controls once for the assumed single zone.",
+      "record": "A coverage drawing, zone count, product list and test records."
+    },
+    {
+      "id": "handoff",
+      "group": "Project scope",
+      "origin": "Planning check",
+      "calc": "packages",
+      "title": "Who accepts work from the previous trade?",
+      "context": "A tile installer may receive walls prepared by another crew. The cost of correcting them is uncertain until both parties review the handoff.",
+      "check": "Name who checks framing, substrate, plumbing locations and waterproofing. Match each acceptance point to a photograph and a decision maker.",
+      "record": "A short handoff list with a responsible person and release date."
+    },
+    {
+      "id": "sequence",
+      "group": "Project scope",
+      "origin": "Planning check",
+      "calc": "packages",
+      "title": "Which missing item could stop the next trade?",
+      "context": "A box of accent tile may be replaceable later. A missing valve body can prevent completion of the wall.",
+      "check": "List each item by the stage that depends on it. Distinguish order date, confirmed arrival and acceptance on site. Add a separate hold for any required inspection.",
+      "record": "A readiness list for each stage and the first blocked task."
+    },
+    {
+      "id": "punch",
+      "group": "Project scope",
+      "origin": "Planning check",
+      "calc": "packages",
+      "title": "What belongs on the final walk-through?",
+      "context": "An unfinished trim piece, a change requested after installation and a product still in transit require different follow-up.",
+      "check": "Walk in normal lighting, operate drawers and doors and check the agreed transitions. Assign a location, status, owner and recheck date to each item.",
+      "record": "A room-by-room closeout list with dated completion photos."
+    },
+    {
+      "id": "boundary",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "packages",
+      "title": "Are both proposals finishing the same room?",
+      "context": "A shower replacement, a whole bathroom and a primary suite can all be described as a bathroom remodel.",
+      "check": "Mark what stays on the plan. Compare each proposal against the same list of rooms, surfaces, fixtures and adjacent finishes. Put work outside the boundary in its own section.",
+      "record": "A room plan showing retained, replaced and excluded items."
+    },
+    {
+      "id": "compare",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "packages",
+      "title": "Which proposal reaches the same finished result?",
+      "context": "A smaller contract may leave more product purchases and finishing work to the owner.",
+      "check": "Start with the latest base for each offer. Add only documented missing work, replace included allowances by the difference and show direct purchases once. Leave open items visible.",
+      "record": "Two comparable subtotals and a list of the items still preventing a decision."
+    },
+    {
+      "id": "cover",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "packages",
+      "title": "Could missing floor preparation erase the gap?",
+      "context": "In a Mi Tile example, two bids are $1,500 apart. One puts the floor preparation on the homeowner. The real difference remains open.",
+      "check": "Cover both totals. Ask who prepares the floor, which waterproofing is included and who supplies and installs the enclosure. Compare the answers before restoring the totals.",
+      "record": "Three written answers under each bid, with missing amounts marked pending."
+    },
+    {
+      "id": "identical",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "packages",
+      "title": "What can equal totals hide?",
+      "context": "Two sample shower proposals show the same total. Glass is easy to spot in the finish photo, while the connection beneath the tile is already hidden.",
+      "check": "Put product supply and installation in separate columns. Add a row for waterproofing components and pre-tile verification. Check each against the proposal rather than the photo.",
+      "record": "A coverage matrix for visible and concealed work."
+    },
+    {
+      "id": "rooms",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "packages",
+      "title": "Can three bathrooms share one budget line?",
+      "context": "A multi-room package may include a single delivery charge, different wall areas and different glass specifications.",
+      "check": "Assign each fixture and area to a room. Record shared costs once at the project level. Keep the quoted package intact when its internal split is unknown.",
+      "record": "One subtotal per documented room and one list of shared items."
+    },
+    {
+      "id": "package",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "packages",
+      "title": "What does installed glass include?",
+      "context": "One proposal may cover fitting a purchased enclosure. A custom-glass package may already include fabrication and installation.",
+      "check": "Mark who measures, supplies, delivers and installs the glass. Add a separate purchase only to an installation-only quote. Keep a bundled price as one line.",
+      "record": "One enclosure cost per option with unpriced tasks flagged."
+    },
+    {
+      "id": "fixtures",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "packages",
+      "title": "Is a vanity installed when the box is set?",
+      "context": "Delivery, cabinet installation, countertop, sink mounting and plumbing reconnection can be separate operations.",
+      "check": "Ask which operation each line buys. Check whether a sink is integrated into the top, who provides the faucet and who reconnects the trap and supplies.",
+      "record": "An operation list for the cabinet, top, basin, faucet and connections."
+    },
+    {
+      "id": "proof",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "packages",
+      "title": "What should a comparable project show?",
+      "context": "A finished photograph can show tile selection without showing how a difficult transition was built.",
+      "check": "Ask for a project with a similar floor structure, drain arrangement or tile size. Request an in-progress view and ask what changed after opening the floor.",
+      "record": "One comparable example and a written explanation of the proposed assembly."
+    },
+    {
+      "id": "haul",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "Does demolition include the last trip to the dump?",
+      "context": "Removal, carry-out, disposal fees and final cleanup may appear together or on separate lines.",
+      "check": "Trace debris from the room to disposal. If the demolition line includes hauling, confirm what a second hauling line covers before adding it.",
+      "record": "A single price for each defined removal and cleanup operation."
+    },
+    {
+      "id": "allowance",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "How does a finish allowance change the total?",
+      "context": "If a bid already contains $800 for a fixture and the chosen product costs $950 on the same basis, the change is $150.",
+      "check": "Match quantity, delivery and tax basis. Replace the original allowance by the signed difference, including a credit when applicable under the agreement.",
+      "record": "The original allowance, actual selection and net adjustment."
+    },
+    {
+      "id": "revision",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "Is the newer estimate an addition or a replacement?",
+      "context": "A revised proposal may repeat the entire original scope. Adding both documents can count the same room twice.",
+      "check": "Match version, date and scope. Compare changed lines and reconcile their sum to the difference between totals. Keep unresolved differences visible.",
+      "record": "One active baseline and a change list tied to the earlier version."
+    },
+    {
+      "id": "credit",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "Did a prior balance become a new cost?",
+      "context": "A later document can combine a carried balance, new work and a credit. A payment request may refer to work already priced.",
+      "check": "Separate the project cost from payments. Identify new scope, prior amounts and credits. Apply an advance once to the amount due and keep it outside the scope calculation.",
+      "record": "A scope reconciliation and a separate payment record."
+    },
+    {
+      "id": "units",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "Is the number a rate, a quantity or an extended price?",
+      "context": "The same square footage can appear once for preparation and once for setting. A fixed package may have no area rate at all.",
+      "check": "Compare operation, room, unit and quantity. Recalculate quantity times rate at the quoted precision. Flag unexplained differences and unnamed rows.",
+      "record": "A checked extension for each measured operation and one entry per fixed package."
+    },
+    {
+      "id": "zero",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "Does a blank amount mean included?",
+      "context": "An empty price may mean an option, an unknown quantity, an exclusion or work included in a package.",
+      "check": "Ask the author to label each unresolved row. Link included items to the parent package. Keep unmeasured work pending until a quantity and price are known.",
+      "record": "A status beside every unpriced line, including the person who can resolve it."
+    },
+    {
+      "id": "trigger",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "How should a concealed repair be handled?",
+      "context": "Opening a tub area can reveal a floor cutout, older piping or damaged support. The possibility alone does not establish a charge.",
+      "check": "Agree on what will trigger a pause, what will be photographed and who confirms scope and price before work continues. Keep a planning reserve separate from approved changes.",
+      "record": "A written trigger and change procedure with a separate optional reserve."
+    },
+    {
+      "id": "receipts",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "Can the same purchase appear twice?",
+      "context": "A receipt can include supplies covered by the contract, a returned item and a separate owner purchase.",
+      "check": "Match each item to the scope, buyer and reimbursement terms. Subtract documented returns and remove purchases already carried in the package.",
+      "record": "An itemized reconciliation of uncovered purchases."
+    },
+    {
+      "id": "discount",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "Why does the payment method change the comparison?",
+      "context": "A conditional discount can create a price gap even when the construction work is identical.",
+      "check": "Use the same payment assumption for both options. Check whether the printed total is already discounted before applying any reduction.",
+      "record": "An undiscounted comparison and a separate line for any applicable condition."
+    },
+    {
+      "id": "inspection",
+      "group": "Estimates",
+      "origin": "Estimate review",
+      "calc": "extras",
+      "title": "Which delay actually changes the finish date?",
+      "context": "A trade may finish before the next crew can start. An inspection, a correction or a missing product can hold the handoff.",
+      "check": "Separate the work duration from the requested inspection date, actual release and next available crew date. Identify tasks that can proceed independently.",
+      "record": "A short dependency list with the earliest confirmed start for the next trade."
+    }
+  ],
+  "sources": [
+    {
+      "id": "A101",
+      "topic": "boundary",
+      "label": "Shower only or a whole bathroom in Roseville?",
+      "url": "https://micatile.info/2026/12/15/how-much-does-a-bathroom-remodel-cost-in-roseville-ca/",
+      "kind": "Article"
+    },
+    {
+      "id": "A102",
+      "topic": "clearance",
+      "label": "Finding room for a larger shower",
+      "url": "https://micatile.info/2026/12/10/how-to-make-room-for-a-larger-shower-in-a-small-bathroom/",
+      "kind": "Article"
+    },
+    {
+      "id": "A104",
+      "topic": "compare",
+      "label": "Comparing bids for the same finished bathroom",
+      "url": "https://micatile.info/2026/11/28/how-to-compare-bathroom-remodel-estimates-what-will-50000-actually-finish/",
+      "kind": "Article"
+    },
+    {
+      "id": "A105",
+      "topic": "base",
+      "label": "What a tiled shower estimate covers",
+      "url": "https://micatile.info/2026/11/25/what-does-your-tiled-shower-estimate-actually-cover/",
+      "kind": "Article"
+    },
+    {
+      "id": "A107",
+      "topic": "seams",
+      "label": "Five places to inspect before tile",
+      "url": "https://micatile.info/2026/11/20/shower-waterproofing-before-tile-five-places-to-check/",
+      "kind": "Article"
+    },
+    {
+      "id": "A114",
+      "topic": "residue",
+      "label": "Pricing floor preparation over wood",
+      "url": "https://micatile.info/2026/11/15/why-tile-installation-quotes-differ-on-wood-subfloors/",
+      "kind": "Article"
+    },
+    {
+      "id": "A110",
+      "topic": "proof",
+      "label": "Questions to ask a tile contractor",
+      "url": "https://micatile.info/2026/11/13/7-questions-to-ask-a-tile-contractor-before-you-hire-them/",
+      "kind": "Article"
+    },
+    {
+      "id": "A109",
+      "topic": "splash",
+      "label": "Two kitchen backsplashes of equal size",
+      "url": "https://micatile.info/2026/11/09/why-two-kitchen-backsplashes-the-same-size-can-cost-different-amounts/",
+      "kind": "Article"
+    },
+    {
+      "id": "A108",
+      "topic": "repair",
+      "label": "Repair boundary or full remodel?",
+      "url": "https://micatile.info/2026/11/05/shower-repair-or-full-bathroom-remodel-what-to-check-before-demolition/",
+      "kind": "Article"
+    },
+    {
+      "id": "A099",
+      "topic": "test",
+      "label": "What a shower pan test can tell you",
+      "url": "https://micatile.info/2026/11/03/what-a-shower-flood-test-can-tell-you-before-tile-goes-in/",
+      "kind": "Article"
+    },
+    {
+      "id": "A100",
+      "topic": "regrout",
+      "label": "Why fresh grout may leave a leak",
+      "url": "https://micatile.info/2026/10/25/why-regrouting-may-not-fix-a-leaking-shower/",
+      "kind": "Article"
+    },
+    {
+      "id": "A113",
+      "topic": "pebble",
+      "label": "Investigating a pebble shower floor",
+      "url": "https://micatile.info/2026/02/12/pebble-stone-shower-floor-failing-in-sacramento-ca-why-it-happens/",
+      "kind": "Article"
+    },
+    {
+      "id": "A112",
+      "topic": "patch",
+      "label": "A shower wall opened for plumbing",
+      "url": "https://micatile.info/2026/02/11/a-simple-plumbing-repair-that-became-an-expensive-tile-problem/",
+      "kind": "Article"
+    },
+    {
+      "id": "A111",
+      "topic": "cover",
+      "label": "Finding omissions before signing",
+      "url": "https://micatile.info/2025/10/02/9-out-of-10-remodels-end-up-costing-more-because-of-contractor-mistakes-we-know-where-theyre-hidden/",
+      "kind": "Article"
+    },
+    {
+      "id": "A103",
+      "topic": "exposed",
+      "label": "How a Roseville floor job became a shower review",
+      "url": "https://micatile.info/2025/10/01/client-wanted-me-to-just-lay-the-floor-instead-we-ended-up-saving-him-from-a-shower-that-couldve-collapsed-into-the-first-floor/",
+      "kind": "Article"
+    },
+    {
+      "id": "P001",
+      "topic": "survey",
+      "label": "Fair Oaks · Curbless shower and floating green vanity",
+      "url": "https://micatile.info/portfolio/curbless-shower-and-floating-green-vanity-in-fair-oaks/",
+      "kind": "Project"
+    },
+    {
+      "id": "Y000",
+      "topic": "flush",
+      "label": "Fair Oaks · long floor tiles meet a hexagon shower floor",
+      "url": "https://www.youtube.com/shorts/m6qoZGfNPUQ",
+      "kind": "Description"
+    },
+    {
+      "id": "Y001",
+      "topic": "bottles",
+      "label": "Five storage layouts and a pump bottle clearance test",
+      "url": "https://www.youtube.com/shorts/6qFD8VMUWSY",
+      "kind": "Description"
+    },
+    {
+      "id": "Y002",
+      "topic": "stone",
+      "label": "Five pairs of stones at wall scale",
+      "url": "https://www.youtube.com/shorts/QNo99kWjMd0",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y003",
+      "topic": "light",
+      "label": "Nine lighting concepts for one hallway",
+      "url": "https://www.youtube.com/shorts/qUBDrXSzkMg",
+      "kind": "Description"
+    },
+    {
+      "id": "Y004",
+      "topic": "cover",
+      "label": "Two sample bids and the missing floor preparation",
+      "url": "https://www.youtube.com/shorts/ttULHitVHAE",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y005",
+      "topic": "glass",
+      "label": "Seven shower glass finishes seen against a lit niche",
+      "url": "https://www.youtube.com/shorts/3iOZ-EM-p5A",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y006",
+      "topic": "layout",
+      "label": "Ten layouts for one tile, viewed at the niche",
+      "url": "https://www.youtube.com/shorts/CNk5TocMS6A",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y007",
+      "topic": "choices",
+      "label": "Six bathroom design choices to settle before rough-in",
+      "url": "https://www.youtube.com/shorts/GKWMCHJGiaU",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y008",
+      "topic": "drain",
+      "label": "Water behind the tile and the pan test",
+      "url": "https://www.youtube.com/shorts/OLYpPPYBi1Q",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y009",
+      "topic": "routine",
+      "label": "Morning routines and floor warmth",
+      "url": "https://www.youtube.com/shorts/ZmPAk6EAodg",
+      "kind": "Description"
+    },
+    {
+      "id": "Y010",
+      "topic": "survey",
+      "label": "Fair Oaks · uneven floor, framing corrections and recessed base",
+      "url": "https://www.youtube.com/shorts/XYPu3CRtacU",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y012",
+      "topic": "identical",
+      "label": "Equal sample totals with different glass and waterproofing scope",
+      "url": "https://www.youtube.com/shorts/J9G7WenZa_Q",
+      "kind": "Description"
+    },
+    {
+      "id": "Y014",
+      "topic": "clearance",
+      "label": "From a glass block enclosure to a walk-in shower",
+      "url": "https://www.youtube.com/shorts/egoT2CbXA-A",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y015",
+      "topic": "handoff",
+      "label": "Sequencing a remodel and its decisions",
+      "url": "https://www.youtube.com/shorts/EFBuZ8o2yvs",
+      "kind": "Description"
+    },
+    {
+      "id": "Y016",
+      "topic": "controls",
+      "label": "A recessed shower base and aligned fixtures on 24 × 48 walls",
+      "url": "https://www.youtube.com/shorts/-Dxnjqt3GSI",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y017",
+      "topic": "pattern",
+      "label": "A patterned 12 × 12 surround and a 24 × 24 floor",
+      "url": "https://www.youtube.com/shorts/i45T7HGyZuM",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y018",
+      "topic": "transition",
+      "label": "A green subway wall and a floor meeting carpet",
+      "url": "https://www.youtube.com/shorts/ZZ8KbajfDaE",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y019",
+      "topic": "haul",
+      "label": "Disposal, preparation and unpriced repairs",
+      "url": "https://www.youtube.com/shorts/Q-PF5hNhKe8",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y020",
+      "topic": "pooling",
+      "label": "How to locate standing water near a drain",
+      "url": "https://www.youtube.com/shorts/BoPMJP3lRj0",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y021",
+      "topic": "proof",
+      "label": "Questions about comparable shower work",
+      "url": "https://www.youtube.com/shorts/sF3uDQbUAVY",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y022",
+      "topic": "section",
+      "label": "The floor assembly under a flush entry",
+      "url": "https://www.youtube.com/shorts/HoicDcxZRyM",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y023",
+      "topic": "flat",
+      "label": "Why a larger tile changes the preparation discussion",
+      "url": "https://www.youtube.com/shorts/zaFvgmOqkXI",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y024",
+      "topic": "level",
+      "label": "Flatness and elevation checks before setting",
+      "url": "https://www.youtube.com/shorts/s7fHIkN8VVk",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y025",
+      "topic": "residue",
+      "label": "Old mortar, paint and the surface left after removal",
+      "url": "https://www.youtube.com/shorts/4idnXzxtVpU",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y026",
+      "topic": "crack",
+      "label": "Movement and recurring cracks at grout joints",
+      "url": "https://www.youtube.com/shorts/_Xy2ClUfgAI",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y027",
+      "topic": "seams",
+      "label": "Niches, corners and joint documentation",
+      "url": "https://www.youtube.com/shorts/Z6bscNIsfR4",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y028",
+      "topic": "board",
+      "label": "Verifying the wall assembly behind shower tile",
+      "url": "https://www.youtube.com/shorts/8DS7ssLPc8E",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y029",
+      "topic": "spec",
+      "label": "Reviewing actual tile dimensions and technical sheets",
+      "url": "https://www.youtube.com/shorts/2FGSQXmnKrg",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y030",
+      "topic": "delivery",
+      "label": "Inspecting packaging before delivery",
+      "url": "https://www.youtube.com/shorts/ysthQgsgoqo",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y031",
+      "topic": "batch",
+      "label": "Shade, caliber and the last missing carton",
+      "url": "https://www.youtube.com/shorts/fbZDlfj8xv4",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y032",
+      "topic": "sequence",
+      "label": "Scheduling product selection and site preparation",
+      "url": "https://www.youtube.com/shorts/FnFM5pduzf0",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y033",
+      "topic": "returns",
+      "label": "Tiling multiple faces of a freestanding fireplace",
+      "url": "https://www.youtube.com/shorts/rqsVIFKpps0",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y034",
+      "topic": "rooms",
+      "label": "A rental remodel across multiple rooms",
+      "url": "https://www.youtube.com/shorts/gt-90FY0ChQ",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y035",
+      "topic": "rooms",
+      "label": "Kitchen and bathroom coordination on a rental project",
+      "url": "https://www.youtube.com/shorts/QxLC_rw3qdE",
+      "kind": "Description"
+    },
+    {
+      "id": "Y036",
+      "topic": "rooms",
+      "label": "Rental home renovation · title only",
+      "url": "https://www.youtube.com/shorts/5gTH08V1EmQ",
+      "kind": "Title only"
+    },
+    {
+      "id": "Y037",
+      "topic": "hearth",
+      "label": "Planning the shape of a fireplace surround",
+      "url": "https://www.youtube.com/shorts/MEDCHqofZX8",
+      "kind": "Description"
+    },
+    {
+      "id": "Y038",
+      "topic": "boundary",
+      "label": "A primary bathroom project expands into the bedroom",
+      "url": "https://www.youtube.com/shorts/k2nT1Z_mVzQ",
+      "kind": "Description"
+    },
+    {
+      "id": "Y039",
+      "topic": "audit",
+      "label": "Condition checks during an unfinished shower installation",
+      "url": "https://www.youtube.com/shorts/7XYEI2jEzVA",
+      "kind": "Description"
+    },
+    {
+      "id": "Y040",
+      "topic": "punch",
+      "label": "Final touches on a multi-room renovation",
+      "url": "https://www.youtube.com/shorts/UBacz6QrogE",
+      "kind": "Description"
+    },
+    {
+      "id": "Y041",
+      "topic": "stone",
+      "label": "Travertine details in a wine room",
+      "url": "https://www.youtube.com/shorts/PBw56RJlqlI",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y042",
+      "topic": "rooms",
+      "label": "Large porcelain across three bathrooms",
+      "url": "https://www.youtube.com/shorts/wCyMgUMv0rg",
+      "kind": "Description"
+    },
+    {
+      "id": "Y043",
+      "topic": "flat",
+      "label": "Large-format porcelain in a second bathroom",
+      "url": "https://www.youtube.com/shorts/tpTz57gJi8A",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y044",
+      "topic": "vein",
+      "label": "A large-format porcelain feature wall",
+      "url": "https://www.youtube.com/shorts/jQZbWzzZIxw",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y045",
+      "topic": "light",
+      "label": "Lighting and finishes in a dedicated media room",
+      "url": "https://www.youtube.com/shorts/ymmC0uc8zNM",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y046",
+      "topic": "plank",
+      "label": "Wood-look tile across reconfigured rooms",
+      "url": "https://www.youtube.com/shorts/7zSmIXi7t-0",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y047",
+      "topic": "mix",
+      "label": "Offset ceramic side walls meeting a contrasting tile",
+      "url": "https://www.youtube.com/shorts/YNpIJ1TxEPI",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y048",
+      "topic": "edge",
+      "label": "A ceramic kitchen backsplash without a metal profile",
+      "url": "https://www.youtube.com/shorts/G5hAsaI77fY",
+      "kind": "Description"
+    },
+    {
+      "id": "Y049",
+      "topic": "footprint",
+      "label": "What a bathtub can conceal under its footprint",
+      "url": "https://www.youtube.com/shorts/zhw4x33AHAA",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y050",
+      "topic": "returns",
+      "label": "Wall preparation and exposed fireplace returns",
+      "url": "https://www.youtube.com/shorts/AGiNIaQOSLs",
+      "kind": "Description"
+    },
+    {
+      "id": "Y051",
+      "topic": "edge",
+      "label": "Unfinished niche edges and an incomplete shower base",
+      "url": "https://www.youtube.com/shorts/_ixRavjwgJ4",
+      "kind": "Full description"
+    },
+    {
+      "id": "Y052",
+      "topic": "splash",
+      "label": "Preparing a kitchen for a short installation window",
+      "url": "https://www.youtube.com/shorts/2L52lsmAvjY",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y053",
+      "topic": "vein",
+      "label": "Matching a patterned large-format shower wall",
+      "url": "https://www.youtube.com/shorts/5AktpZfVNK4",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y054",
+      "topic": "join",
+      "label": "Replacing a prefabricated shower pan",
+      "url": "https://www.youtube.com/shorts/BpWEerOMa3o",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y055",
+      "topic": "level",
+      "label": "Preparing a floor for 12 × 24 tile",
+      "url": "https://www.youtube.com/shorts/ZpvcZOGfDFY",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y056",
+      "topic": "plank",
+      "label": "Wood-look tile through adjoining spaces",
+      "url": "https://www.youtube.com/shorts/fj95jv-xmps",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y057",
+      "topic": "access",
+      "label": "Access planning for a tall freestanding fireplace",
+      "url": "https://www.youtube.com/shorts/0kGFXAWgs5k",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y058",
+      "topic": "flush",
+      "label": "Gray 12 × 24 tile with a curbless shower",
+      "url": "https://www.youtube.com/shorts/4yY9e6QDsP4",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y059",
+      "topic": "heat",
+      "label": "Heated bathroom floor and flush shower entry",
+      "url": "https://www.youtube.com/shorts/wPLPEhtJwxg",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y060",
+      "topic": "heat",
+      "label": "A heated floor next to a no-step shower",
+      "url": "https://www.youtube.com/shorts/7LDX7UaAli0",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y061",
+      "topic": "heat",
+      "label": "A heated shower bathroom with a Schluter system",
+      "url": "https://www.youtube.com/shorts/JFz3-WbHouM",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y062",
+      "topic": "returns",
+      "label": "Mitering a patterned fireplace return",
+      "url": "https://www.youtube.com/shorts/tf-GWpeLQ3w",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y063",
+      "topic": "sheets",
+      "label": "Pebble-shaped metal mosaic at a kitchen backsplash",
+      "url": "https://www.youtube.com/shorts/-b4FNizvUno",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y064",
+      "topic": "splash",
+      "label": "Decisions before a backsplash installation",
+      "url": "https://www.youtube.com/shorts/Cyxz0WgvCv8",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y065",
+      "topic": "access",
+      "label": "Working around a two-story fireplace",
+      "url": "https://www.youtube.com/shorts/EYWNzGBwBO8",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y066",
+      "topic": "transition",
+      "label": "Tile flooring and laminate · title only",
+      "url": "https://www.youtube.com/shorts/1Kgnwy-4QKA",
+      "kind": "Title only"
+    },
+    {
+      "id": "Y067",
+      "topic": "splash",
+      "label": "Protection and cleanup during backsplash work",
+      "url": "https://www.youtube.com/shorts/Mmr0tfUlpKg",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y068",
+      "topic": "clearance",
+      "label": "Planning a bathroom transformation",
+      "url": "https://www.youtube.com/shorts/j46L0YGNM_I",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y069",
+      "topic": "sheets",
+      "label": "Black mosaic backsplash sheet alignment",
+      "url": "https://www.youtube.com/shorts/5dKCHX44zVw",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y070",
+      "topic": "termination",
+      "label": "Finishing a green kitchen backsplash",
+      "url": "https://www.youtube.com/shorts/unNyPot3Umg",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y071",
+      "topic": "sheets",
+      "label": "Coordinating mosaic between kitchen and fireplace",
+      "url": "https://www.youtube.com/shorts/-kaGDc4qFIA",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y072",
+      "topic": "pattern",
+      "label": "A floral repeat in hexagonal tile",
+      "url": "https://www.youtube.com/shorts/jX5ZlnhHGQ0",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y073",
+      "topic": "layout",
+      "label": "White 12 × 24 tile in a shower",
+      "url": "https://www.youtube.com/shorts/IvjdiP_7dwU",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y074",
+      "topic": "sheets",
+      "label": "Narrow mosaic strips framing a fireplace",
+      "url": "https://www.youtube.com/shorts/owVB3eHijug",
+      "kind": "Description"
+    },
+    {
+      "id": "Y075",
+      "topic": "glass-tile",
+      "label": "Matte glass mosaic and visible cut edges",
+      "url": "https://www.youtube.com/shorts/zm_wCxAR7BY",
+      "kind": "Description"
+    },
+    {
+      "id": "Y076",
+      "topic": "bench",
+      "label": "Gray shower walls and floor transitions",
+      "url": "https://www.youtube.com/shorts/Nb9Zs8Dq-0k",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y077",
+      "topic": "handoff",
+      "label": "Trade coordination during renovation",
+      "url": "https://www.youtube.com/shorts/6MLahKhaYGk",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y078",
+      "topic": "cap",
+      "label": "Natural stone at an entry gate",
+      "url": "https://www.youtube.com/shorts/jRBHyfXF1Rw",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y079",
+      "topic": "plank",
+      "label": "Wood-look tile project overview",
+      "url": "https://www.youtube.com/shorts/1svgiltFS8c",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "Y080",
+      "topic": "inset",
+      "label": "Geometric mosaics with 24 × 24 field tile",
+      "url": "https://www.youtube.com/shorts/4z10jeFTwfs",
+      "kind": "Description"
+    },
+    {
+      "id": "Y081",
+      "topic": "open",
+      "label": "Water containment in a bathroom with no glass partition",
+      "url": "https://www.youtube.com/shorts/ZTbeDmQtphA",
+      "kind": "Description"
+    },
+    {
+      "id": "Y082",
+      "topic": "handoff",
+      "label": "From planning to finished surfaces",
+      "url": "https://www.youtube.com/shorts/4WOuVoSjTHU",
+      "kind": "Description excerpt"
+    },
+    {
+      "id": "H000",
+      "topic": "inset",
+      "label": "Geometric Grace · Full Bathroom Remodel With 24-Inch Tile",
+      "url": "https://www.houzz.com/hznb/projects/geometric-grace-full-bathroom-remodel-with-24-inch-tile-pj-vj~7981684",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H001",
+      "topic": "access",
+      "label": "A tall freestanding fireplace",
+      "url": "https://www.houzz.com/hznb/projects/20-foot-360%C2%B0-fireplace-location-bethel-island-ca-pj-vj~7721698",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H002",
+      "topic": "level",
+      "label": "Bathroom Floor With Large Gray Tile",
+      "url": "https://www.houzz.com/hznb/projects/bathroom-floor-with-large-gray-tile-pj-vj~7981716",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H003",
+      "topic": "splash",
+      "label": "White Subway Tile Kitchen Backsplash",
+      "url": "https://www.houzz.com/hznb/projects/white-subway-tile-kitchen-backsplash-pj-vj~7981711",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H004",
+      "topic": "termination",
+      "label": "Custom Hallway Wainscoting & Kitchen Island Paneling · Lincoln, CA",
+      "url": "https://www.houzz.com/hznb/projects/custom-hallway-wainscoting-and-kitchen-island-paneling-lincoln-ca-pj-vj~7978364",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H005",
+      "topic": "pattern",
+      "label": "Granite Bay Bathroom Remodel · Star-and-Cross Natural Stone",
+      "url": "https://www.houzz.com/hznb/projects/granite-bay-bathroom-remodel-star-and-cross-natural-stone-pj-vj~7987046",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H006",
+      "topic": "bottles",
+      "label": "White Subway Tub Surround With a Tiled Ledge and Recessed Shelf",
+      "url": "https://www.houzz.com/hznb/projects/white-subway-tub-surround-with-a-tiled-ledge-and-recessed-shelf-pj-vj~7988639",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H007",
+      "topic": "plank",
+      "label": "Staggered Wood-Look Tile Planks in a Living Area",
+      "url": "https://www.houzz.com/hznb/projects/staggered-wood-look-tile-planks-in-a-living-area-pj-vj~7988084",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H008",
+      "topic": "glass-tile",
+      "label": "Matte Glass Mosaic Shower With a Recessed Niche",
+      "url": "https://www.houzz.com/hznb/projects/matte-glass-mosaic-shower-with-a-recessed-niche-pj-vj~7988066",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H009",
+      "topic": "clearance",
+      "label": "Expanded Walk-In Shower With Large-Format Gray Tile",
+      "url": "https://www.houzz.com/hznb/projects/expanded-walk-in-shower-with-large-format-gray-tile-pj-vj~7981677",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H010",
+      "topic": "flush",
+      "label": "Wood-Look Shower Walls and Marble Mosaic Floor",
+      "url": "https://www.houzz.com/hznb/projects/wood-look-shower-walls-and-marble-mosaic-floor-pj-vj~7981681",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H011",
+      "topic": "bench",
+      "label": "Shower remodel with a veined tile bench",
+      "url": "https://www.houzz.com/hznb/projects/six-day-shower-remodel-with-a-veined-tile-bench-pj-vj~7988079",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H012",
+      "topic": "pattern",
+      "label": "Patterned Hexagon Tile · Bathroom and Shower Walls",
+      "url": "https://www.houzz.com/hznb/projects/patterned-hexagon-tile-bathroom-and-shower-walls-pj-vj~7981679",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H013",
+      "topic": "pattern",
+      "label": "Patterned 12x12 Tile Bathroom Remodel — Rocklin, CA",
+      "url": "https://www.houzz.com/hznb/projects/patterned-12x12-tile-bathroom-remodel-rocklin-ca-pj-vj~7731727",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H014",
+      "topic": "punch",
+      "label": "Finished shower revisited",
+      "url": "https://www.houzz.com/hznb/projects/lasting-quality-that-speaks-for-itself-5-years-later-pj-vj~7720700",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H015",
+      "topic": "termination",
+      "label": "Vertical Green Tile Backsplash Behind an Oak-Cabinet Range",
+      "url": "https://www.houzz.com/hznb/projects/vertical-green-tile-backsplash-behind-an-oak-cabinet-range-pj-vj~7988064",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H016",
+      "topic": "audit",
+      "label": "Tile Installation Audit of an In-Progress Tub Surround",
+      "url": "https://www.houzz.com/hznb/projects/tile-installation-audit-of-an-in-progress-tub-surround-pj-vj~7988095",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H017",
+      "topic": "flush",
+      "label": "Curbless Shower, Herringbone Niche and Freestanding Tub · Auburn, CA",
+      "url": "https://www.houzz.com/hznb/projects/curbless-shower-herringbone-niche-and-freestanding-tub-auburn-ca-pj-vj~7988047",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H018",
+      "topic": "level",
+      "label": "12 × 24 tile over leveled concrete",
+      "url": "https://www.houzz.com/hznb/projects/12-by-24-inch-tile-floor-over-leveled-concrete-pj-vj~7988086",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H019",
+      "topic": "mix",
+      "label": "White Veined Shower With Horizontal Mosaic Bands",
+      "url": "https://www.houzz.com/hznb/projects/white-veined-shower-with-horizontal-mosaic-bands-pj-vj~7988088",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H020",
+      "topic": "returns",
+      "label": "Sage Relief-Tile Fireplace Surround",
+      "url": "https://www.houzz.com/hznb/projects/sage-relief-tile-fireplace-surround-pj-vj~7988067",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H021",
+      "topic": "spec",
+      "label": "Bathroom Renovation With Slip-Resistant Tile Flooring",
+      "url": "https://www.houzz.com/hznb/projects/bathroom-renovation-with-slip-resistant-tile-flooring-pj-vj~7981682",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H022",
+      "topic": "cabinets",
+      "label": "Kitchen Remodel With Two-Tone Cabinets and a Window-Side Sink",
+      "url": "https://www.houzz.com/hznb/projects/kitchen-remodel-with-two-tone-cabinets-and-a-window-side-sink-pj-vj~7981700",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H023",
+      "topic": "join",
+      "label": "Shower Pan Replacement and New Tile Floor",
+      "url": "https://www.houzz.com/hznb/projects/shower-pan-replacement-and-new-tile-floor-pj-vj~7981709",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H024",
+      "topic": "splash",
+      "label": "Light Tile Backsplash in a White Kitchen",
+      "url": "https://www.houzz.com/hznb/projects/light-tile-backsplash-in-a-white-kitchen-pj-vj~7981724",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H025",
+      "topic": "mix",
+      "label": "Herringbone Shower and Small-Format Kitchen Backsplash · Cameron Park",
+      "url": "https://www.houzz.com/hznb/projects/herringbone-shower-and-small-format-kitchen-backsplash-cameron-park-pj-vj~7981678",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H026",
+      "topic": "splash",
+      "label": "Veined kitchen backsplash with white cabinets",
+      "url": "https://www.houzz.com/hznb/projects/one-day-veined-kitchen-backsplash-with-white-cabinets-pj-vj~7988087",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H027",
+      "topic": "footprint",
+      "label": "Tub-to-Shower Conversion With a Lit Niche and Linear Drain",
+      "url": "https://www.houzz.com/hznb/projects/tub-to-shower-conversion-with-a-lit-niche-and-linear-drain-pj-vj~7988085",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H028",
+      "topic": "plank",
+      "label": "Picket-Shaped Wood-Look Tile Kitchen Floor · Folsom, CA",
+      "url": "https://www.houzz.com/hznb/projects/picket-shaped-wood-look-tile-kitchen-floor-folsom-ca-pj-vj~7988056",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H029",
+      "topic": "returns",
+      "label": "Floor-to-Ceiling Dark Tile Fireplace Surround",
+      "url": "https://www.houzz.com/hznb/projects/floor-to-ceiling-dark-tile-fireplace-surround-pj-vj~7981707",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H030",
+      "topic": "sheets",
+      "label": "Black Mosaic Fireplace and Matching Kitchen Backsplash",
+      "url": "https://www.houzz.com/hznb/projects/black-mosaic-fireplace-and-matching-kitchen-backsplash-pj-vj~7988065",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H031",
+      "topic": "cap",
+      "label": "Natural Stone Entry Gate and Capped Pillars",
+      "url": "https://www.houzz.com/hznb/projects/natural-stone-entry-gate-and-capped-pillars-pj-vj~7988063",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H032",
+      "topic": "pattern",
+      "label": "Green Subway Bathroom Remodel, Rocklin",
+      "url": "https://www.houzz.com/hznb/projects/green-subway-bathroom-remodel-rocklin-pj-vj~7731693",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H033",
+      "topic": "bench",
+      "label": "Veined Shower Walls With Built-In Bench",
+      "url": "https://www.houzz.com/hznb/projects/veined-shower-walls-with-built-in-bench-pj-vj~7981713",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H034",
+      "topic": "inset",
+      "label": "Custom Porcelain Basin, Arched Alcove and Large-Format Tile",
+      "url": "https://www.houzz.com/hznb/projects/custom-porcelain-basin-arched-alcove-and-large-format-tile-pj-vj~7988709",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H035",
+      "topic": "hearth",
+      "label": "Fieldstone Fireplace, Raised Hearth and Tiled Living Room",
+      "url": "https://www.houzz.com/hznb/projects/fieldstone-fireplace-raised-hearth-and-tiled-living-room-pj-vj~7988609",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H036",
+      "topic": "window",
+      "label": "Veined Tile Bathroom With an Arched Window and Black Shower Floor",
+      "url": "https://www.houzz.com/hznb/projects/veined-tile-bathroom-with-an-arched-window-and-black-shower-floor-pj-vj~7988613",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H037",
+      "topic": "tubdeck",
+      "label": "Glass-Block Corner Bathroom With a Freestanding Tub",
+      "url": "https://www.houzz.com/hznb/projects/glass-block-corner-bathroom-with-a-freestanding-tub-pj-vj~7988614",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H038",
+      "topic": "bottles",
+      "label": "White Subway Shower With a Clerestory Window and Long Wall Niche",
+      "url": "https://www.houzz.com/hznb/projects/white-subway-shower-with-a-clerestory-window-and-long-wall-niche-pj-vj~7988615",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H039",
+      "topic": "window",
+      "label": "Diamond Mosaic Backsplash Around a Black-Framed Kitchen Window",
+      "url": "https://www.houzz.com/hznb/projects/diamond-mosaic-backsplash-around-a-black-framed-kitchen-window-pj-vj~7988616",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H040",
+      "topic": "window",
+      "label": "Walk-In Shower With Bold Veining and a High Horizontal Window",
+      "url": "https://www.houzz.com/hznb/projects/walk-in-shower-with-bold-veining-and-a-high-horizontal-window-pj-vj~7988617",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H041",
+      "topic": "window",
+      "label": "Kitchen Backsplash Fitted Around Angled Windows and Oak Cabinets",
+      "url": "https://www.houzz.com/hznb/projects/kitchen-backsplash-fitted-around-angled-windows-and-oak-cabinets-pj-vj~7988618",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H042",
+      "topic": "bench",
+      "label": "White Subway Shower With a Floating Corner Seat and Pebble Floor",
+      "url": "https://www.houzz.com/hznb/projects/white-subway-shower-with-a-floating-corner-seat-and-pebble-floor-pj-vj~7988619",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H043",
+      "topic": "inset",
+      "label": "White Subway Kitchen Backsplash With a Framed Herringbone Inset",
+      "url": "https://www.houzz.com/hznb/projects/white-subway-kitchen-backsplash-with-a-framed-herringbone-inset-pj-vj~7988620",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H044",
+      "topic": "splash",
+      "label": "Veined Kitchen Backsplash Around an Apron-Front Sink",
+      "url": "https://www.houzz.com/hznb/projects/veined-kitchen-backsplash-around-an-apron-front-sink-pj-vj~7988621",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H045",
+      "topic": "bench",
+      "label": "Taupe Tile Shower With a Mosaic Niche and Corner Seat",
+      "url": "https://www.houzz.com/hznb/projects/taupe-tile-shower-with-a-mosaic-niche-and-corner-seat-pj-vj~7988622",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H046",
+      "topic": "inset",
+      "label": "Pale Lattice Tile Inset Beneath a Cabinet-Style Range Hood",
+      "url": "https://www.houzz.com/hznb/projects/pale-lattice-tile-inset-beneath-a-cabinet-style-range-hood-pj-vj~7988623",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H047",
+      "topic": "window",
+      "label": "Light Stone-Look Kitchen Tile Around a Window Above Dark Counters",
+      "url": "https://www.houzz.com/hznb/projects/light-stone-look-kitchen-tile-around-a-window-above-dark-counters-pj-vj~7988624",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H048",
+      "topic": "join",
+      "label": "Shower Pan Rebuild With a Textured Tile Wall and Recessed Niche",
+      "url": "https://www.houzz.com/hznb/projects/shower-pan-rebuild-with-a-textured-tile-wall-and-recessed-niche-pj-vj~7988637",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H049",
+      "topic": "clearance",
+      "label": "Skylit Bathroom With a Freestanding Tub and Glass Corner Shower",
+      "url": "https://www.houzz.com/hznb/projects/skylit-bathroom-with-a-freestanding-tub-and-glass-corner-shower-pj-vj~7988638",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H050",
+      "topic": "window",
+      "label": "Warm-Toned Shower Tile Around Garden Windows and a Low Partition",
+      "url": "https://www.houzz.com/hznb/projects/warm-toned-shower-tile-around-garden-windows-and-a-low-partition-pj-vj~7988641",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H051",
+      "topic": "splash",
+      "label": "Warm White Subway Backsplash in a Kitchen With a Blue Island",
+      "url": "https://www.houzz.com/hznb/projects/warm-white-subway-backsplash-in-a-kitchen-with-a-blue-island-pj-vj~7988642",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H052",
+      "topic": "rooms",
+      "label": "Bathroom Tile and Fireplace Surround in One Home",
+      "url": "https://www.houzz.com/hznb/projects/bathroom-tile-and-fireplace-surround-in-one-home-pj-vj~7981703",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H053",
+      "topic": "footprint",
+      "label": "Gray Tile Tub and Shower Surround",
+      "url": "https://www.houzz.com/hznb/projects/gray-tile-tub-and-shower-surround-pj-vj~7981714",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H054",
+      "topic": "rooms",
+      "label": "Primary Bath Remodel With Tiled Tub Deck and Three Backsplashes",
+      "url": "https://www.houzz.com/hznb/projects/primary-bath-remodel-with-tiled-tub-deck-and-three-backsplashes-pj-vj~7981698",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H055",
+      "topic": "controls",
+      "label": "Curbless Shower Remodel — 24x48 Tile, Mitered Edges, Full Waterproofing",
+      "url": "https://www.houzz.com/hznb/projects/curbless-shower-remodel-24x48-tile-mitered-edges-full-waterproofing-pj-vj~7735341",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H056",
+      "topic": "rooms",
+      "label": "Mountain-View Rental Remodel · Two Bathrooms and a Kitchen in Reno, NV",
+      "url": "https://www.houzz.com/hznb/projects/mountain-view-rental-remodel-two-bathrooms-and-a-kitchen-in-reno-nv-pj-vj~7988040",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H057",
+      "topic": "clearance",
+      "label": "Full Bathroom Remodel With Window-Side Tub and Double Vanity",
+      "url": "https://www.houzz.com/hznb/projects/full-bathroom-remodel-with-window-side-tub-and-double-vanity-pj-vj~7981699",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H058",
+      "topic": "rooms",
+      "label": "Full Home Remodel – Complete Renovation",
+      "url": "https://www.houzz.com/hznb/projects/full-home-remodel-complete-renovation-pj-vj~7690819",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H059",
+      "topic": "hearth",
+      "label": "Brick Fireplace With a Pale Mantel",
+      "url": "https://www.houzz.com/hznb/projects/brick-fireplace-with-a-pale-mantel-pj-vj~7981728",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H060",
+      "topic": "heat",
+      "label": "Curbless Primary Bath With Heated Floors and Picture Windows",
+      "url": "https://www.houzz.com/hznb/projects/curbless-primary-bath-with-heated-floors-and-picture-windows-pj-vj~7988082",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H061",
+      "topic": "heat",
+      "label": "Heated Curbless Shower With a Glass-Block Window",
+      "url": "https://www.houzz.com/hznb/projects/heated-curbless-shower-with-a-glass-block-window-pj-vj~7988083",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H062",
+      "topic": "heat",
+      "label": "Heated Shower Floor With Schluter Underfloor Heating",
+      "url": "https://www.houzz.com/hznb/projects/heated-shower-floor-with-schluter-underfloor-heating-pj-vj~7981680",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H063",
+      "topic": "sheets",
+      "label": "Metallic Iron Pebble Mosaic Kitchen Backsplash",
+      "url": "https://www.houzz.com/hznb/projects/metallic-iron-pebble-mosaic-kitchen-backsplash-pj-vj~7988068",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H064",
+      "topic": "bench",
+      "label": "Gray Tile Shower With a Dark Bench Cap and Pebble Floor",
+      "url": "https://www.houzz.com/hznb/projects/gray-tile-shower-with-a-dark-bench-cap-and-pebble-floor-pj-vj~7988091",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H065",
+      "topic": "stone",
+      "label": "Private Wine Room · Faux-Stone Walls and Travertine Details",
+      "url": "https://www.houzz.com/hznb/projects/private-wine-room-faux-stone-walls-and-travertine-details-pj-vj~7981666",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H066",
+      "topic": "splash",
+      "label": "Subway Backsplash in a Kitchen With a Window-Side Sink and Island",
+      "url": "https://www.houzz.com/hznb/projects/subway-backsplash-in-a-kitchen-with-a-window-side-sink-and-island-pj-vj~7988092",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H067",
+      "topic": "plank",
+      "label": "Gray Wood-Look Tile Through the Kitchen, Hall and Stair Landing",
+      "url": "https://www.houzz.com/hznb/projects/gray-wood-look-tile-through-the-kitchen-hall-and-stair-landing-pj-vj~7988059",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H068",
+      "topic": "tubdeck",
+      "label": "Round-Window Tub Alcove With a Tiled Half Wall",
+      "url": "https://www.houzz.com/hznb/projects/round-window-tub-alcove-with-a-tiled-half-wall-pj-vj~7988058",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H069",
+      "topic": "access",
+      "label": "Two-Story Fireplace With a Recessed TV Opening",
+      "url": "https://www.houzz.com/hznb/projects/two-story-fireplace-with-a-recessed-tv-opening-pj-vj~7988074",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H070",
+      "topic": "bottles",
+      "label": "White Subway Shower With a Black Base and Patterned Niche · Rocklin, CA",
+      "url": "https://www.houzz.com/hznb/projects/white-subway-shower-with-a-black-base-and-patterned-niche-rocklin-ca-pj-vj~7988057",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H071",
+      "topic": "seams",
+      "label": "Shower rebuild from waterproofing to finished tile",
+      "url": "https://www.houzz.com/hznb/projects/shower-rebuild-from-waterproofing-to-finished-tile-pj-vj~7981701",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H072",
+      "topic": "sheets",
+      "label": "Hexagon Tile on a Kitchen Island and Backsplash",
+      "url": "https://www.houzz.com/hznb/projects/hexagon-tile-on-a-kitchen-island-and-backsplash-pj-vj~7988069",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H073",
+      "topic": "window",
+      "label": "Veined Shower With a Clerestory Window and Pebble Floor",
+      "url": "https://www.houzz.com/hznb/projects/veined-shower-with-a-clerestory-window-and-pebble-floor-pj-vj~7988071",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H074",
+      "topic": "bottles",
+      "label": "White Shower With a Black Hexagon Floor and Matching Niche",
+      "url": "https://www.houzz.com/hznb/projects/white-shower-with-a-black-hexagon-floor-and-matching-niche-pj-vj~7988076",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H075",
+      "topic": "tubdeck",
+      "label": "Blue-Gray Staggered Tile Around a Window-Side Tub",
+      "url": "https://www.houzz.com/hznb/projects/blue-gray-staggered-tile-around-a-window-side-tub-pj-vj~7988075",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H076",
+      "topic": "sheets",
+      "label": "Vertical Mosaic Backsplash in a Dark-Cabinet Kitchen",
+      "url": "https://www.houzz.com/hznb/projects/vertical-mosaic-backsplash-in-a-dark-cabinet-kitchen-pj-vj~7988077",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H077",
+      "topic": "inset",
+      "label": "Tile Foyer With a Compass Medallion",
+      "url": "https://www.houzz.com/hznb/projects/tile-foyer-with-a-compass-medallion-pj-vj~7988078",
+      "kind": "Photo set"
+    },
+    {
+      "id": "H078",
+      "topic": "bottles",
+      "label": "Window-Side Tub Rebuild With a Long Recessed Shelf",
+      "url": "https://www.houzz.com/hznb/projects/window-side-tub-rebuild-with-a-long-recessed-shelf-pj-vj~7988090",
+      "kind": "Photo set"
+    },
+    {
+      "id": "I000",
+      "topic": "flush",
+      "label": "Gray 12 × 24 tile with a curbless shower",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C8sW-vNJNbu/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I001",
+      "topic": "access",
+      "label": "Access planning for a tall freestanding fireplace",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C7KEuqxJMp_/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I002",
+      "topic": "inset",
+      "label": "Geometric mosaics with 24 × 24 field tile",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C3ET0RPpi1D/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I003",
+      "topic": "clearance",
+      "label": "From a glass block enclosure to a walk-in shower",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DfDNlvcSBe4/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I004",
+      "topic": "handoff",
+      "label": "Sequencing a remodel and its decisions",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DU1XAchkoKW/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I005",
+      "topic": "controls",
+      "label": "A recessed shower base and aligned fixtures on 24 × 48 walls",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DRS0LMWiRsd/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I006",
+      "topic": "pattern",
+      "label": "A patterned 12 × 12 surround and a 24 × 24 floor",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DRBYC2iCaca/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I007",
+      "topic": "transition",
+      "label": "A green subway wall and a floor meeting carpet",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DRAumTuCWuz/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I008",
+      "topic": "haul",
+      "label": "Disposal, preparation and unpriced repairs",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQ4_mavCfzi/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I009",
+      "topic": "pooling",
+      "label": "How to locate standing water near a drain",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQ2RBA7CUwm/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I010",
+      "topic": "proof",
+      "label": "Questions about comparable shower work",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQxHSNEiZcZ/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I011",
+      "topic": "section",
+      "label": "The floor assembly under a flush entry",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQsfLwxgXAj/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I012",
+      "topic": "flat",
+      "label": "Why a larger tile changes the preparation discussion",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQqNiNSCfm_/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I013",
+      "topic": "level",
+      "label": "Flatness and elevation checks before setting",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQpVueoie6N/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I014",
+      "topic": "residue",
+      "label": "Old mortar, paint and the surface left after removal",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQmwTXHiX7p/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I015",
+      "topic": "crack",
+      "label": "Movement and recurring cracks at grout joints",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQkB7GwicD6/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I016",
+      "topic": "seams",
+      "label": "Niches, corners and joint documentation",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQfY-1sEgMW/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I017",
+      "topic": "board",
+      "label": "Verifying the wall assembly behind shower tile",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQcjg6mCSgb/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I018",
+      "topic": "spec",
+      "label": "Reviewing actual tile dimensions and technical sheets",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQXuJiDiYmG/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I019",
+      "topic": "delivery",
+      "label": "Inspecting packaging before delivery",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQU6MQribJc/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I020",
+      "topic": "batch",
+      "label": "Shade, caliber and the last missing carton",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQSgb09CU8l/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I021",
+      "topic": "sequence",
+      "label": "Scheduling product selection and site preparation",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQPrieSiZLZ/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I022",
+      "topic": "returns",
+      "label": "Tiling multiple faces of a freestanding fireplace",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DQKK8hIiY2t/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I023",
+      "topic": "rooms",
+      "label": "A rental remodel across multiple rooms",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DPURQGviQHt/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I024",
+      "topic": "rooms",
+      "label": "Kitchen and bathroom coordination on a rental project",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DPR9TX9iRJE/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I025",
+      "topic": "rooms",
+      "label": "Rental home renovation",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DPPQAf_CT81/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I026",
+      "topic": "hearth",
+      "label": "Planning the shape of a fireplace surround",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DPCR3AiCXh_/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I027",
+      "topic": "boundary",
+      "label": "A primary bathroom project expands into the bedroom",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DPAGD6CCREu/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I028",
+      "topic": "punch",
+      "label": "Final touches on a multi-room renovation",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DOZMDbpCWeo/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I029",
+      "topic": "rooms",
+      "label": "Large porcelain across three bathrooms",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DN6lgAlCYhE/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I030",
+      "topic": "flat",
+      "label": "Large-format porcelain in a second bathroom",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DNjE-zIpD0P/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I031",
+      "topic": "vein",
+      "label": "A large-format porcelain feature wall",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DNTnuN0pgVy/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I032",
+      "topic": "light",
+      "label": "Lighting and finishes in a dedicated media room",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DNOtgXFpVGG/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I033",
+      "topic": "plank",
+      "label": "Wood-look tile across reconfigured rooms",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DNEuO2kpJwO/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I034",
+      "topic": "mix",
+      "label": "Offset ceramic side walls meeting a contrasting tile",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DM6M3ARpa5f/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I035",
+      "topic": "edge",
+      "label": "A ceramic kitchen backsplash without a metal profile",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DMyW7mtJL3D/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I036",
+      "topic": "footprint",
+      "label": "What a bathtub can conceal under its footprint",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DIw6LQopFEF/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I037",
+      "topic": "returns",
+      "label": "Wall preparation and exposed fireplace returns",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DIelXiepq9R/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I038",
+      "topic": "edge",
+      "label": "Unfinished niche edges and an incomplete shower base",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DIU_zPaJMHp/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I039",
+      "topic": "inset",
+      "label": "Custom Porcelain Basin, Arched Alcove and Large-Format Tile",
+      "url": "https://www.instagram.com/mi.tile.experts/p/DCDU28iv08S/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I040",
+      "topic": "splash",
+      "label": "Preparing a kitchen for a short installation window",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DA9mnG2JGKd/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I041",
+      "topic": "vein",
+      "label": "Matching a patterned large-format shower wall",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DATtS4uJxQb/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I042",
+      "topic": "join",
+      "label": "Replacing a prefabricated shower pan",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C-lF2BgpEqy/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I043",
+      "topic": "level",
+      "label": "Preparing a floor for 12 × 24 tile",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C-EM511J8_I/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I044",
+      "topic": "plank",
+      "label": "Wood-look tile through adjoining spaces",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C87IMIyJHI6/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I045",
+      "topic": "heat",
+      "label": "Heated bathroom floor and flush shower entry",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C8Fx2BgJJYn/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I046",
+      "topic": "heat",
+      "label": "A heated floor next to a no-step shower",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C7-cmecpkpN/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I047",
+      "topic": "heat",
+      "label": "A heated shower bathroom with a Schluter system",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C71dJYBpdQG/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I048",
+      "topic": "sheets",
+      "label": "Pebble-shaped metal mosaic at a kitchen backsplash",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C7miHjkJoXe/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I049",
+      "topic": "returns",
+      "label": "Mitering a patterned fireplace return",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C7elP0UJus0/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I050",
+      "topic": "splash",
+      "label": "Decisions before a backsplash installation",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C7Pv42JJl38/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I051",
+      "topic": "transition",
+      "label": "Tile flooring and laminate",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C6-HUmlpVq5/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I052",
+      "topic": "pattern",
+      "label": "Patterned Hexagon Tile · Bathroom and Shower Walls",
+      "url": "https://www.instagram.com/mi.tile.experts/p/C6vXKQTur11/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I054",
+      "topic": "clearance",
+      "label": "Planning a bathroom transformation",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C6S6mTaJrdf/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I055",
+      "topic": "sheets",
+      "label": "Black mosaic backsplash sheet alignment",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C5xgyRFptRS/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I056",
+      "topic": "sheets",
+      "label": "Narrow mosaic strips framing a fireplace",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C5q9Husp-Xw/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I057",
+      "topic": "termination",
+      "label": "Finishing a green kitchen backsplash",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C5lJLztpWnj/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I058",
+      "topic": "pattern",
+      "label": "A floral repeat in hexagonal tile",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C5eiagjp9VR/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I059",
+      "topic": "layout",
+      "label": "White 12 × 24 tile in a shower",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C5V02BzJEzf/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I060",
+      "topic": "glass-tile",
+      "label": "Matte glass mosaic and visible cut edges",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C5SRv9Hpbh8/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I061",
+      "topic": "bench",
+      "label": "Gray shower walls and floor transitions",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C5K4LhPJxdV/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I063",
+      "topic": "cap",
+      "label": "Natural stone at an entry gate",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C469FWFptL8/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I064",
+      "topic": "plank",
+      "label": "Wood-look tile project overview",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C40-434J4GE/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I066",
+      "topic": "inset",
+      "label": "Geometric mosaics with 24 × 24 field tile",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C3HEWOeL0n0/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I067",
+      "topic": "clearance",
+      "label": "Expanded Walk-In Shower With Large-Format Gray Tile",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/C1wceYoLWEx/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I068",
+      "topic": "stone",
+      "label": "Travertine details in a wine room",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/CzcH1bGyvz0/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I069",
+      "topic": "splash",
+      "label": "Protection and cleanup during backsplash work",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/CyZAoeAPrmj/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I070",
+      "topic": "rooms",
+      "label": "Primary Bath Remodel With Tiled Tub Deck and Three Backsplashes",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/CyY8P4WPzMK/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I071",
+      "topic": "clearance",
+      "label": "Skylit Bathroom With a Freestanding Tub and Glass Corner Shower",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CxZ73JiODKO/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I072",
+      "topic": "clearance",
+      "label": "Skylit Bathroom With a Freestanding Tub and Glass Corner Shower",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/CxZ60wbuR9L/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I073",
+      "topic": "tubdeck",
+      "label": "Glass-Block Corner Bathroom With a Freestanding Tub",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CxZr8sELbjn/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I074",
+      "topic": "plank",
+      "label": "Picket-Shaped Wood-Look Tile Kitchen Floor · Folsom, CA",
+      "url": "https://www.instagram.com/mi.tile.experts/p/Cje1GZlOE2L/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I075",
+      "topic": "plank",
+      "label": "Gray Wood-Look Tile Through the Kitchen, Hall and Stair Landing",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CjezayVuL13/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I076",
+      "topic": "tubdeck",
+      "label": "Round-Window Tub Alcove With a Tiled Half Wall",
+      "url": "https://www.instagram.com/mi.tile.experts/p/Cgv5nDIOTDU/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I077",
+      "topic": "window",
+      "label": "Veined Tile Bathroom With an Arched Window and Black Shower Floor",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CgBhm9MOma1/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I078",
+      "topic": "access",
+      "label": "Two-Story Fireplace With a Recessed TV Opening",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CfQvEvvuQ6T/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I079",
+      "topic": "window",
+      "label": "Kitchen Backsplash Fitted Around Angled Windows and Oak Cabinets",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CfGOFq1uFuJ/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I080",
+      "topic": "bottles",
+      "label": "White Subway Shower With a Clerestory Window and Long Wall Niche",
+      "url": "https://www.instagram.com/mi.tile.experts/p/Cd5KYaHO1E6/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I081",
+      "topic": "bottles",
+      "label": "White Subway Shower With a Black Base and Patterned Niche · Rocklin, CA",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CdScmZuONmF/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I082",
+      "topic": "seams",
+      "label": "Shower rebuild from waterproofing to finished tile",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CdK5tFaLX7M/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I083",
+      "topic": "rooms",
+      "label": "Bathroom Tile and Fireplace Surround in One Home",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CdK5ccarwI7/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I084",
+      "topic": "rooms",
+      "label": "Bathroom Tile and Fireplace Surround in One Home",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CdK5PBJr3OS/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I085",
+      "topic": "hearth",
+      "label": "Fieldstone Fireplace, Raised Hearth and Tiled Living Room",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CbPSSNuOvsr/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I086",
+      "topic": "window",
+      "label": "Diamond Mosaic Backsplash Around a Black-Framed Kitchen Window",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CbPSLNIuEth/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I087",
+      "topic": "seams",
+      "label": "Shower rebuild from waterproofing to finished tile",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CbPR0DSuUSc/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I088",
+      "topic": "splash",
+      "label": "White Subway Tile Kitchen Backsplash",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaG-GBQLdfF/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I089",
+      "topic": "sheets",
+      "label": "Hexagon Tile on a Kitchen Island and Backsplash",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFuO2cP0xw/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I090",
+      "topic": "window",
+      "label": "Veined Shower With a Clerestory Window and Pebble Floor",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFt21XPHkU/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I091",
+      "topic": "footprint",
+      "label": "Gray Tile Tub and Shower Surround",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFtstAvr1s/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I092",
+      "topic": "splash",
+      "label": "Warm White Subway Backsplash in a Kitchen With a Blue Island",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFtoEoPSXZ/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I093",
+      "topic": "window",
+      "label": "Light Stone-Look Kitchen Tile Around a Window Above Dark Counters",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFtifJvJAC/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I094",
+      "topic": "window",
+      "label": "Walk-In Shower With Bold Veining and a High Horizontal Window",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFtdNxvMPs/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I095",
+      "topic": "bottles",
+      "label": "White Shower With a Black Hexagon Floor and Matching Niche",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFtUfsvMnq/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I096",
+      "topic": "inset",
+      "label": "White Subway Kitchen Backsplash With a Framed Herringbone Inset",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFtOZ1vNsE/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I097",
+      "topic": "tubdeck",
+      "label": "Blue-Gray Staggered Tile Around a Window-Side Tub",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFtFUDPLf3/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I098",
+      "topic": "inset",
+      "label": "Pale Lattice Tile Inset Beneath a Cabinet-Style Range Hood",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFtCMov_1W/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I099",
+      "topic": "bench",
+      "label": "White Subway Shower With a Floating Corner Seat and Pebble Floor",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFs9DNP8wK/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I100",
+      "topic": "splash",
+      "label": "Veined Kitchen Backsplash Around an Apron-Front Sink",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CaFsttmvGI6/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I101",
+      "topic": "bottles",
+      "label": "White Subway Tub Surround With a Tiled Ledge and Recessed Shelf",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CZ8JATxF93A/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I102",
+      "topic": "bench",
+      "label": "Taupe Tile Shower With a Mosaic Niche and Corner Seat",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CZ8G5TOlr-f/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I103",
+      "topic": "window",
+      "label": "Warm-Toned Shower Tile Around Garden Windows and a Low Partition",
+      "url": "https://www.instagram.com/mi.tile.experts/p/CZ8F2_cJOqn/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I110",
+      "topic": "routine",
+      "label": "Morning routines and floor warmth",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DhBdOKjyISJ/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I111",
+      "topic": "drain",
+      "label": "Water behind the tile and the pan test",
+      "url": "https://www.instagram.com/reel/DhDmeLNB8oA/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I112",
+      "topic": "choices",
+      "label": "Six bathroom design choices to settle before rough-in",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DhEceFVPQqq/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I113",
+      "topic": "layout",
+      "label": "Ten layouts for one tile, viewed at the niche",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DhExjzOxV9w/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I114",
+      "topic": "glass",
+      "label": "Seven shower glass finishes seen against a lit niche",
+      "url": "https://www.instagram.com/reel/DhGYbt0R-EN/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I115",
+      "topic": "cover",
+      "label": "Two sample bids and the missing floor preparation",
+      "url": "https://www.instagram.com/reel/DhHBkuqsxs1/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I116",
+      "topic": "light",
+      "label": "Nine lighting concepts for one hallway",
+      "url": "https://www.instagram.com/reel/DhHdZ_OJfsT/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I117",
+      "topic": "stone",
+      "label": "Five pairs of stones at wall scale",
+      "url": "https://www.instagram.com/reel/DhIwW2EptSe/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I118",
+      "topic": "bottles",
+      "label": "Five storage layouts and a pump bottle clearance test",
+      "url": "https://www.instagram.com/reel/DhJFDkZpGCI/",
+      "kind": "Social post"
+    },
+    {
+      "id": "I119",
+      "topic": "flush",
+      "label": "Fair Oaks · long floor tiles meet a hexagon shower floor",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DhJnYA0pVHO/",
+      "kind": "Social post"
+    }
+  ]
+}

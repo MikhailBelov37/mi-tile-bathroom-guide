@@ -4,6 +4,7 @@ import io
 import json
 import sys
 import locality
+import experience
 from itertools import groupby
 
 from planner import DATA as d, WORK, ROOT, amount, price, totals, parts
@@ -122,7 +123,8 @@ def generate():
     doc('COSTS.md','Bathroom remodeling costs in Greater Sacramento', costs)
     app=(ROOT/'workbook.template.txt').read_text(encoding='utf-8')
     data=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
-    files.update(locality.pages(projects, answers, label))
+    files.update(experience.generate())
+    files.update(locality.pages(projects, answers, label, experience.PAGES))
     files['index.html']=(app.replace('@@GUIDE@@',data)
                          .replace('@@CITY_LINKS@@',locality.directory())
                          .replace('@@BASE@@',locality.BASE)

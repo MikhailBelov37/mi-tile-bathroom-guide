@@ -106,6 +106,9 @@ summary+div,.tip{padding-bottom:14px}
 .places{display:flex;flex-wrap:wrap;gap:4px 25px}
 .places a{display:inline-flex;min-height:42px;align-items:center}
 @media print{.local-guides{display:none}}
+.extras{display:flex;flex-wrap:wrap;gap:10px 26px;padding:13px 0;font-size:15px;font-weight:600}
+.extras a{color:var(--accent)}
+@media print{.extras{display:none}}
 </style></head>
 <body>
 <header><div class="wrap top"><div class="brand"><span class="mark" aria-hidden="true">Mi</span><strong>Mi Tile<br>Installation Experts</strong></div><div class="region">Bathroom planner &nbsp; / &nbsp; Greater Sacramento, CA</div><button id="print">Print view</button></div></header>
@@ -114,6 +117,7 @@ summary+div,.tip{padding-bottom:14px}
 <a href="#budget">Budgets</a><a href="#compare">Compare bids</a><a href="#tools">Calculators</a>
 <a href="#work">Work &amp; costs</a><a href="#cities">By city</a><a href="#questions">Questions</a>
 </nav>
+<div class="extras"><a href="field-notes.html">Remodeling field notes</a><a href="calculators.html">Five project calculators</a><a href="sources.html">Project &amp; media index</a></div>
 <noscript>This offline workbook needs JavaScript. The repository also includes the full guide in Markdown and CSV.</noscript>
 <main>
 <section id="budget">

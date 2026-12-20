@@ -53,3 +53,35 @@ The city worksheets are static HTML. The worksheet checkboxes can be printed. Li
 The static workbook reads embedded data locally. It uses no cookies, remote libraries, external fonts or network requests to make calculations. Selected links identify the guide as the referral source for Mi Tile. Amounts entered in the workbook stay out of those links. A separate external form opens only when a reader chooses the comparison service.
 
 [Guide](README.md) · [Budgets](COSTS.md) · [Scope catalog](CATALOG.md)
+
+## How the five additional calculators work
+
+Each calculation runs in the page. The rates come from the same public work catalog as the workbook. Figures cover the selected lines only. Dollar amounts display to the nearest cent. The editable examples use US inches and square feet.
+
+| Decision | Calculation | Check before relying on it |
+| --- | --- | --- |
+| Tub conversion | Three walls equal (back length + twice the depth) × height ÷ 144 less openings. Pan area equals length × depth ÷ 144. | The exposed strip assumes a common wall and matching lengths. Confirm patching and drain work separately. Select only one entry type. |
+| Curbless entry | One base per option. Replace W052 with W053, then add W054 only where chosen. | Compare low with low and high with high. This illustrates matched planning assumptions. It does not bound the difference between two actual bids. |
+| Tile format | Round up the installed area with the selected spare percentage divided by coverage per carton. Multiply by price per carton when provided. | Setting labor uses installed area. Compare the same surface. Check cuts, finish suitability and supplier quantities. |
+| Extra costs | Start with the bid, replace an included allowance by the selection difference, add documented extras once, subtract other credits. | Pending costs stay open. A separate reserve uses the adjusted subtotal. Leave any pending selection blank to keep the original allowance. |
+| Bathroom packages | Hold the three net surface areas constant. Change entry, tile, glass, heat, niche and product choices by package. | One heated zone uses W047 on the heated area and one W048. One purchased enclosure uses W081 plus the purchase. W082–W084 include glass. |
+
+A standard niche includes its own tiling. Enter net field wall area and keep niche interiors outside that area. Assume a standard curb up to 8 ft where selected. Pan setting uses W066 once and W067 for area beyond 15 sq ft. Both conversion and package calculations apply W078 and W080 once per 200 sq ft of combined tiled area with a one-unit minimum and proportional scaling above that. The calculator leaves inputs in memory until the page is closed or refreshed.
+
+## Adding reviewed field material
+
+The public source of truth for field notes and media is [experience.json](experience.json). The original catalog and budget examples remain in [guide.json](guide.json). A media entry is a reference to an example. It is neither a transcript nor a new job count. The technical note is an editorial synthesis. An observation on one project or design concept cannot establish a universal specification.
+
+1. Read the original public description, article or documented advice. Verify authorship and publication status. Record only the relevant construction lesson. Keep the working review log separate from the public repository.
+2. Match existing topics by meaning and sources by permanent link or platform ID. Reuse a topic for another view of the same detail. A new note needs a stable lowercase ID, group, origin, calculator key, question, context, check and record. New references use stable IDs beginning with A for articles, P for portfolio, H for Houzz, I for Instagram or Y for YouTube. The topic field must name an existing or accompanying note.
+3. Prepare a reviewed batch outside this repository using the same three top-level fields. Use an empty list for an unchanged collection. Run the commands below in a clean checkout. The merge rejects conflicting IDs, duplicate sources and unrecognized fields. The automated filters supplement manual review. Verify every public link and all text for privacy and accuracy.
+4. Review the diff against the latest main branch, publish only the curated data and regenerated files, and check the deployed links. Never publish working exports, raw comments, private contracts, local paths or client details.
+
+```sh
+python3 experience.py --merge ../reviewed-batch.json
+python3 build.py
+python3 build.py --check
+python3 -m unittest
+node test_calculators.cjs
+git diff --check
+```

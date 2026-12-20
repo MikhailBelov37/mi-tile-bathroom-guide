@@ -105,9 +105,9 @@ def worksheet(area, projects, answers, label):
     return '\n'.join(rows)
 
 
-def pages(projects, answers, label):
+def pages(projects, answers, label, extra=()):
     output = {filename(a['city']): worksheet(a, projects, answers, label) for a in DATA['areas']}
-    urls = [''] + sorted(output)
+    urls = [''] + sorted(output) + list(extra)
     output['sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                              ''.join(f'  <url><loc>{BASE}{path}</loc></url>\n' for path in urls) +

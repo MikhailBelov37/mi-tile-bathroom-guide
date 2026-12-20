@@ -32,10 +32,11 @@ class WorksheetTests(unittest.TestCase):
         cls.sheets = {name: Document(build.files[name]) for name in cls.urls}
 
     def test_public_paths(self):
-        self.assertEqual(self.urls, {h for h in self.home.values('a', 'href') if h.endswith('.html')})
+        paths = self.urls | {"field-notes.html","sources.html","calculators.html"}
+        self.assertEqual(paths, {h for h in self.home.values('a', 'href') if h.endswith('.html')})
         xml = ElementTree.fromstring(build.files['sitemap.xml'])
         links = [el.text for el in xml.findall('{*}url/{*}loc')]
-        self.assertCountEqual(links, [locality.BASE] + [locality.BASE + x for x in self.urls])
+        self.assertCountEqual(links, [locality.BASE] + [locality.BASE + x for x in paths])
         for name, page in self.sheets.items():
             self.assertEqual(len(page.tags['h1']), 1)
             self.assertEqual([x['href'] for x in page.tags['link'] if x['rel']=='canonical'],[locality.BASE + name])
