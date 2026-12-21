@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-20",
   "notes": [
     {
       "id": "survey",
@@ -27,9 +27,9 @@
       "origin": "Planning check",
       "calc": "curbless",
       "title": "Can this room accept a flush entry?",
-      "context": "A level hallway, a bathroom floor and a sloped shower pan meet at different points. Removing the curb alone leaves the height problem unresolved.",
-      "check": "Ask the installer to identify the substrate, available depth, drain location and neighboring finish. Have any structural change evaluated before pricing it as a routine recess.",
-      "record": "A written feasibility decision with any extra structural work priced separately."
+      "context": "A shower can be flush at the glass and still leave a step at the bathroom door. In Granite Bay the same 12 × 24-inch tile runs through the glass line. The photographs show the transition. Confirm the depth on site.",
+      "check": "Ask for a section from the hall through the bathroom to the drain. Mark the two finished entry heights, door clearance and drain location. At an illustrative ¼ inch per foot on one plane, 3 feet needs ¾ inch of fall and 5 feet needs 1¼ inches. Confirm the substrate and assembly depth. Have structural changes evaluated and priced separately. Compare a recessed base, a raised bathroom floor and a low curb.",
+      "record": "A doorway photo, a photo toward the drain, the dimensioned section and a list of who pays for any door, drain or hall floor work. Mark where your first step out of the shower lands on the heating plan."
     },
     {
       "id": "open",
@@ -4239,6 +4239,13 @@
       "label": "Putting a flooded road in context",
       "kind": "Company reel",
       "url": "https://www.instagram.com/mi.tile.experts/reel/DgNpJI6OaTS/"
+    },
+    {
+      "id": "A119",
+      "topic": "section",
+      "label": "Two floor heights to check before a curbless shower in Granite Bay",
+      "url": "https://micatile.info/2026/12/20/curbless-shower-bathroom-door-floor-height-granite-bay/",
+      "kind": "Article"
     }
   ]
 }

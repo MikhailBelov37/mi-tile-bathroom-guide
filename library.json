@@ -160,7 +160,7 @@
       }
     }
   ],
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-20",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -1403,6 +1403,10 @@
     "spray-envelope": [
       "shower-design",
       "P031"
+    ],
+    "section": [
+      "shower-design",
+      "A119"
     ]
   }
 }
