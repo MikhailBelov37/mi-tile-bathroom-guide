@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-21",
   "notes": [
     {
       "id": "survey",
@@ -1640,6 +1640,26 @@
       "group": "Shower planning",
       "origin": "Mi Tile planning Q&A",
       "calc": "conversion"
+    },
+    {
+      "id": "tub-outline",
+      "group": "Shower details",
+      "origin": "Mi Tile design concept",
+      "calc": "packages",
+      "title": "Will the freestanding tub leave a usable path?",
+      "context": "A tub under a window can anchor the room, but the footprint, filler and cleaning zone still compete with the route to the shower.",
+      "check": "Tape the full tub outline and filler projection on the floor. Walk the route to the shower, test the cleaning reach behind the tub and confirm the rough-in locations from the selected fixture drawings.",
+      "record": "A dimensioned plan, the fixture drawings and a photo of the taped outline."
+    },
+    {
+      "id": "sample-light",
+      "group": "Tile & substrate",
+      "origin": "Mi Tile design study",
+      "calc": "formats",
+      "title": "Do the wall and floor samples still work after dark?",
+      "context": "Mi Tile design concepts compare wall tile, patterned flooring or cabinet doors with nearby finishes. Check the colors again using samples from your actual delivery.",
+      "check": "Stand wall or door samples upright and lay floor or counter samples flat. Include the intended metal and grout, show one full pattern repeat and compare the group in daylight and under the planned evening lights.",
+      "record": "Labeled photos in both lighting conditions, selected product codes and an approved full-repeat layout."
     }
   ],
   "sources": [
@@ -4246,6 +4266,34 @@
       "label": "Two floor heights to check before a curbless shower in Granite Bay",
       "url": "https://micatile.info/2026/12/20/curbless-shower-bathroom-door-floor-height-granite-bay/",
       "kind": "Article"
+    },
+    {
+      "id": "Y083",
+      "topic": "tub-outline",
+      "label": "A freestanding tub under the window",
+      "kind": "Company short",
+      "url": "https://www.youtube.com/shorts/Wv6sjjXxYPg"
+    },
+    {
+      "id": "Y084",
+      "topic": "sample-light",
+      "label": "Ten wall-tile colors beside brass",
+      "kind": "Company short",
+      "url": "https://www.youtube.com/shorts/-tx5nWNH9vQ"
+    },
+    {
+      "id": "Y085",
+      "topic": "sample-light",
+      "label": "Teal shower walls and a patterned floor",
+      "kind": "Company short",
+      "url": "https://www.youtube.com/shorts/s7dBJlS-I6U"
+    },
+    {
+      "id": "Y086",
+      "topic": "sample-light",
+      "label": "Sage cabinets and a walnut island concept",
+      "kind": "Company short",
+      "url": "https://www.youtube.com/shorts/Nky9c90qVBk"
     }
   ]
 }
