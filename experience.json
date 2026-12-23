@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-21",
+  "reviewed": "2026-12-22",
   "notes": [
     {
       "id": "survey",
@@ -376,10 +376,10 @@
       "group": "Tile & substrate",
       "origin": "Planning check",
       "calc": "formats",
-      "title": "Why does the same joint crack again?",
-      "context": "A repeated crack along a boundary calls for a different investigation than one isolated grout void.",
-      "check": "Map the crack relative to substrate joints, corners and changes of material. Note when it returned and ask the installer to review movement accommodation, support and the grout specification.",
-      "record": "A crack map with the proposed correction and follow-up check."
+      "title": "Why did the crack come back in the same spot?",
+      "context": "A crack that crosses two grout joints and continues through three tiles is worth tracing before you use the last matching spares. Its shape alone cannot establish a foundation problem.",
+      "check": "Map the line against a threshold or cabinet corner and compare older repair photos. Ask what lies beneath the first tile. On concrete, check for a crack or control joint. On wood, review panel seams, fastening and flex between joists. For a recurring grout crack, check movement accommodation, support and grout selection.",
+      "record": "Three dated photos, from the doorway, across a grout joint and beside a ruler. Keep a photo of the exposed surface and agree on the cost of inspection before authorizing more work."
     },
     {
       "id": "spec",
@@ -4265,6 +4265,13 @@
       "topic": "section",
       "label": "Two floor heights to check before a curbless shower in Granite Bay",
       "url": "https://micatile.info/2026/12/20/curbless-shower-bathroom-door-floor-height-granite-bay/",
+      "kind": "Article"
+    },
+    {
+      "id": "A120",
+      "topic": "crack",
+      "label": "One crack across three floor tiles. Can you just replace them?",
+      "url": "https://micatile.info/2026/12/23/one-crack-across-three-floor-tiles/",
       "kind": "Article"
     },
     {
