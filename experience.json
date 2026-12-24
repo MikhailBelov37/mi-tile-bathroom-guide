@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-22",
+  "reviewed": "2026-12-23",
   "notes": [
     {
       "id": "survey",
@@ -1660,6 +1660,36 @@
       "context": "Mi Tile design concepts compare wall tile, patterned flooring or cabinet doors with nearby finishes. Check the colors again using samples from your actual delivery.",
       "check": "Stand wall or door samples upright and lay floor or counter samples flat. Include the intended metal and grout, show one full pattern repeat and compare the group in daylight and under the planned evening lights.",
       "record": "Labeled photos in both lighting conditions, selected product codes and an approved full-repeat layout."
+    },
+    {
+      "id": "fan-discharge",
+      "group": "Shower planning",
+      "origin": "Mi Tile community answer",
+      "calc": "timeline",
+      "title": "Do both bathroom fans actually discharge outdoors?",
+      "context": "A running ceiling fan and a visible grille do not show where the humid air leaves the building. Two bathrooms can also have separate ducts with different conditions.",
+      "check": "Run one fan at a time and ask the appropriate contractor to trace each duct to its exterior termination. Check the route, connection, damper and outlet without disturbing suspect materials. Confirm the proposed correction and current local requirements for the address.",
+      "record": "A labeled route for each fan, photos of each exterior termination and a written repair scope for any disconnected, damaged or blocked duct."
+    },
+    {
+      "id": "tile-in-cover",
+      "group": "Shower details",
+      "origin": "Mi Tile design study",
+      "calc": "formats",
+      "title": "Will the tile pattern line up across the removable drain cover?",
+      "context": "A tile-in cover can carry a vein or a grout line across the drain. The look depends on the piece reserved for the insert and how the opening lands in the floor layout.",
+      "check": "Before cutting, dry-lay the actual floor tile around the selected drain and place the insert beside it. Mark the orientation, visible joints and pieces to reserve. Ask the installer to show the specified drainage opening and demonstrate how the cover lifts for cleaning.",
+      "record": "An overhead photo of the approved dry layout, the cut and orientation marks for the insert, and the drain model and removal instructions."
+    },
+    {
+      "id": "stone-backlight",
+      "group": "Kitchens & living spaces",
+      "origin": "Mi Tile design study",
+      "calc": "extras",
+      "title": "What changes when light comes through the stone?",
+      "context": "A translucent stone can read differently when light comes through it. A thin showroom chip gives a limited view of how the veins and darker areas will look in a full panel.",
+      "check": "Ask the fabricator for a sample from the intended slab at the proposed finished thickness. Hold it in its installed orientation. Compare it with the proposed backlight on and off, from the normal viewing distance and under the room lights. Ask the team to price the lighting and service access explicitly.",
+      "record": "Paired photos from the same position, the slab selection and finished thickness, plus the agreed lighting and access scope."
     }
   ],
   "sources": [
@@ -4301,6 +4331,55 @@
       "label": "Sage cabinets and a walnut island concept",
       "kind": "Company short",
       "url": "https://www.youtube.com/shorts/Nky9c90qVBk"
+    },
+    {
+      "id": "Y087",
+      "topic": "sample-light",
+      "label": "The Bathroom Takes Shape · dark wall and mirror study",
+      "kind": "Video",
+      "url": "https://www.youtube.com/shorts/DOy1YAz1mB4"
+    },
+    {
+      "id": "Y088",
+      "topic": "same-tile",
+      "label": "One Tile, One Bathroom · shower floor layout",
+      "kind": "Video",
+      "url": "https://www.youtube.com/shorts/-HYmkc4jfLo"
+    },
+    {
+      "id": "Y089",
+      "topic": "tile-in-cover",
+      "label": "Luxury You Can’t See · laying out a tile-in drain cover",
+      "kind": "Full description",
+      "url": "https://www.youtube.com/shorts/ldIuemErEHs"
+    },
+    {
+      "id": "Y090",
+      "topic": "sample-light",
+      "label": "One Wall, Seven Finishes · upright plaster samples in daylight and lamplight",
+      "kind": "Full description",
+      "url": "https://www.youtube.com/shorts/abOHmFqwQiU"
+    },
+    {
+      "id": "Y091",
+      "topic": "sample-light",
+      "label": "Five Bathroom Tile Pairings · samples and room-scale design studies",
+      "kind": "Full description",
+      "url": "https://www.youtube.com/shorts/ljc9zxufQis"
+    },
+    {
+      "id": "Y092",
+      "topic": "stone-backlight",
+      "label": "The Magic of Backlit Stone · compare a sample at the planned thickness",
+      "kind": "Full description",
+      "url": "https://www.youtube.com/shorts/LibokE0hpfo"
+    },
+    {
+      "id": "I124",
+      "topic": "tile-in-cover",
+      "label": "Matching the shower-floor vein across a tile-in drain cover",
+      "kind": "Social post",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DhTFgISpN7U/"
     }
   ]
 }

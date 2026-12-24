@@ -213,11 +213,48 @@
         "Google Business · Sage and walnut": "https://share.google/fL108FhPd5FlLgsJf",
         "Nextdoor · Sage and walnut": "https://nextdoor.com/p/9zNrJ9bRJ72W",
         "Houzz · Sage and walnut": "https://www.houzz.com/ideabooks/186213953/list/sage-green-and-walnut-a-two-tone-kitchen-concept",
-        "Reddit · Sage and walnut": "https://www.reddit.com/user/MiTileExperts/comments/1yqnz28/where_would_you_put_the_walnut_in_a_twotone/"
+        "Reddit · Sage and walnut": "https://www.reddit.com/user/MiTileExperts/comments/1yqnz28/where_would_you_put_the_walnut_in_a_twotone/",
+        "YouTube · Bathroom Takes Shape": "https://www.youtube.com/shorts/DOy1YAz1mB4",
+        "Instagram · Bathroom Takes Shape": "https://www.instagram.com/mi.tile.experts/reel/DhRhWD9JryI/",
+        "Nextdoor · Bathroom Takes Shape": "https://nextdoor.com/p/gg_XkYJN-7wJ",
+        "YouTube · Seven plaster finishes": "https://www.youtube.com/shorts/abOHmFqwQiU",
+        "Instagram · Seven plaster finishes": "https://www.instagram.com/mi.tile.experts/reel/DhT2UzDJJpR/",
+        "YouTube · Five tile pairings": "https://www.youtube.com/shorts/ljc9zxufQis",
+        "Instagram · Five tile pairings": "https://www.instagram.com/mi.tile.experts/reel/DhUCaomJYQY/"
+      }
+    },
+    {
+      "title": "One Tile, One Bathroom",
+      "note": "same-tile",
+      "resource": "A119",
+      "links": {
+        "YouTube": "https://www.youtube.com/shorts/-HYmkc4jfLo",
+        "Instagram": "https://www.instagram.com/mi.tile.experts/reel/DhRriBDp-sW/",
+        "Nextdoor": "https://nextdoor.com/p/wZ7mg8ZJX5xJ"
+      }
+    },
+    {
+      "title": "Luxury You Can’t See",
+      "note": "tile-in-cover",
+      "resource": "P038",
+      "links": {
+        "YouTube": "https://www.youtube.com/shorts/ldIuemErEHs",
+        "Instagram": "https://www.instagram.com/mi.tile.experts/reel/DhTFgISpN7U/",
+        "Nextdoor": "https://nextdoor.com/p/mh42tHfNGqJD"
+      }
+    },
+    {
+      "title": "The Magic of Backlit Stone",
+      "note": "stone-backlight",
+      "resource": "A117",
+      "links": {
+        "YouTube": "https://www.youtube.com/shorts/LibokE0hpfo",
+        "Instagram": "https://www.instagram.com/mi.tile.experts/reel/DhQo21QJ0y6/",
+        "Nextdoor": "https://nextdoor.com/p/mSfSQgQ-5smF"
       }
     }
   ],
-  "reviewed": "2026-12-21",
+  "reviewed": "2026-12-23",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -382,6 +419,22 @@
     "groutlight": [
       "Custom Building Products · Grout color, texture and lighting",
       "https://www.custombuildingproducts.com/media/686937/tb18_grout_color.pdf"
+    ],
+    "pointdrain": [
+      "Schluter · KERDI-DRAIN point drain",
+      "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-DRAIN/p/KDIF4GRKTSOBD8"
+    ],
+    "epa-exhaust": [
+      "EPA · Indoor moisture and bathroom exhaust",
+      "https://www.epa.gov/indoor-air-quality-iaq/biological-contaminants-and-indoor-air-quality"
+    ],
+    "ctef-wet": [
+      "CTEF · Selecting materials and assemblies for wet tile work",
+      "https://www.ceramictilefoundation.org/blog/installing-tile-in-wet-areas"
+    ],
+    "onyx-light": [
+      "Natural Stone Institute · Residential stone countertop technical module (PDF)",
+      "https://www.naturalstoneinstitute.org/default/assets/file/consumers/2011_residential_countertop_module.pdf"
     ]
   },
   "chapters": {
@@ -660,6 +713,39 @@
             "heat"
           ],
           "source": "P022"
+        },
+        {
+          "note": "fan-discharge",
+          "question": "Where does each bathroom fan actually discharge?",
+          "guidance": "EPA recommends exhausting bathroom moisture outdoors. The Home Ventilating Institute explains exhaust placement and replacement air. For an existing bathroom, confirm the actual duct route and the requirements that apply to the planned work.",
+          "check": "Run one fan at a time. Ask the appropriate contractor to identify its duct and exterior outlet, then record any disconnected, damaged or blocked section. Confirm the repair and current local requirements before closing finishes.",
+          "refs": [
+            "vent",
+            "epa-exhaust"
+          ],
+          "source": "A102"
+        },
+        {
+          "note": "same-tile",
+          "question": "Will one tile format follow the shower floor?",
+          "guidance": "Schluter describes its point and linear drains separately. A single sloping plane can work with certain linear-drain layouts. CTEF identifies the shower floor as a wet area. Check the selected tile and the complete assembly for that application.",
+          "check": "Ask the installer for a drawing of the exact drain, every slope change and the planned cuts. Confirm the intended floor finish with the manufacturer and mark where the shower tile meets the bathroom floor.",
+          "refs": [
+            "pointdrain",
+            "linear1",
+            "ctef-wet"
+          ],
+          "source": "A119"
+        },
+        {
+          "note": "tile-in-cover",
+          "question": "What will the removable insert look like before the tile is cut?",
+          "guidance": "Schluter’s KERDI-DRAIN documentation shows a tileable cover and describes removing the grate for cleaning. Follow the dimensions, opening and maintenance instructions for the exact drain and cover ordered.",
+          "check": "Ask your installer to place the insert in a dry layout, point out which piece carries the pattern, and demonstrate how the cover comes out for cleaning.",
+          "refs": [
+            "pointdrain"
+          ],
+          "source": "P038"
         }
       ]
     },
@@ -839,6 +925,17 @@
             "care2"
           ],
           "source": "P033"
+        },
+        {
+          "note": "crack",
+          "question": "Where did a recurring crack go once it reached a grout joint?",
+          "guidance": "TCNA discusses concrete control joints and framed-floor deflection in separate references. The visual pattern helps locate an inspection. Diagnosis depends on the actual base and tile assembly.",
+          "check": "Photograph the entire line and mark it against a fixed edge. Ask what lies below it and what the installer needs to inspect before using the remaining matching tiles.",
+          "refs": [
+            "tcna4",
+            "tcna6"
+          ],
+          "source": "A120"
         }
       ]
     },
@@ -997,6 +1094,16 @@
             "air0"
           ],
           "source": "P013"
+        },
+        {
+          "note": "stone-backlight",
+          "question": "Can you see the selected stone at its finished thickness with the backlight on?",
+          "guidance": "The Natural Stone Institute’s residential countertop module describes onyx as a stone that can be translucent when backlit. It gives material characteristics. For a wall or wet location, verify suitability and the complete assembly with the fabricator and lighting installer.",
+          "check": "Ask for a sample from the proposed slab at the specified thickness. Compare the same area with the light on and off, then ask where the lighting can be serviced.",
+          "refs": [
+            "onyx-light"
+          ],
+          "source": "A117"
         }
       ]
     }
@@ -1206,7 +1313,7 @@
     ],
     "crack": [
       "tile-work",
-      "A114"
+      "A120"
     ],
     "heat": [
       "tile-work",
@@ -1491,6 +1598,22 @@
     "section": [
       "shower-design",
       "A119"
+    ],
+    "fan-discharge": [
+      "shower-design",
+      "A102"
+    ],
+    "same-tile": [
+      "shower-design",
+      "A119"
+    ],
+    "tile-in-cover": [
+      "shower-design",
+      "P038"
+    ],
+    "stone-backlight": [
+      "interiors",
+      "A117"
     ]
   }
 }
