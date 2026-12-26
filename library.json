@@ -220,7 +220,9 @@
         "YouTube · Seven plaster finishes": "https://www.youtube.com/shorts/abOHmFqwQiU",
         "Instagram · Seven plaster finishes": "https://www.instagram.com/mi.tile.experts/reel/DhT2UzDJJpR/",
         "YouTube · Five tile pairings": "https://www.youtube.com/shorts/ljc9zxufQis",
-        "Instagram · Five tile pairings": "https://www.instagram.com/mi.tile.experts/reel/DhUCaomJYQY/"
+        "Instagram · Five tile pairings": "https://www.instagram.com/mi.tile.experts/reel/DhUCaomJYQY/",
+        "Nextdoor · Seven plaster finishes": "https://nextdoor.com/p/FSdQhdnyjqYn",
+        "Nextdoor · Five tile pairings": "https://nextdoor.com/p/jYtnRCbdBmdM"
       }
     },
     {
@@ -252,9 +254,19 @@
         "Instagram": "https://www.instagram.com/mi.tile.experts/reel/DhQo21QJ0y6/",
         "Nextdoor": "https://nextdoor.com/p/mSfSQgQ-5smF"
       }
+    },
+    {
+      "title": "Wood vs. Steel Framing",
+      "note": "exposed-wall-base",
+      "resource": "A108",
+      "links": {
+        "YouTube": "https://www.youtube.com/shorts/CMyUxBkUov8",
+        "Instagram": "https://www.instagram.com/mi.tile.experts/reel/DhOWwKEBfwu/",
+        "Nextdoor": "https://nextdoor.com/p/QzLN9tP95wRG"
+      }
     }
   ],
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-25",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -435,6 +447,14 @@
     "onyx-light": [
       "Natural Stone Institute · Residential stone countertop technical module (PDF)",
       "https://www.naturalstoneinstitute.org/default/assets/file/consumers/2011_residential_countertop_module.pdf"
+    ],
+    "epa-flood-cavity": [
+      "EPA · Drying flooded wall cavities before refinishing",
+      "https://www.epa.gov/emergencies-iaq/flood-cleanup-protect-indoor-air-and-your-health"
+    ],
+    "epa-termite-signs": [
+      "EPA · Identifying signs of termite activity",
+      "https://www.epa.gov/safepestcontrol/termites-how-identify-and-control-them"
     ]
   },
   "chapters": {
@@ -829,6 +849,17 @@
             "sr"
           ],
           "source": "A118"
+        },
+        {
+          "note": "exposed-wall-base",
+          "question": "Who reviews damage at the base of the wall before the repair scope is set?",
+          "guidance": "For flood cleanup, EPA advises confirming that previously flooded cavities are dry before sealing them. EPA also identifies hollow areas in exposed wood as a clue to possible termite damage. Drying records and pest clues do not establish the strength of wood, steel, or its connections.",
+          "check": "Have the contractor identify which bottom plates, stud ends, and fasteners were visible. Ask who will evaluate any suspected pest or structural damage and what findings would require a separate repair before closing the wall.",
+          "refs": [
+            "epa-flood-cavity",
+            "epa-termite-signs"
+          ],
+          "source": "A108"
         }
       ]
     },
@@ -1614,6 +1645,10 @@
     "stone-backlight": [
       "interiors",
       "A117"
+    ],
+    "exposed-wall-base": [
+      "leak-repair",
+      "A108"
     ]
   }
 }

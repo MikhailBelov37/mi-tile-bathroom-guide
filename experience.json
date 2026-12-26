@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-25",
   "notes": [
     {
       "id": "survey",
@@ -1690,6 +1690,16 @@
       "context": "A translucent stone can read differently when light comes through it. A thin showroom chip gives a limited view of how the veins and darker areas will look in a full panel.",
       "check": "Ask the fabricator for a sample from the intended slab at the proposed finished thickness. Hold it in its installed orientation. Compare it with the proposed backlight on and off, from the normal viewing distance and under the room lights. Ask the team to price the lighting and service access explicitly.",
       "record": "Paired photos from the same position, the slab selection and finished thickness, plus the agreed lighting and access scope."
+    },
+    {
+      "id": "exposed-wall-base",
+      "title": "What should you document at the base of an opened wall?",
+      "context": "A Mi Tile illustration compares wood and steel framing after a hypothetical flood. It highlights three different clues at the wall base: wood that stays wet, possible termite damage in wood, and corrosion near steel fasteners.",
+      "check": "Once a qualified professional has cleared the area for inspection, ask them to look at the exposed bottom plate, stud ends, and connections. Mark wet or deteriorated wood, signs that warrant a termite inspection, and corrosion around steel fasteners. Agree on who will assess suspect areas and whether the repair scope changes before the wall is closed.",
+      "record": "Dated overview and close-up photos, the locations of moisture readings on affected materials, and a written decision on what to retain, repair, or refer for further assessment.",
+      "group": "Waterproofing & repair",
+      "origin": "Mi Tile illustration",
+      "calc": "extras"
     }
   ],
   "sources": [
@@ -4380,6 +4390,20 @@
       "label": "Matching the shower-floor vein across a tile-in drain cover",
       "kind": "Social post",
       "url": "https://www.instagram.com/mi.tile.experts/reel/DhTFgISpN7U/"
+    },
+    {
+      "id": "Y093",
+      "topic": "exposed-wall-base",
+      "label": "Wood vs. Steel Framing · illustration of moisture, termite damage and corrosion",
+      "kind": "Full description and transcript",
+      "url": "https://www.youtube.com/shorts/CMyUxBkUov8"
+    },
+    {
+      "id": "I125",
+      "topic": "exposed-wall-base",
+      "label": "Wood or steel? · illustration of a fastener at the wall base",
+      "kind": "Social post",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DhOWwKEBfwu/"
     }
   ]
 }
