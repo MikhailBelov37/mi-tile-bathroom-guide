@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-25",
+  "reviewed": "2026-12-26",
   "notes": [
     {
       "id": "survey",
@@ -67,9 +67,9 @@
       "origin": "Planning check",
       "calc": "conversion",
       "title": "Can a shower pan be replaced on its own?",
-      "context": "A prefabricated base may disappear in a day. The difficult part is the connection between the new waterproofing and the walls that remain.",
-      "check": "Ask which bottom courses need to come off, how the remaining system can be identified and what finding would expand the repair.",
-      "record": "A proposed removal line, tie-in detail and fallback scope."
+      "context": "In Loomis we kept the wall tile and replaced the plastic shower pan with a stone mosaic floor. In Roseville, an open wall edge exposed unprotected drywall. Demolition also revealed rotted plywood. The visible tile alone could not settle the scope.",
+      "check": "Ask the installer to mark the proposed removal line and show how the wall waterproofing will connect to the new base. A prefabricated pan may have a flange behind the tile. One row of tile may not expose enough sound material. Ask who handles the glass, replacement tile and drain.",
+      "record": "Photograph the exposed wall connection, drain and subfloor. Agree in writing to pause for approval of added work, cost and time. Keep the water test result before tile goes in. It covers only the flooded area."
     },
     {
       "id": "tubdeck",
@@ -4404,6 +4404,13 @@
       "label": "Wood or steel? · illustration of a fastener at the wall base",
       "kind": "Social post",
       "url": "https://www.instagram.com/mi.tile.experts/reel/DhOWwKEBfwu/"
+    },
+    {
+      "id": "A121",
+      "topic": "join",
+      "label": "Can you replace a shower pan without removing the wall tile? Loomis and Roseville",
+      "url": "https://micatile.info/2026/12/27/replace-shower-pan-keep-wall-tile/",
+      "kind": "Article"
     }
   ]
 }
