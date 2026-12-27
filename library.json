@@ -264,9 +264,18 @@
         "Instagram": "https://www.instagram.com/mi.tile.experts/reel/DhOWwKEBfwu/",
         "Nextdoor": "https://nextdoor.com/p/QzLN9tP95wRG"
       }
+    },
+    {
+      "title": "Replacing a shower pan and checking which wall tile can stay",
+      "note": "join",
+      "resource": "A121",
+      "links": {
+        "YouTube project video": "https://www.youtube.com/shorts/BpWEerOMa3o",
+        "Houzz article companion": "https://www.houzz.com/ideabooks/186230302/list/shower-pan-replacement-can-the-wall-tile-stay"
+      }
     }
   ],
-  "reviewed": "2026-12-25",
+  "reviewed": "2026-12-26",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -838,7 +847,7 @@
             "kerdi3",
             "goboard4"
           ],
-          "source": "A112"
+          "source": "A121"
         },
         {
           "note": "delta-map",
@@ -860,6 +869,16 @@
             "epa-termite-signs"
           ],
           "source": "A108"
+        },
+        {
+          "note": "reuse-shower-glass",
+          "question": "What would rule out reusing the shower enclosure?",
+          "guidance": "DreamLine measures from finished surfaces and checks the plumb of the walls for its shower doors. Use the original enclosure’s requirements and have a glass installer evaluate its condition, fit and mounting for the rebuilt shower.",
+          "check": "Ask the glass installer and tile setter to agree on the finished curb and mounting surfaces. Who verifies the final opening and prices a replacement if the existing enclosure cannot be refitted?",
+          "refs": [
+            "glass0"
+          ],
+          "source": "A105"
         }
       ]
     },
@@ -1052,6 +1071,16 @@
             "kerdi2"
           ],
           "source": "A099"
+        },
+        {
+          "note": "medicine-cabinet-handoff",
+          "question": "Will the cabinet be in place and the wall finished at handoff?",
+          "guidance": "CSLB recommends a specific written description of the work in a California home improvement contract. If an opening is included, spell out whether installation and wall repair are also included.",
+          "check": "Point to the opening on the wall and ask who checks the selected cabinet, supplies it, sets it, and finishes the surrounding wall. Have each bidder name where their work ends.",
+          "refs": [
+            "cslb1"
+          ],
+          "source": "A104"
         }
       ]
     },
@@ -1184,7 +1213,7 @@
     ],
     "join": [
       "leak-repair",
-      "A112"
+      "A121"
     ],
     "patch": [
       "leak-repair",
@@ -1649,6 +1678,14 @@
     "exposed-wall-base": [
       "leak-repair",
       "A108"
+    ],
+    "reuse-shower-glass": [
+      "leak-repair",
+      "A105"
+    ],
+    "medicine-cabinet-handoff": [
+      "estimates",
+      "A104"
     ]
   }
 }

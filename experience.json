@@ -1700,6 +1700,26 @@
       "group": "Waterproofing & repair",
       "origin": "Mi Tile illustration",
       "calc": "extras"
+    },
+    {
+      "id": "reuse-shower-glass",
+      "group": "Waterproofing & repair",
+      "origin": "Mi Tile estimate example",
+      "calc": "extras",
+      "title": "Will the old shower glass fit the rebuilt curb?",
+      "context": "One Mi Tile repair estimate kept the existing shower enclosure and priced its removal and reinstallation separately from rebuilding and tiling the curb. Changing the finished curb or wall can change how the original panels and hardware fit.",
+      "check": "Before demolition, have a glass installer inspect the panels and hardware and record the opening, curb and mounting locations. Compare those dimensions with the proposed finished opening. Verify the actual fit and mounting plan after tile. Ask who removes, stores and reinstalls the glass, and what happens if a panel cannot be reused.",
+      "record": "Existing and finished opening measurements, photos of the panel and hardware condition, and a written decision on reuse or replacement with the responsible trade."
+    },
+    {
+      "id": "medicine-cabinet-handoff",
+      "group": "Estimates",
+      "origin": "Mi Tile estimate example",
+      "calc": "packages",
+      "title": "Does the bid include installing the recessed medicine cabinet?",
+      "context": "A published Mi Tile bathroom example called for moving pipes and preparing openings for recessed medicine cabinets. Setting the cabinets was still a separate job.",
+      "check": "At the walk-through, use the selected cabinet's installation drawing to mark the rough opening and finished position. Ask the trades to verify conflicts with plumbing or wiring before closing the wall. Have each bidder say who supplies and sets the cabinet and who repairs and paints the wall around it.",
+      "record": "The cabinet model, a measured opening, the trade responsible for each step, and the agreed finish around the installed cabinet."
     }
   ],
   "sources": [
