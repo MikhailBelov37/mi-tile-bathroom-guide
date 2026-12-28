@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-28",
   "notes": [
     {
       "id": "survey",
@@ -898,8 +898,8 @@
       "origin": "Project lesson",
       "calc": "packages",
       "context": "One gray bathroom used 12 × 24 tile in both the room and the shower. Another project changed to small hexagons at the entry. The layout of the drain and floor planes matters to that choice.",
-      "check": "Request a setting drawing showing the drain, plane changes and cuts. Confirm suitability of the exact finish for wet use. Ask for special pan cuts separately from standard floor setting.",
-      "record": "A pan layout with cuts and an agreed joint at the entrance."
+      "check": "Ask for a layout showing the actual drain and every change of slope. Four diagonal envelope cuts can let a large tile follow four planes to a point drain. A wall-to-wall linear drain may allow a single plane. Check that the exact finish and size are rated for shower floors.",
+      "record": "Mark the cuts over a tile photo. In a 48-inch square shower with a centered 4-inch grate, both side runs are 22 inches. Move the grate 6 inches right and they become 28 and 16 inches. Have the installer verify slopes and price the cuts separately."
     },
     {
       "id": "glass-fit",
@@ -4450,6 +4450,13 @@
       "topic": "join",
       "label": "Can you replace a shower pan without removing the wall tile? Loomis and Roseville",
       "url": "https://micatile.info/2026/12/27/replace-shower-pan-keep-wall-tile/",
+      "kind": "Article"
+    },
+    {
+      "id": "A122",
+      "topic": "same-tile",
+      "label": "Why is my installer cutting a large shower floor tile into four pieces? Envelope cuts and drain layouts",
+      "url": "https://micatile.info/2026/12/28/large-shower-floor-tile-envelope-cuts/",
       "kind": "Article"
     }
   ]
