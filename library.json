@@ -271,11 +271,12 @@
       "resource": "A121",
       "links": {
         "YouTube project video": "https://www.youtube.com/shorts/BpWEerOMa3o",
-        "Houzz article companion": "https://www.houzz.com/ideabooks/186230302/list/shower-pan-replacement-can-the-wall-tile-stay"
+        "Houzz article companion": "https://www.houzz.com/ideabooks/186230302/list/shower-pan-replacement-can-the-wall-tile-stay",
+        "YouTube Community post": "https://www.youtube.com/post/UgkxAsy6_C4xFDZMPBlyN6lUWfWZ5FuZJ7XA"
       }
     }
   ],
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -1164,6 +1165,26 @@
             "onyx-light"
           ],
           "source": "A117"
+        },
+        {
+          "note": "cabinet-pull-mockup",
+          "question": "Can we test the actual pull before marking the holes?",
+          "guidance": "CSLB advises identifying products and installation responsibilities in California home improvement contracts. For cabinet hardware, use the selected model’s mounting dimensions and agree on who drills the doors.",
+          "check": "With the pull held in place, can everyone reach it and can both doors swing clear? Mark the screw centers and the hinge side on the installer’s template once the position is approved.",
+          "refs": [
+            "cslb1"
+          ],
+          "source": "P041"
+        },
+        {
+          "note": "shared-trim-finish",
+          "question": "Which surfaces will receive the approved paint finish?",
+          "guidance": "CSLB advises describing the work and materials in the written home improvement contract, including details such as color. When an agreed finish change affects the contract, document it in a written change order before the changed work begins.",
+          "check": "Can we review the same painted trim sample at the island and in the hall? On the drawing, point out where the color stops and which existing doors, drawers, and walls stay as they are.",
+          "refs": [
+            "cslb1"
+          ],
+          "source": "P025"
         }
       ]
     }
@@ -1686,6 +1707,14 @@
     "medicine-cabinet-handoff": [
       "estimates",
       "A104"
+    ],
+    "cabinet-pull-mockup": [
+      "interiors",
+      "P041"
+    ],
+    "shared-trim-finish": [
+      "interiors",
+      "P025"
     ]
   }
 }

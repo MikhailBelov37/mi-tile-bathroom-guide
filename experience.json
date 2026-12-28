@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "notes": [
     {
       "id": "survey",
@@ -1720,6 +1720,26 @@
       "context": "A published Mi Tile bathroom example called for moving pipes and preparing openings for recessed medicine cabinets. Setting the cabinets was still a separate job.",
       "check": "At the walk-through, use the selected cabinet's installation drawing to mark the rough opening and finished position. Ask the trades to verify conflicts with plumbing or wiring before closing the wall. Have each bidder say who supplies and sets the cabinet and who repairs and paints the wall around it.",
       "record": "The cabinet model, a measured opening, the trade responsible for each step, and the agreed finish around the installed cabinet."
+    },
+    {
+      "id": "cabinet-pull-mockup",
+      "group": "Kitchens & living spaces",
+      "origin": "Mi Tile homeowner Q&A",
+      "calc": "extras",
+      "title": "Will the cabinet pull clear the wall before you drill?",
+      "context": "On a tall pantry door beside a wall or a narrow passage, a pull can be easy to reach and still hit the wall or the next handle as the door opens.",
+      "check": "Hold the actual pull on a scrap template against the door at the proposed height. Test the grip, walk past with a laundry basket, and swing this door and the neighboring door through their full travel. Use the selected pull’s center-to-center screw spacing when marking the holes.",
+      "record": "The hardware model, screw spacing, grip height, hinge side, and a photo of the approved drilling template."
+    },
+    {
+      "id": "shared-trim-finish",
+      "group": "Kitchens & living spaces",
+      "origin": "Mi Tile project in Lincoln",
+      "calc": "extras",
+      "title": "How does one trim finish look from the kitchen into the hall?",
+      "context": "On a Lincoln project, the same framed trim ran along the hall and around the kitchen island. The green sample was approved, then the installed trim was repainted white after the color was viewed across both rooms.",
+      "check": "Set up painted samples on the same trim profile at the hallway wall and at the exposed end of the island. Compare them from the usual walk-through route with the existing doors, drawers, and countertop in view. Mark which surfaces get the approved finish before the crew paints both spaces.",
+      "record": "The approved color and sheen, dated views from both rooms, and a marked drawing of the surfaces included in the finish scope."
     }
   ],
   "sources": [
