@@ -607,9 +607,9 @@
       "origin": "Estimate review",
       "calc": "packages",
       "title": "Which proposal reaches the same finished result?",
-      "context": "A smaller contract may leave more product purchases and finishing work to the owner.",
-      "check": "Start with the latest base for each offer. Add only documented missing work, replace included allowances by the difference and show direct purchases once. Leave open items visible.",
-      "record": "Two comparable subtotals and a list of the items still preventing a decision."
+      "context": "A lower total can mean a design change or an expense shifted to the homeowner. In our illustrative Roseville bathroom, three choices reduce the budget from $32,000 to $27,500.",
+      "check": "Ask for separate credits. In this example, keeping plumbing in place saves $2,500, a stock vanity saves $1,200 and a simpler tile layout saves $800. Check that surface preparation, waterproofing, the drain connection and the pan test remain in both bids.",
+      "record": "Start with the latest base for each bid. Replace included allowances by the difference and add direct purchases once. Label missing items as included elsewhere, removed or owner supplied. Keep unknowns visible. The sample excludes repairs, permits, taxes and delivery and is not a quote."
     },
     {
       "id": "cover",
@@ -4482,6 +4482,13 @@
       "label": "Beyond the Drywall · the tub-wall view and lighting in a design study",
       "kind": "Social post",
       "url": "https://www.instagram.com/mi.tile.experts/reel/DhgsPu_phgn/"
+    },
+    {
+      "id": "A123",
+      "topic": "compare",
+      "label": "Where can you save on a bathroom remodel in Roseville? Two illustrative budgets",
+      "url": "https://micatile.info/2026/12/29/where-can-you-save-on-a-bathroom-remodel-in-roseville/",
+      "kind": "Article"
     }
   ]
 }
