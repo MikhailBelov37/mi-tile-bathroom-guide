@@ -232,7 +232,10 @@
       "links": {
         "YouTube": "https://www.youtube.com/shorts/-HYmkc4jfLo",
         "Instagram": "https://www.instagram.com/mi.tile.experts/reel/DhRriBDp-sW/",
-        "Nextdoor": "https://nextdoor.com/p/wZ7mg8ZJX5xJ"
+        "Nextdoor": "https://nextdoor.com/p/wZ7mg8ZJX5xJ",
+        "YouTube Community post · Envelope cuts": "https://www.youtube.com/post/UgkxnR9EATHRBQuTbVgvRmYI16fI56axjv86",
+        "Mi Audit · YouTube Community post · Envelope cuts": "https://www.youtube.com/post/UgkxnmQyYzeK7lwGQrQ2H8HaziT-4seJkiEZ",
+        "Houzz article companion · Envelope cuts": "https://www.houzz.com/ideabooks/186237845/list/shower-floor-tile-when-do-you-need-diagonal-cuts"
       }
     },
     {
@@ -274,9 +277,20 @@
         "Houzz article companion": "https://www.houzz.com/ideabooks/186230302/list/shower-pan-replacement-can-the-wall-tile-stay",
         "YouTube Community post": "https://www.youtube.com/post/UgkxAsy6_C4xFDZMPBlyN6lUWfWZ5FuZJ7XA"
       }
+    },
+    {
+      "title": "Beyond the Drywall · the window as a reference point",
+      "note": "tub-window-sightline",
+      "resource": "P018",
+      "links": {
+        "YouTube Short": "https://www.youtube.com/shorts/PXkYLrq8TsQ",
+        "Instagram Reel": "https://www.instagram.com/mi.tile.experts/reel/DhgsPu_phgn/",
+        "YouTube Community post": "https://www.youtube.com/post/UgkxqX3uo0OpdQv27XjFc5v_jIVi37W_kuak",
+        "Houzz design study": "https://www.houzz.com/ideabooks/186238240/list/beyond-the-drywall-bathroom-kitchen-and-dining-room"
+      }
     }
   ],
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-28",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -465,6 +479,10 @@
     "epa-termite-signs": [
       "EPA · Identifying signs of termite activity",
       "https://www.epa.gov/safepestcontrol/termites-how-identify-and-control-them"
+    ],
+    "ctef-layout-grid": [
+      "CTEF · Tile layout, focal points and reference lines",
+      "https://www.ceramictilefoundation.org/blog/have-you-snapped-a-chalk-line-for-your-tile-layout"
     ]
   },
   "chapters": {
@@ -776,6 +794,16 @@
             "pointdrain"
           ],
           "source": "P038"
+        },
+        {
+          "note": "tub-window-sightline",
+          "question": "Which features line up when you look in from the doorway?",
+          "guidance": "CTEF explains how tile reference lines help plan cuts, and why a focal point can change where a balanced layout starts. That guidance applies to tile layout. Verify tub and enclosure dimensions against the selected products and the finished room.",
+          "check": "Ask the installer to mark the window, tub and proposed glass edge on one elevation. Look from the doorway and have the tile setter show where the grid meets the window trim before any pieces are cut.",
+          "refs": [
+            "ctef-layout-grid"
+          ],
+          "source": "P018"
         }
       ]
     },
@@ -1715,6 +1743,10 @@
     "shared-trim-finish": [
       "interiors",
       "P025"
+    ],
+    "tub-window-sightline": [
+      "shower-design",
+      "P018"
     ]
   }
 }

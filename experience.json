@@ -1740,6 +1740,16 @@
       "context": "On a Lincoln project, the same framed trim ran along the hall and around the kitchen island. The green sample was approved, then the installed trim was repainted white after the color was viewed across both rooms.",
       "check": "Set up painted samples on the same trim profile at the hallway wall and at the exposed end of the island. Compare them from the usual walk-through route with the existing doors, drawers, and countertop in view. Mark which surfaces get the approved finish before the crew paints both spaces.",
       "record": "The approved color and sheen, dated views from both rooms, and a marked drawing of the surfaces included in the finish scope."
+    },
+    {
+      "id": "tub-window-sightline",
+      "group": "Shower details",
+      "origin": "Mi Tile design study and Folsom portfolio",
+      "calc": "packages",
+      "title": "What will frame the tub when you enter the bathroom?",
+      "context": "Beyond the Drywall uses the arched windows behind a tub as a fixed reference in a design study. In a separate Folsom remodel, the portfolio shows from the same doorway how clear shower glass opens up the view of an existing window beside the tub.",
+      "check": "Stand at the bathroom entrance. On a measured wall elevation, mark the existing window trim and proposed tub centerline. Tape out the tub footprint and mark where the shower glass frame or fixed panel edge would land in that view. Compare two positions before approving the tile layout and glass scope.",
+      "record": "A photo from the marked doorway position, a dimensioned elevation showing the window, tub and glass, and the agreed layout and enclosure selection."
     }
   ],
   "sources": [
@@ -4458,6 +4468,20 @@
       "label": "Why is my installer cutting a large shower floor tile into four pieces? Envelope cuts and drain layouts",
       "url": "https://micatile.info/2026/12/28/large-shower-floor-tile-envelope-cuts/",
       "kind": "Article"
+    },
+    {
+      "id": "Y094",
+      "topic": "tub-window-sightline",
+      "label": "Beyond the Drywall · arched windows as a reference through a bathroom reveal",
+      "kind": "Full description",
+      "url": "https://www.youtube.com/shorts/PXkYLrq8TsQ"
+    },
+    {
+      "id": "I126",
+      "topic": "tub-window-sightline",
+      "label": "Beyond the Drywall · the tub-wall view and lighting in a design study",
+      "kind": "Social post",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DhgsPu_phgn/"
     }
   ]
 }
