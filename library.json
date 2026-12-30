@@ -288,9 +288,19 @@
         "YouTube Community post": "https://www.youtube.com/post/UgkxqX3uo0OpdQv27XjFc5v_jIVi37W_kuak",
         "Houzz design study": "https://www.houzz.com/ideabooks/186238240/list/beyond-the-drywall-bathroom-kitchen-and-dining-room"
       }
+    },
+    {
+      "title": "Where can you save on a Roseville bathroom remodel?",
+      "note": "compare",
+      "resource": "A123",
+      "links": {
+        "YouTube Community · Two bathroom budgets": "https://www.youtube.com/post/UgkxvDCsoneaO5NJb56PAEfC53OFL9EDIjtG",
+        "Mi Audit · YouTube Community · Compare the revised scope": "https://www.youtube.com/post/Ugkxc7CU6AIm75xa_wS1md-RhvC6YRrLIWPA",
+        "Houzz · Budget comparison illustrations": "https://www.houzz.com/ideabooks/186241758/list/roseville-bathroom-remodel-where-can-you-save"
+      }
     }
   ],
-  "reviewed": "2026-12-28",
+  "reviewed": "2026-12-29",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -483,6 +493,10 @@
     "ctef-layout-grid": [
       "CTEF · Tile layout, focal points and reference lines",
       "https://www.ceramictilefoundation.org/blog/have-you-snapped-a-chalk-line-for-your-tile-layout"
+    ],
+    "kerdi-trays": [
+      "Schluter · KERDI-SHOWER tray sizes and drain positions",
+      "https://www.schluter.com/schluter-us/en_US/Shower-System/Prefabricated-Substrates/Schluter-KERDI-SHOWER-T--TS--TT/p/KST1830"
     ]
   },
   "chapters": {
@@ -1110,6 +1124,28 @@
             "cslb1"
           ],
           "source": "A104"
+        },
+        {
+          "note": "keep-drain-credit",
+          "question": "Which wall faces did you use to locate the drain?",
+          "guidance": "Schluter lists separate center and offset drain layouts for specific KERDI-SHOWER trays. Use the drawing for the exact model being priced. Other bases have their own dimensions and connection instructions.",
+          "check": "Have the plumber and installer mark the same wall faces and pipe center on the drawing. Ask how they will reach the connection and which drain and test tasks remain in the revised quote.",
+          "refs": [
+            "kerdi-trays",
+            "cslb1"
+          ],
+          "source": "A123"
+        },
+        {
+          "note": "scope-total-check",
+          "question": "Can you show which lines make up this total?",
+          "guidance": "CSLB recommends comparing written bids for the same scope and documenting the work, products and price in the California home improvement contract. Checking the arithmetic is one part of reviewing that scope.",
+          "check": "Add the listed work on one copy and mark any amount with no scope description. Ask for a corrected breakdown if work is missing from the total or the numbers disagree. Keep optional items visible below the base.",
+          "refs": [
+            "cslb0",
+            "cslb2"
+          ],
+          "source": "A123"
         }
       ]
     },
@@ -1747,6 +1783,14 @@
     "tub-window-sightline": [
       "shower-design",
       "P018"
+    ],
+    "keep-drain-credit": [
+      "estimates",
+      "A123"
+    ],
+    "scope-total-check": [
+      "estimates",
+      "A123"
     ]
   }
 }

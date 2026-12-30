@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-28",
+  "reviewed": "2026-12-29",
   "notes": [
     {
       "id": "survey",
@@ -1750,6 +1750,26 @@
       "context": "Beyond the Drywall uses the arched windows behind a tub as a fixed reference in a design study. In a separate Folsom remodel, the portfolio shows from the same doorway how clear shower glass opens up the view of an existing window beside the tub.",
       "check": "Stand at the bathroom entrance. On a measured wall elevation, mark the existing window trim and proposed tub centerline. Tape out the tub footprint and mark where the shower glass frame or fixed panel edge would land in that view. Compare two positions before approving the tile layout and glass scope.",
       "record": "A photo from the marked doorway position, a dimensioned elevation showing the window, tub and glass, and the agreed layout and enclosure selection."
+    },
+    {
+      "id": "keep-drain-credit",
+      "group": "Estimates",
+      "origin": "Mi Tile Roseville budgeting example",
+      "calc": "conversion",
+      "title": "Can the existing drain location stay in the revised bid?",
+      "context": "Our Roseville budgeting example removes a plumbing relocation line because the proposed base fits the existing drain location. The revised scope still includes connecting the drain and testing the shower pan.",
+      "check": "Measure to the waste pipe center from two adjoining walls. Use the same wall faces on the base drawing and label them as framing or finished faces. Have the plumber confirm where the connection will be made and how it can be reached. Keep the credit provisional while the pipe or access is concealed.",
+      "record": "The dimensioned base drawing, a photo when the connection is exposed, and the written credit showing which plumbing and test work remains included."
+    },
+    {
+      "id": "scope-total-check",
+      "group": "Estimates",
+      "origin": "Mi Tile estimate review",
+      "calc": "extras",
+      "title": "Do the listed items add up to the quoted total?",
+      "context": "An estimate can include a charge with no description or leave a listed task outside the total. Either changes what the printed price buys.",
+      "check": "On the latest estimate, add the included lines for the room you walked through. Count each package once and track priced options and credits separately. Ask the estimator to show where each charge belongs and explain any difference before you rely on the total.",
+      "record": "A dated copy with the printed total, the independently checked total, and a written explanation or correction for each difference."
     }
   ],
   "sources": [
