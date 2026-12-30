@@ -298,9 +298,19 @@
         "Mi Audit · YouTube Community · Compare the revised scope": "https://www.youtube.com/post/Ugkxc7CU6AIm75xa_wS1md-RhvC6YRrLIWPA",
         "Houzz · Budget comparison illustrations": "https://www.houzz.com/ideabooks/186241758/list/roseville-bathroom-remodel-where-can-you-save"
       }
+    },
+    {
+      "title": "Three shower joints worth checking",
+      "note": "shower-corners",
+      "resource": "A124",
+      "links": {
+        "LinkedIn Mikhail Belov": "https://www.linkedin.com/feed/update/urn:li:activity:7544136793097449472/",
+        "Threads": "https://www.threads.com/@mi.tile.experts/post/Dhlge83mIa2",
+        "YouTube Mi Tile": "https://www.youtube.com/post/UgkxQmU3cMH8GnnXcpiNu21n0RlNujJRIQi3"
+      }
     }
   ],
-  "reviewed": "2026-12-29",
+  "reviewed": "2026-12-30",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -922,6 +932,17 @@
             "glass0"
           ],
           "source": "A105"
+        },
+        {
+          "note": "shower-corners",
+          "question": "Should the bottom row match the grout on the wall?",
+          "guidance": "The color can match even where the material changes. At a change of plane, allow for movement. A compatible flexible sealant or a designed movement profile can serve that purpose. The surface joint does not replace the underlying waterproofing.",
+          "check": "Ask how the installer will treat the vertical corners, the tiled floor perimeter and any molded base. Check the manufacturer’s drainage detail before filling a gap. Compare cured samples under the bathroom lights.",
+          "refs": [
+            "tcna3",
+            "tcna0"
+          ],
+          "source": "A124"
         }
       ]
     },
@@ -1791,6 +1812,10 @@
     "scope-total-check": [
       "estimates",
       "A123"
+    ],
+    "shower-corners": [
+      "leak-repair",
+      "A124"
     ]
   }
 }
