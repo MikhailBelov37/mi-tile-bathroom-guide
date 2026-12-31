@@ -1780,6 +1780,16 @@
       "context": "A color match can hide a change in materials. At an inside corner and along the bottom row, the surfaces can move independently. Rigid grout packed into the gap can split again.",
       "check": "Compare a dry, cured wall joint and an intact corner with a light touch. Silicone can feel rubbery even with a sanded finish. Touch cannot tell you what is underneath. Check the base drawing before sealing any opening.",
       "record": "Keep the product and color numbers for both materials, a photo of the open joint and the approved detail for the base. If water appears outside the shower, stop using it and arrange an inspection."
+    },
+    {
+      "id": "mortar-transfer-check",
+      "group": "Tile & substrate",
+      "origin": "Planning check",
+      "calc": "formats",
+      "title": "How can you check mortar contact behind a large shower tile?",
+      "context": "A large porcelain shower tile can look flat from the front while mortar ridges or gaps remain behind it. Once the mortar cures, the finished face gives you little evidence of how well the tile is supported.",
+      "check": "Ask the installer to lift a freshly set sample tile while the mortar is still workable. Look at the tile back and the setting bed together for collapsed ridges and contact near the edges and corners. Ask how they will recheck coverage if the tile or setting conditions change.",
+      "record": "Keep a dated photo of both surfaces, the wall location, tile size and mortar product. Note any adjustment and the result of the next check."
     }
   ],
   "sources": [
@@ -4526,6 +4536,13 @@
       "label": "Why does the grout in my shower corner keep cracking? Three joints to check",
       "url": "https://micatile.info/2026/12/30/why-does-the-grout-in-my-shower-corner-keep-cracking/",
       "kind": "Article"
+    },
+    {
+      "id": "Y095",
+      "topic": "delta-map",
+      "label": "Sacramento Delta water levels: one Ocean Atlas scenario",
+      "kind": "Full description",
+      "url": "https://www.youtube.com/shorts/daXL1A4Xiv8"
     }
   ]
 }

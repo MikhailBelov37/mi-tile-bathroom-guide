@@ -306,7 +306,19 @@
       "links": {
         "LinkedIn Mikhail Belov": "https://www.linkedin.com/feed/update/urn:li:activity:7544136793097449472/",
         "Threads": "https://www.threads.com/@mi.tile.experts/post/Dhlge83mIa2",
-        "YouTube Mi Tile": "https://www.youtube.com/post/UgkxQmU3cMH8GnnXcpiNu21n0RlNujJRIQi3"
+        "YouTube Mi Tile": "https://www.youtube.com/post/UgkxQmU3cMH8GnnXcpiNu21n0RlNujJRIQi3",
+        "Facebook": "https://www.facebook.com/MiCATile/posts/1151868914396429",
+        "Houzz": "https://www.houzz.com/ideabooks/186246076/list/shower-corners-grout-or-color-matched-silicone",
+        "Pinterest": "https://www.pinterest.com/pin/872220652864926155/",
+        "Google Business": "https://share.google/HGwcxT4gaJamIlprc"
+      }
+    },
+    {
+      "title": "Ocean Atlas: one Sacramento Delta water-level scenario",
+      "note": "delta-map",
+      "resource": "A118",
+      "links": {
+        "YouTube Short": "https://www.youtube.com/shorts/daXL1A4Xiv8"
       }
     }
   ],
@@ -507,6 +519,10 @@
     "kerdi-trays": [
       "Schluter · KERDI-SHOWER tray sizes and drain positions",
       "https://www.schluter.com/schluter-us/en_US/Shower-System/Prefabricated-Substrates/Schluter-KERDI-SHOWER-T--TS--TT/p/KST1830"
+    ],
+    "ctef-large-wall-coverage": [
+      "CTEF · Mortar coverage under large wall tile",
+      "https://www.ceramictilefoundation.org/blog/getting-coverage-needed-under-large-wall-tile"
     ]
   },
   "chapters": {
@@ -1050,6 +1066,16 @@
             "tcna6"
           ],
           "source": "A120"
+        },
+        {
+          "note": "mortar-transfer-check",
+          "question": "Can you show me how the mortar is contacting the back of this tile?",
+          "guidance": "CTEF describes a minimum of 95% mortar coverage in showers and exterior tile work, with support distributed across the tile. This check addresses mortar-set tile on shower walls. Follow the selected tile, mortar and substrate instructions for compatibility and application.",
+          "check": "Ask your installer to lift a fresh piece and show contact at the corners and edges. Agree on when to repeat the check. The Rocklin project shows the large porcelain format and finished edges.",
+          "refs": [
+            "ctef-large-wall-coverage"
+          ],
+          "source": "P019"
         }
       ]
     },
@@ -1816,6 +1842,10 @@
     "shower-corners": [
       "leak-repair",
       "A124"
+    ],
+    "mortar-transfer-check": [
+      "tile-work",
+      "P019"
     ]
   }
 }
