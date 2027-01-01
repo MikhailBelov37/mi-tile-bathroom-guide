@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-30",
+  "reviewed": "2026-12-31",
   "notes": [
     {
       "id": "survey",
@@ -1790,6 +1790,16 @@
       "context": "A large porcelain shower tile can look flat from the front while mortar ridges or gaps remain behind it. Once the mortar cures, the finished face gives you little evidence of how well the tile is supported.",
       "check": "Ask the installer to lift a freshly set sample tile while the mortar is still workable. Look at the tile back and the setting bed together for collapsed ridges and contact near the edges and corners. Ask how they will recheck coverage if the tile or setting conditions change.",
       "record": "Keep a dated photo of both surfaces, the wall location, tile size and mortar product. Note any adjustment and the result of the next check."
+    },
+    {
+      "id": "shower-leak-coordinator",
+      "group": "Waterproofing & repair",
+      "origin": "Mi Tile repair planning",
+      "calc": "extras",
+      "title": "Who takes the first call when a shower leaks?",
+      "context": "A shower can have separate plumbing and tile scopes. The person who schedules the inspection may be different from the trade that ends up doing the repair.",
+      "check": "Stop using the shower. From a safe, dry spot, contact the remodel coordinator. If you hired the trades separately, send the plumber and tile installer the same timeline and arrange a prompt inspection. Ask who will report on the waste connection and who will review the waterproofing connection before you approve repair work.",
+      "record": "Keep a single inspection summary that names the coordinator, lists each trade’s verified findings and identifies who will retest the repair before the affected area is closed."
     }
   ],
   "sources": [
@@ -4543,6 +4553,13 @@
       "label": "Sacramento Delta water levels: one Ocean Atlas scenario",
       "kind": "Full description",
       "url": "https://www.youtube.com/shorts/daXL1A4Xiv8"
+    },
+    {
+      "id": "A125",
+      "topic": "shower-leak-coordinator",
+      "label": "The shower leaks. Do you call the plumber or the tile installer?",
+      "kind": "Mi Tile article",
+      "url": "https://micatile.info/2027/01/01/the-shower-leaks-do-you-call-the-plumber-or-the-tile-installer/"
     }
   ]
 }

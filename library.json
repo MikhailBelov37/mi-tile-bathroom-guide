@@ -320,9 +320,19 @@
       "links": {
         "YouTube Short": "https://www.youtube.com/shorts/daXL1A4Xiv8"
       }
+    },
+    {
+      "title": "Who to call when a shower leaks",
+      "note": "shower-leak-coordinator",
+      "resource": "A125",
+      "links": {
+        "YouTube Community": "https://www.youtube.com/post/UgkxB10SoPiHcl4meFe5Dp6iAfivaZ-6VL-z",
+        "Houzz": "https://www.houzz.com/ideabooks/186250935/list/the-shower-leaks-do-you-call-the-plumber-or-the-tile-installer",
+        "Threads": "https://www.threads.com/@mi.tile.experts/post/Dhoz12OmDQs"
+      }
     }
   ],
-  "reviewed": "2026-12-30",
+  "reviewed": "2026-12-31",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -523,6 +533,10 @@
     "ctef-large-wall-coverage": [
       "CTEF · Mortar coverage under large wall tile",
       "https://www.ceramictilefoundation.org/blog/getting-coverage-needed-under-large-wall-tile"
+    ],
+    "kerdi-drain-connections": [
+      "Schluter · KERDI-DRAIN pipe and membrane connections",
+      "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-DRAIN/p/KD2-ABS-E"
     ]
   },
   "chapters": {
@@ -959,6 +973,16 @@
             "tcna0"
           ],
           "source": "A124"
+        },
+        {
+          "note": "shower-leak-coordinator",
+          "question": "Who will document both sides of the shower drain?",
+          "guidance": "Schluter describes separate steps for joining its KERDI-DRAIN to the waste piping and bonding the membrane to the flange. Those details apply to the named drain system. For a different assembly, use its own instructions to identify the connections that need review.",
+          "check": "Ask who will bring both findings into one report. Which joint was reached, which check supports the proposed repair, and who will verify it before the opening is closed?",
+          "refs": [
+            "kerdi-drain-connections"
+          ],
+          "source": "A125"
         }
       ]
     },
@@ -1846,6 +1870,10 @@
     "mortar-transfer-check": [
       "tile-work",
       "P019"
+    ],
+    "shower-leak-coordinator": [
+      "leak-repair",
+      "A125"
     ]
   }
 }
