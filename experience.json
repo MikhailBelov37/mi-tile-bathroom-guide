@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-31",
+  "reviewed": "2027-01-01",
   "notes": [
     {
       "id": "survey",
@@ -1800,6 +1800,16 @@
       "context": "A shower can have separate plumbing and tile scopes. The person who schedules the inspection may be different from the trade that ends up doing the repair.",
       "check": "Stop using the shower. From a safe, dry spot, contact the remodel coordinator. If you hired the trades separately, send the plumber and tile installer the same timeline and arrange a prompt inspection. Ask who will report on the waste connection and who will review the waterproofing connection before you approve repair work.",
       "record": "Keep a single inspection summary that names the coordinator, lists each trade’s verified findings and identifies who will retest the repair before the affected area is closed."
+    },
+    {
+      "id": "number-tile-inspection-spots",
+      "group": "Tile & substrate",
+      "origin": "Mi Tile inspection guidance",
+      "calc": "extras",
+      "title": "What should a tile inspection document before demolition?",
+      "context": "When several areas of an existing floor show cracks or loose tile, an independent inspection can help define the repair scope before the floor is taken up.",
+      "check": "Ask the inspector to mark each location on a floor sketch. If the inspector recommends opening the floor, agree on the locations first. Ask whether the same condition appears in a spot that still looks sound. At each opening, use the same number for a room photo, the lifted tile back and the exposed substrate.",
+      "record": "Keep the numbered sketch, matched photos and written findings. Ask the repair bidder to spell out the removal area, haul-away, substrate correction, replacement tile and trim."
     }
   ],
   "sources": [
@@ -4560,6 +4570,20 @@
       "label": "The shower leaks. Do you call the plumber or the tile installer?",
       "kind": "Mi Tile article",
       "url": "https://micatile.info/2027/01/01/the-shower-leaks-do-you-call-the-plumber-or-the-tile-installer/"
+    },
+    {
+      "id": "Y096",
+      "topic": "mortar-transfer-check",
+      "label": "Mi Tile Lab 01: Mallet vs. tile vibrator",
+      "kind": "3D demo, full description and transcript",
+      "url": "https://www.youtube.com/shorts/ouSnfod5UNw"
+    },
+    {
+      "id": "I127",
+      "topic": "mortar-transfer-check",
+      "label": "Mi Tile Lab 01: Check the tile back and corners",
+      "kind": "3D demo and caption",
+      "url": "https://www.instagram.com/mi.tile.experts/reel/DhqwREupZeZ/"
     }
   ]
 }

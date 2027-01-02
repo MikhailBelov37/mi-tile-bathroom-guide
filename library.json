@@ -330,9 +330,24 @@
         "Houzz": "https://www.houzz.com/ideabooks/186250935/list/the-shower-leaks-do-you-call-the-plumber-or-the-tile-installer",
         "Threads": "https://www.threads.com/@mi.tile.experts/post/Dhoz12OmDQs"
       }
+    },
+    {
+      "title": "Mi Tile Lab 01 · Mallet vs. tile vibrator",
+      "note": "mortar-transfer-check",
+      "resource": "P019",
+      "links": {
+        "YouTube Shorts": "https://www.youtube.com/shorts/ouSnfod5UNw",
+        "Instagram": "https://www.instagram.com/mi.tile.experts/reel/DhqwREupZeZ/",
+        "Facebook": "https://www.facebook.com/reel/2229350361274070",
+        "YouTube Community": "https://www.youtube.com/post/Ugkx6Z2w8xc3odfDxy7dkR7bVsVFMHhpuvrq",
+        "TikTok": "https://www.tiktok.com/@tileinstallationexperts/video/7725953731627355423",
+        "Threads": "https://www.threads.com/@mi.tile.experts/post/DhqwiFykbdW",
+        "Pinterest": "https://www.pinterest.com/pin/872220652864988995/",
+        "Houzz": "https://www.houzz.com/ideabooks/186253666/list/mallet-vs-tile-vibrator-checking-mortar-coverage"
+      }
     }
   ],
-  "reviewed": "2026-12-31",
+  "reviewed": "2027-01-01",
   "references": {
     "cslb0": [
       "CSLB · Selecting a California contractor",
@@ -537,6 +552,10 @@
     "kerdi-drain-connections": [
       "Schluter · KERDI-DRAIN pipe and membrane connections",
       "https://www.schluter.com/schluter-us/en_US/Shower-System/Drains/Shower-Drains/Schluter-KERDI-DRAIN/p/KD2-ABS-E"
+    ],
+    "tcna-hollow-tile": [
+      "TCNA · Hollow or loose tile",
+      "https://tcnatile.com/resource-center/faq/hollow-loose-tile/"
     ]
   },
   "chapters": {
@@ -1095,11 +1114,22 @@
           "note": "mortar-transfer-check",
           "question": "Can you show me how the mortar is contacting the back of this tile?",
           "guidance": "CTEF describes a minimum of 95% mortar coverage in showers and exterior tile work, with support distributed across the tile. This check addresses mortar-set tile on shower walls. Follow the selected tile, mortar and substrate instructions for compatibility and application.",
-          "check": "Ask your installer to lift a fresh piece and show contact at the corners and edges. Agree on when to repeat the check. The Rocklin project shows the large porcelain format and finished edges.",
+          "check": "Ask the installer to lift a fresh piece and show mortar contact at the corners and edges. Agree on when to repeat the check. Mi Tile Lab 01 illustrates how ridges can flatten in a 3D demo. Judge coverage from the lifted tile on your job.",
           "refs": [
             "ctef-large-wall-coverage"
           ],
           "source": "P019"
+        },
+        {
+          "note": "number-tile-inspection-spots",
+          "question": "Which part of this floor needs to come up, and what supports that scope?",
+          "guidance": "TCNA explains that a hollow sound can have several causes and calls for an on-site inspection to evaluate cracked tile. Use this guidance for existing tile floors. If the floor or adhesive may contain asbestos, EPA advises leaving it undisturbed and consulting a trained and accredited asbestos professional before any sampling.",
+          "check": "Ask your inspector to tie each finding to a numbered spot and distinguish conditions found in the openings from those outside the inspected areas. Use that map to compare repair proposals that cover the same work.",
+          "refs": [
+            "tcna-hollow-tile",
+            "asbestos2"
+          ],
+          "source": "A120"
         }
       ]
     },
@@ -1874,6 +1904,10 @@
     "shower-leak-coordinator": [
       "leak-repair",
       "A125"
+    ],
+    "number-tile-inspection-spots": [
+      "tile-work",
+      "A120"
     ]
   }
 }
